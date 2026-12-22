@@ -1,0 +1,277 @@
+{
+ "bron": "t08_wesley",
+ "transcript_hash": "d90ae8f78cef47ee",
+ "verwerkt_op": "2026-12-14T00:27:41",
+ "model": "gpt-4o-mini",
+ "embed_model": "text-embedding-3-small",
+ "profiel": {
+  "naam": "Wesley Smits",
+  "woonplaats": "Rosmalen",
+  "max_reisafstand_km": 20,
+  "vakgebied": "installatietechniek",
+  "huidige_functie": "servicemonteur elektra",
+  "huidige_werkgever": null,
+  "ervaring_jaren": 5.0,
+  "opleiding": "MBO 3 elektrotechniek",
+  "certificaten": [
+   "VCA basis",
+   "NEN 3140",
+   "BEI-LS"
+  ],
+  "rijbewijs": "B",
+  "eigen_vervoer": true,
+  "machines_tools": [],
+  "beschikbaar_per": null,
+  "opzegtermijn": "1 maand",
+  "reden_vertrek": "Te veel storingsdiensten en een oude bus.",
+  "salariswens_bruto_maand": 3500,
+  "samenvatting": "Wesley Smits is een ervaren servicemonteur elektra met vijf jaar ervaring in storingen en onderhoud. Hij heeft een MBO 3 opleiding in elektrotechniek en beschikt over relevante certificaten zoals VCA basis en NEN 3140. Wesley woont in Rosmalen en heeft een maximale reisafstand van 20 minuten.",
+  "red_flags": [],
+  "ontbrekende_info": [],
+  "vervolgacties": [
+   {
+    "actie": "Recruiter kijkt naar vacatures in de regio en belt Wesley terug",
+    "deadline": null
+   }
+  ],
+  "niveau": "medior"
+ },
+ "team": "Team Installatietechniek",
+ "matches": [
+  {
+   "vacature_id": "V14",
+   "titel": "Servicemonteur Elektrotechniek",
+   "werkgever": "Dommelstroom Techniek B.V.",
+   "plaats": "'s-Hertogenbosch",
+   "vakgebied": "installatietechniek",
+   "score": 100.0,
+   "semantisch": 1.0,
+   "filter_fit": 1.0,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Installatietechniek)"
+    },
+    "niveau": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Kandidaat medior (5 jaar ervaring), vacature medior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VCA basis, NEN 3140; kandidaat: VCA basis, NEN 3140, BEI-LS"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "5 jaar relevante ervaring, minimaal 3 vereist"
+    },
+    "afstand": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Rosmalen → 's-Hertogenbosch: ca. 6 km over de weg (max 20)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist B, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting sterk (cosine 0.82; relatief binnen de vacatureset 1.00; na correctie 1.00)"
+    }
+   },
+   "afstand_km": 6.1,
+   "salaris_indicatie": "€ 3.200 – € 3.800 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, installatietechniek.",
+    "niveau": "Kandidaat en vacature zijn beide medior.",
+    "certificaten": "Vereiste certificaten zijn aanwezig bij de kandidaat.",
+    "ervaring": "Kandidaat heeft meer ervaring dan minimaal vereist.",
+    "afstand": "Afstand is binnen de maximale reisafstand.",
+    "rijbewijs": "Kandidaat heeft het vereiste rijbewijs B.",
+    "semantisch": "Sterke inhoudelijke aansluiting met de vacature."
+   },
+   "oordeel": "Zeer goede match, direct voorstellen."
+  },
+  {
+   "vacature_id": "V10",
+   "titel": "Monteur Installatietechniek & Energie",
+   "werkgever": "Kempen Energietechniek B.V.",
+   "plaats": "Eindhoven",
+   "vakgebied": "installatietechniek",
+   "score": 79.9,
+   "semantisch": 0.798,
+   "filter_fit": 0.8,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Installatietechniek)"
+    },
+    "niveau": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Kandidaat medior (5 jaar ervaring), vacature medior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VCA basis, NEN 3140; kandidaat: VCA basis, NEN 3140, BEI-LS"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "5 jaar relevante ervaring, minimaal 2 vereist"
+    },
+    "afstand": {
+     "score": 0.0,
+     "waarschuwing": "⚠ 41 km, max 20",
+     "detail": "Rosmalen → Eindhoven: ca. 41 km over de weg (max 20)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist B, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 0.798,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting sterk (cosine 0.76; relatief binnen de vacatureset 0.80; na correctie 0.80)"
+    }
+   },
+   "afstand_km": 40.9,
+   "salaris_indicatie": "€ 2.900 – € 3.600 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, installatietechniek.",
+    "niveau": "Kandidaat en vacature zijn beide medior.",
+    "certificaten": "Vereiste certificaten zijn aanwezig bij de kandidaat.",
+    "ervaring": "Kandidaat heeft meer ervaring dan minimaal vereist.",
+    "afstand": "Afstand overschrijdt de maximale reisafstand.",
+    "rijbewijs": "Kandidaat heeft het vereiste rijbewijs B.",
+    "semantisch": "Sterke inhoudelijke aansluiting met de vacature."
+   },
+   "oordeel": "Afstand is een probleem, niet voorstellen."
+  },
+  {
+   "vacature_id": "V18",
+   "titel": "Leerling Monteur Elektrotechniek (BBL)",
+   "werkgever": "Markdal Elektro B.V.",
+   "plaats": "Breda",
+   "vakgebied": "installatietechniek",
+   "score": 70.1,
+   "semantisch": 0.629,
+   "filter_fit": 0.75,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Installatietechniek)"
+    },
+    "niveau": {
+     "score": 0.5,
+     "waarschuwing": "⚠ Overgekwalificeerd: 5 jaar ervaring voor junior-functie",
+     "detail": "Kandidaat medior (5 jaar ervaring), vacature junior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VCA basis; kandidaat: VCA basis, NEN 3140, BEI-LS"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "5 jaar relevante ervaring, minimaal 0 vereist"
+    },
+    "afstand": {
+     "score": 0.0,
+     "waarschuwing": "⚠ 58 km, max 20",
+     "detail": "Rosmalen → Breda: ca. 58 km over de weg (max 20)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Geen rijbewijs vereist"
+    },
+    "semantisch": {
+     "score": 0.629,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting redelijk (cosine 0.70; relatief binnen de vacatureset 0.63; na correctie 0.63)"
+    }
+   },
+   "afstand_km": 57.5,
+   "salaris_indicatie": "€ 2.200 – € 2.700 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, installatietechniek.",
+    "niveau": "Kandidaat is overgekwalificeerd voor junior functie.",
+    "certificaten": "Vereiste certificaten zijn aanwezig bij de kandidaat.",
+    "ervaring": "Kandidaat heeft veel meer ervaring dan vereist.",
+    "afstand": "Afstand overschrijdt de maximale reisafstand.",
+    "rijbewijs": "Geen rijbewijs vereist.",
+    "semantisch": "Redelijke inhoudelijke aansluiting met de vacature."
+   },
+   "oordeel": "Afstand en overkwalificatie zijn problemen, niet voorstellen."
+  }
+ ],
+ "alle_scores": {
+  "V14": 100.0,
+  "V10": 79.9,
+  "V18": 70.1,
+  "V12": 48.6,
+  "V07": 43.2,
+  "V16": 36.4,
+  "V13": 34.5,
+  "V03": 30.3,
+  "V01": 28.9,
+  "V04": 28.1,
+  "V19": 26.1,
+  "V15": 25.9,
+  "V09": 24.0,
+  "V11": 18.2,
+  "V05": 17.9,
+  "V06": 17.6,
+  "V08": 16.6,
+  "V17": 12.2,
+  "V02": 12.0,
+  "V20": 10.4
+ },
+ "geen_sterke_match": false,
+ "timings": {
+  "extractie_s": 5.88,
+  "matching_s": 0.05,
+  "uitleg_s": 5.42
+ },
+ "usage": {
+  "extractie": {
+   "latency_s": 0.011,
+   "api_latency_s": 5.876,
+   "input_tokens": 1824,
+   "output_tokens": 339,
+   "cost_usd": 0.000477,
+   "attempts": 1,
+   "cached": true,
+   "model": "gpt-4o-mini"
+  },
+  "embedding": {
+   "model": "text-embedding-3-small",
+   "latency_s": 0.0,
+   "input_tokens": 0,
+   "cost_usd": 0.0,
+   "cached": true,
+   "n_api": 0
+  },
+  "uitleg": {
+   "model": "gpt-4o-mini",
+   "latency_s": 5.42,
+   "input_tokens": 1883,
+   "output_tokens": 418,
+   "cost_usd": 0.00053325,
+   "cached": true
+  }
+ },
+ "kosten_usd": 0.00101,
+ "uit_cache": true
+}

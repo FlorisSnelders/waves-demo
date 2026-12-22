@@ -1,0 +1,281 @@
+{
+ "bron": "04_mohamed",
+ "transcript_hash": "cef7b9c533d39ac7",
+ "verwerkt_op": "2026-12-14T00:27:40",
+ "model": "gpt-4o-mini",
+ "embed_model": "text-embedding-3-small",
+ "profiel": {
+  "naam": "Mohamed",
+  "woonplaats": "Lelystad",
+  "max_reisafstand_km": 45,
+  "vakgebied": "werkvoorbereiding",
+  "huidige_functie": "werkvoorbereider",
+  "huidige_werkgever": null,
+  "ervaring_jaren": 5.0,
+  "opleiding": "MBO 4 Civiele Techniek",
+  "certificaten": [
+   "VCA basis"
+  ],
+  "rijbewijs": "B",
+  "eigen_vervoer": true,
+  "machines_tools": [
+   "AutoCAD",
+   "MS Project",
+   "Excel"
+  ],
+  "beschikbaar_per": null,
+  "opzegtermijn": "1 maand",
+  "reden_vertrek": "te lange reistijd naar Utrecht",
+  "salariswens_bruto_maand": null,
+  "samenvatting": "Mohamed is een ervaren werkvoorbereider met vijf jaar ervaring bij een netwerkaannemer, waar hij zich richt op kabels en leidingen voor netbeheerders. Hij heeft een MBO 4 in Civiele Techniek en is bekend met AutoCAD, MS Project en Excel. Mohamed woont in Lelystad en heeft een maximale reisafstand van 45 kilometer, wat goed aansluit bij de vacature in Almere.",
+  "red_flags": [],
+  "ontbrekende_info": [
+   "Salaris niet besproken"
+  ],
+  "vervolgacties": [
+   {
+    "actie": "CV ontvangen",
+    "deadline": "vandaag"
+   }
+  ],
+  "niveau": "medior"
+ },
+ "team": "Team Werkvoorbereiding",
+ "matches": [
+  {
+   "vacature_id": "V04",
+   "titel": "Werkvoorbereider Kabels & Leidingen",
+   "werkgever": "Polderlijn Netwerken B.V.",
+   "plaats": "Almere",
+   "vakgebied": "werkvoorbereiding",
+   "score": 100.0,
+   "semantisch": 1.0,
+   "filter_fit": 1.0,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Werkvoorbereiding)"
+    },
+    "niveau": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Kandidaat medior (5 jaar ervaring), vacature medior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VCA basis; kandidaat: VCA basis"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "5 jaar relevante ervaring, minimaal 3 vereist"
+    },
+    "afstand": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Lelystad → Almere: ca. 30 km over de weg (max 45)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist B, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting sterk (cosine 0.81; relatief binnen de vacatureset 1.00; na correctie 1.00)"
+    }
+   },
+   "afstand_km": 30.3,
+   "salaris_indicatie": "€ 3.600 – € 4.400 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, werkvoorbereiding",
+    "niveau": "Kandidaat is medior, vacature ook medior",
+    "certificaten": "Beide hebben VCA basis",
+    "ervaring": "5 jaar ervaring, minimaal 3 vereist",
+    "afstand": "Afstand van Lelystad naar Almere is 30 km",
+    "rijbewijs": "Kandidaat heeft rijbewijs B",
+    "semantisch": "Sterke aansluiting op functie-inhoud"
+   },
+   "oordeel": "Zeer goede match, direct voorstellen."
+  },
+  {
+   "vacature_id": "V12",
+   "titel": "Werkvoorbereider Installatietechniek",
+   "werkgever": "Eemhof Installatiegroep B.V.",
+   "plaats": "Amersfoort",
+   "vakgebied": "werkvoorbereiding",
+   "score": 78.7,
+   "semantisch": 0.722,
+   "filter_fit": 0.83,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Werkvoorbereiding)"
+    },
+    "niveau": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Kandidaat medior (5 jaar ervaring), vacature medior"
+    },
+    "certificaten": {
+     "score": 0.5,
+     "waarschuwing": "⚠ Mist NEN 3140 (training + aanwijzing nodig)",
+     "detail": "Vereist: VCA basis, NEN 3140; kandidaat: VCA basis"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "5 jaar relevante ervaring, minimaal 3 vereist"
+    },
+    "afstand": {
+     "score": 0.649,
+     "waarschuwing": "⚠ 53 km, max 45",
+     "detail": "Lelystad → Amersfoort: ca. 53 km over de weg (max 45)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist B, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 0.722,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting sterk (cosine 0.75; relatief binnen de vacatureset 0.72; na correctie 0.72)"
+    }
+   },
+   "afstand_km": 52.9,
+   "salaris_indicatie": "€ 3.500 – € 4.300 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, werkvoorbereiding",
+    "niveau": "Kandidaat is medior, vacature ook medior",
+    "certificaten": "Mist NEN 3140, training nodig",
+    "ervaring": "5 jaar ervaring, minimaal 3 vereist",
+    "afstand": "Afstand van Lelystad naar Amersfoort is 53 km",
+    "rijbewijs": "Kandidaat heeft rijbewijs B",
+    "semantisch": "Redelijke aansluiting op functie-inhoud"
+   },
+   "oordeel": "Voorstellen, maar let op NEN 3140 en afstand."
+  },
+  {
+   "vacature_id": "V15",
+   "titel": "Werkvoorbereider GWW",
+   "werkgever": "Maasoever Civiel B.V.",
+   "plaats": "Rotterdam",
+   "vakgebied": "werkvoorbereiding",
+   "score": 75.8,
+   "semantisch": 0.695,
+   "filter_fit": 0.8,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Werkvoorbereiding)"
+    },
+    "niveau": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Kandidaat medior (5 jaar ervaring), vacature medior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VCA basis; kandidaat: VCA basis"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "5 jaar relevante ervaring, minimaal 3 vereist"
+    },
+    "afstand": {
+     "score": 0.0,
+     "waarschuwing": "⚠ 123 km, max 45",
+     "detail": "Lelystad → Rotterdam: ca. 123 km over de weg (max 45)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist B, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 0.695,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting redelijk (cosine 0.74; relatief binnen de vacatureset 0.69; na correctie 0.69)"
+    }
+   },
+   "afstand_km": 123.0,
+   "salaris_indicatie": "€ 3.500 – € 4.300 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, werkvoorbereiding",
+    "niveau": "Kandidaat is medior, vacature ook medior",
+    "certificaten": "Beide hebben VCA basis",
+    "ervaring": "5 jaar ervaring, minimaal 3 vereist",
+    "afstand": "Afstand van Lelystad naar Rotterdam is 123 km",
+    "rijbewijs": "Kandidaat heeft rijbewijs B",
+    "semantisch": "Redelijke aansluiting op functie-inhoud"
+   },
+   "oordeel": "Niet voorstellen vanwege te grote afstand."
+  }
+ ],
+ "alle_scores": {
+  "V04": 100.0,
+  "V12": 78.7,
+  "V15": 75.8,
+  "V01": 56.1,
+  "V13": 52.8,
+  "V06": 45.3,
+  "V19": 44.8,
+  "V05": 43.9,
+  "V11": 38.1,
+  "V09": 37.9,
+  "V03": 37.3,
+  "V07": 37.3,
+  "V16": 36.8,
+  "V17": 28.6,
+  "V02": 27.9,
+  "V18": 23.8,
+  "V14": 21.7,
+  "V10": 21.0,
+  "V08": 18.2,
+  "V20": 10.4
+ },
+ "geen_sterke_match": false,
+ "timings": {
+  "extractie_s": 4.88,
+  "matching_s": 0.05,
+  "uitleg_s": 5.11
+ },
+ "usage": {
+  "extractie": {
+   "latency_s": 0.002,
+   "api_latency_s": 4.884,
+   "input_tokens": 2182,
+   "output_tokens": 325,
+   "cost_usd": 0.0005223,
+   "attempts": 1,
+   "cached": true,
+   "model": "gpt-4o-mini"
+  },
+  "embedding": {
+   "model": "text-embedding-3-small",
+   "latency_s": 0.0,
+   "input_tokens": 0,
+   "cost_usd": 0.0,
+   "cached": true,
+   "n_api": 0
+  },
+  "uitleg": {
+   "model": "gpt-4o-mini",
+   "latency_s": 5.106,
+   "input_tokens": 1831,
+   "output_tokens": 408,
+   "cost_usd": 0.00051945,
+   "cached": true
+  }
+ },
+ "kosten_usd": 0.001042,
+ "uit_cache": true
+}

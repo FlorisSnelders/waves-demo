@@ -1,0 +1,278 @@
+{
+ "bron": "13_pieter",
+ "transcript_hash": "5fcde4d5afff1266",
+ "verwerkt_op": "2026-12-14T00:27:41",
+ "model": "gpt-4o-mini",
+ "embed_model": "text-embedding-3-small",
+ "profiel": {
+  "naam": "Pieter Dijkstra",
+  "woonplaats": "Zwolle",
+  "max_reisafstand_km": 25,
+  "vakgebied": "engineering",
+  "huidige_functie": "werktuigbouwkundig constructeur",
+  "huidige_werkgever": null,
+  "ervaring_jaren": 8.0,
+  "opleiding": "HBO Werktuigbouwkunde",
+  "certificaten": [],
+  "rijbewijs": "B",
+  "eigen_vervoer": null,
+  "machines_tools": [
+   "SolidWorks",
+   "Inventor"
+  ],
+  "beschikbaar_per": null,
+  "opzegtermijn": "1 maand",
+  "reden_vertrek": "Wil graag hybride werken en iets met duurzaamheid doen.",
+  "salariswens_bruto_maand": 4500,
+  "samenvatting": "Pieter Dijkstra is een ervaren werktuigbouwkundig constructeur met acht jaar ervaring in het ontwerpen van verpakkingsmachines. Hij heeft een HBO-opleiding Werktuigbouwkunde afgerond en is bekend met SolidWorks en Inventor. Pieter zoekt naar mogelijkheden om hybride te werken en heeft interesse in de energietransitie.",
+  "red_flags": [
+   "Geen VCA certificaat terwijl dit mogelijk vereist is in de vacatures."
+  ],
+  "ontbrekende_info": [],
+  "vervolgacties": [
+   {
+    "actie": "CV up-to-date sturen",
+    "deadline": null
+   }
+  ],
+  "niveau": "medior"
+ },
+ "team": "Team Engineering",
+ "matches": [
+  {
+   "vacature_id": "V12",
+   "titel": "Werkvoorbereider Installatietechniek",
+   "werkgever": "Eemhof Installatiegroep B.V.",
+   "plaats": "Amersfoort",
+   "vakgebied": "werkvoorbereiding",
+   "score": 39.8,
+   "semantisch": 0.59,
+   "filter_fit": 0.27,
+   "factoren": {
+    "vakgebied": {
+     "score": 0.0,
+     "waarschuwing": "⚠ Ander vakgebied: Engineering vs Werkvoorbereiding",
+     "detail": "Kandidaat Engineering, vacature Werkvoorbereiding"
+    },
+    "niveau": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Kandidaat medior (8 jaar ervaring), vacature medior"
+    },
+    "certificaten": {
+     "score": 0.35,
+     "waarschuwing": "⚠ Mist VCA basis (binnen 1 dag te halen), NEN 3140 (training + aanwijzing nodig)",
+     "detail": "Vereist: VCA basis, NEN 3140; kandidaat: geen"
+    },
+    "ervaring": {
+     "score": 0.0,
+     "waarschuwing": "⚠ Geen ervaring in dit vakgebied",
+     "detail": "8 jaar ervaring, maar in een ander vakgebied"
+    },
+    "afstand": {
+     "score": 0.0,
+     "waarschuwing": "⚠ 81 km, max 25",
+     "detail": "Zwolle → Amersfoort: ca. 81 km over de weg (max 25)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist B, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 0.59,
+     "waarschuwing": "⚠ Zwakke inhoudelijke aansluiting op de vacaturetekst",
+     "detail": "Inhoudelijke aansluiting zwak (cosine 0.63; relatief binnen de vacatureset 1.00; na correctie 0.59)"
+    }
+   },
+   "afstand_km": 80.6,
+   "salaris_indicatie": "€ 3.500 – € 4.300 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Ander vakgebied: Engineering vs Werkvoorbereiding",
+    "niveau": "Kandidaat is medior, passend bij de vacature",
+    "certificaten": "Mist VCA basis en NEN 3140",
+    "ervaring": "8 jaar ervaring, maar in een ander vakgebied",
+    "afstand": "Te ver: 81 km, max 25 km",
+    "rijbewijs": "Kandidaat heeft rijbewijs B",
+    "semantisch": "Zwakke aansluiting op de vacaturetekst"
+   },
+   "oordeel": "Niet voorstellen, sterke mismatch in vakgebied en afstand."
+  },
+  {
+   "vacature_id": "V15",
+   "titel": "Werkvoorbereider GWW",
+   "werkgever": "Maasoever Civiel B.V.",
+   "plaats": "Rotterdam",
+   "vakgebied": "werkvoorbereiding",
+   "score": 34.3,
+   "semantisch": 0.348,
+   "filter_fit": 0.34,
+   "factoren": {
+    "vakgebied": {
+     "score": 0.0,
+     "waarschuwing": "⚠ Ander vakgebied: Engineering vs Werkvoorbereiding",
+     "detail": "Kandidaat Engineering, vacature Werkvoorbereiding"
+    },
+    "niveau": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Kandidaat medior (8 jaar ervaring), vacature medior"
+    },
+    "certificaten": {
+     "score": 0.7,
+     "waarschuwing": "⚠ Mist VCA basis (binnen 1 dag te halen)",
+     "detail": "Vereist: VCA basis; kandidaat: geen"
+    },
+    "ervaring": {
+     "score": 0.0,
+     "waarschuwing": "⚠ Geen ervaring in dit vakgebied",
+     "detail": "8 jaar ervaring, maar in een ander vakgebied"
+    },
+    "afstand": {
+     "score": 0.0,
+     "waarschuwing": "⚠ 166 km, max 25",
+     "detail": "Zwolle → Rotterdam: ca. 166 km over de weg (max 25)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist B, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 0.348,
+     "waarschuwing": "⚠ Zwakke inhoudelijke aansluiting op de vacaturetekst",
+     "detail": "Inhoudelijke aansluiting zwak (cosine 0.61; relatief binnen de vacatureset 0.82; na correctie 0.35)"
+    }
+   },
+   "afstand_km": 166.0,
+   "salaris_indicatie": "€ 3.500 – € 4.300 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Ander vakgebied: Engineering vs Werkvoorbereiding",
+    "niveau": "Kandidaat is medior, passend bij de vacature",
+    "certificaten": "Mist VCA basis",
+    "ervaring": "8 jaar ervaring, maar in een ander vakgebied",
+    "afstand": "Te ver: 166 km, max 25 km",
+    "rijbewijs": "Kandidaat heeft rijbewijs B",
+    "semantisch": "Zwakke aansluiting op de vacaturetekst"
+   },
+   "oordeel": "Niet voorstellen, sterke mismatch in vakgebied en afstand."
+  },
+  {
+   "vacature_id": "V19",
+   "titel": "Machinist Mobiele Graafmachine",
+   "werkgever": "Heikant Grondverzet B.V.",
+   "plaats": "Tilburg",
+   "vakgebied": "infra",
+   "score": 25.2,
+   "semantisch": 0.12,
+   "filter_fit": 0.34,
+   "factoren": {
+    "vakgebied": {
+     "score": 0.0,
+     "waarschuwing": "⚠ Ander vakgebied: Engineering vs Infra / ondergrondse infra",
+     "detail": "Kandidaat Engineering, vacature Infra / ondergrondse infra"
+    },
+    "niveau": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Kandidaat medior (8 jaar ervaring), vacature medior"
+    },
+    "certificaten": {
+     "score": 0.7,
+     "waarschuwing": "⚠ Mist VCA basis (binnen 1 dag te halen)",
+     "detail": "Vereist: VCA basis; kandidaat: geen"
+    },
+    "ervaring": {
+     "score": 0.0,
+     "waarschuwing": "⚠ Geen ervaring in dit vakgebied",
+     "detail": "8 jaar ervaring, maar in een ander vakgebied"
+    },
+    "afstand": {
+     "score": 0.0,
+     "waarschuwing": "⚠ 165 km, max 25",
+     "detail": "Zwolle → Tilburg: ca. 165 km over de weg (max 25)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist B, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 0.12,
+     "waarschuwing": "⚠ Zwakke inhoudelijke aansluiting op de vacaturetekst",
+     "detail": "Inhoudelijke aansluiting zwak (cosine 0.58; relatief binnen de vacatureset 0.58; na correctie 0.12)"
+    }
+   },
+   "afstand_km": 164.6,
+   "salaris_indicatie": "€ 3.100 – € 3.700 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Ander vakgebied: Engineering vs Infra",
+    "niveau": "Kandidaat is medior, passend bij de vacature",
+    "certificaten": "Mist VCA basis",
+    "ervaring": "8 jaar ervaring, maar in een ander vakgebied",
+    "afstand": "Te ver: 165 km, max 25 km",
+    "rijbewijs": "Kandidaat heeft rijbewijs B",
+    "semantisch": "Zwakke aansluiting op de vacaturetekst"
+   },
+   "oordeel": "Niet voorstellen, sterke mismatch in vakgebied en afstand."
+  }
+ ],
+ "alle_scores": {
+  "V12": 39.8,
+  "V15": 34.3,
+  "V19": 25.2,
+  "V11": 24.1,
+  "V05": 21.6,
+  "V04": 21.5,
+  "V13": 20.6,
+  "V01": 20.4,
+  "V07": 20.4,
+  "V09": 20.4,
+  "V06": 18.4,
+  "V10": 17.5,
+  "V16": 17.4,
+  "V18": 17.4,
+  "V17": 17.0,
+  "V14": 16.7,
+  "V02": 15.3,
+  "V08": 13.7,
+  "V03": 13.2,
+  "V20": 10.4
+ },
+ "geen_sterke_match": true,
+ "timings": {
+  "extractie_s": 4.3,
+  "matching_s": 0.05,
+  "uitleg_s": 4.73
+ },
+ "usage": {
+  "extractie": {
+   "latency_s": 0.002,
+   "api_latency_s": 4.299,
+   "input_tokens": 2020,
+   "output_tokens": 329,
+   "cost_usd": 0.0005004,
+   "attempts": 1,
+   "cached": true,
+   "model": "gpt-4o-mini"
+  },
+  "embedding": {
+   "model": "text-embedding-3-small",
+   "latency_s": 0.0,
+   "input_tokens": 0,
+   "cost_usd": 0.0,
+   "cached": true,
+   "n_api": 0
+  },
+  "uitleg": {
+   "model": "gpt-4o-mini",
+   "latency_s": 4.729,
+   "input_tokens": 1964,
+   "output_tokens": 415,
+   "cost_usd": 0.0005435999999999999,
+   "cached": true
+  }
+ },
+ "kosten_usd": 0.001044,
+ "uit_cache": true
+}

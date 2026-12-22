@@ -1,0 +1,24 @@
+Recruiter: Goedemiddag, met Waves. Spreek ik met Jesse Hoekstra?
+Kandidaat: Ja, hoi.
+Recruiter: Je had je cv gestuurd en je schreef dat je twijfelt over de richting. Vertel.
+Kandidaat: Ja, klopt. Ik ben elektromonteur in de utiliteitsbouw, zeven jaar nu. Kantoren, scholen, verdeelinrichtingen, verlichting. Maar mijn knieën vinden het niet meer leuk, al dat gekruip. En bij ons doe ik steeds vaker de tekeningen in Stabicad, als de werkvoorbereider het druk heeft.
+Recruiter: Dus je denkt aan werkvoorbereiding?
+Kandidaat: Ja, of toch monteur blijven, maar dan dichter bij huis. Eerlijk gezegd weet ik het nog niet precies. Werkvoorbereider lijkt me wel het mooiste, als ze iemand willen die van de bouw komt.
+Recruiter: Wat doe je nu aan voorbereiding?
+Kandidaat: Materiaalstaten maken, tekeningen aanpassen, soms bestellen. En ik plan de jongens in als de chef op vakantie is.
+Recruiter: Opleiding?
+Kandidaat: MBO 4 Elektrotechniek. En ik heb een cursus Stabicad gedaan bij de leverancier.
+Recruiter: Certificaten?
+Kandidaat: VCA basis, NEN 3140, ik ben VP.
+Recruiter: Rijbewijs?
+Kandidaat: B.
+Recruiter: Waar woon je?
+Kandidaat: Amersfoort.
+Recruiter: Hoe ver wil je rijden?
+Kandidaat: Liefst niet meer dan dertig kilometer. Nu rij ik naar Utrecht en dat is elke dag file.
+Recruiter: Wat verdien je nu?
+Kandidaat: 3500. Ik zou 3800 willen. Als werkvoorbereider mag het ook iets lager beginnen, als ik maar kan groeien.
+Recruiter: Opzegtermijn?
+Kandidaat: Een maand.
+Recruiter: Goed. Ik kijk naar allebei de richtingen en ik stuur je wat ik heb.
+Kandidaat: Top, dank je.

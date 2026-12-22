@@ -1,0 +1,283 @@
+{
+ "bron": "07_lotte",
+ "transcript_hash": "5e2af9bfafec7d8c",
+ "verwerkt_op": "2026-12-14T00:27:40",
+ "model": "gpt-4o-mini",
+ "embed_model": "text-embedding-3-small",
+ "profiel": {
+  "naam": "Lotte Brinkman",
+  "woonplaats": "Nieuwegein",
+  "max_reisafstand_km": 30,
+  "vakgebied": "energie",
+  "huidige_functie": "projectcoördinator",
+  "huidige_werkgever": null,
+  "ervaring_jaren": 5.0,
+  "opleiding": "HBO Elektrotechniek",
+  "certificaten": [
+   "VOL-VCA"
+  ],
+  "rijbewijs": "B",
+  "eigen_vervoer": null,
+  "machines_tools": [
+   "SAP",
+   "Power BI",
+   "Excel",
+   "GIS"
+  ],
+  "beschikbaar_per": null,
+  "opzegtermijn": null,
+  "reden_vertrek": "Hoge werkdruk en repetitieve werkzaamheden, zoekt grotere projecten.",
+  "salariswens_bruto_maand": null,
+  "samenvatting": "Lotte Brinkman is projectcoördinator met vijf jaar ervaring in netverzwaring en aansluitingen voor bedrijven. Ze heeft een HBO-opleiding Elektrotechniek afgerond en is in het bezit van een VOL-VCA certificaat. Lotte zoekt naar grotere projecten en heeft een voorkeur voor werken in de regio Utrecht.",
+  "red_flags": [],
+  "ontbrekende_info": [
+   "Salaris niet besproken",
+   "Opzegtermijn niet besproken"
+  ],
+  "vervolgacties": [
+   {
+    "actie": "Stuur vacature per mail en plan vervolgafspraak",
+    "deadline": "donderdag na vieren"
+   }
+  ],
+  "niveau": "medior"
+ },
+ "team": "Team Energie",
+ "matches": [
+  {
+   "vacature_id": "V07",
+   "titel": "Projectcoördinator Netverzwaring",
+   "werkgever": "Stroomwerk Midden B.V.",
+   "plaats": "Utrecht",
+   "vakgebied": "energie",
+   "score": 100.0,
+   "semantisch": 1.0,
+   "filter_fit": 1.0,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Energie)"
+    },
+    "niveau": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Kandidaat medior (5 jaar ervaring), vacature medior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VCA basis; kandidaat: VOL-VCA"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "5 jaar relevante ervaring, minimaal 3 vereist"
+    },
+    "afstand": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Nieuwegein → Utrecht: ca. 10 km over de weg (max 30)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist B, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting sterk (cosine 0.81; relatief binnen de vacatureset 1.00; na correctie 1.00)"
+    }
+   },
+   "afstand_km": 9.6,
+   "salaris_indicatie": "€ 3.900 – € 4.800 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, energie",
+    "niveau": "Kandidaat is medior, vacature ook medior",
+    "certificaten": "Kandidaat heeft VOL-VCA, vacature VCA basis",
+    "ervaring": "5 jaar ervaring, minimaal 3 jaar vereist",
+    "afstand": "Afstand is 10 km, binnen de 30 km",
+    "rijbewijs": "Kandidaat heeft rijbewijs B",
+    "semantisch": "Sterke aansluiting tussen ervaring en functie-inhoud"
+   },
+   "oordeel": "Zeer goede match, direct voorstellen."
+  },
+  {
+   "vacature_id": "V16",
+   "titel": "Projectleider Netverzwaring",
+   "werkgever": "Rijnpoort Energienetten B.V.",
+   "plaats": "Arnhem",
+   "vakgebied": "energie",
+   "score": 79.2,
+   "semantisch": 0.912,
+   "filter_fit": 0.713,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Energie)"
+    },
+    "niveau": {
+     "score": 0.5,
+     "waarschuwing": "⚠ Ondergekwalificeerd: 5 jaar ervaring voor senior-functie",
+     "detail": "Kandidaat medior (5 jaar ervaring), vacature senior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VCA basis; kandidaat: VOL-VCA"
+    },
+    "ervaring": {
+     "score": 0.625,
+     "waarschuwing": "⚠ 5 jaar ervaring, min. 8",
+     "detail": "5 jaar relevante ervaring, minimaal 8 vereist"
+    },
+    "afstand": {
+     "score": 0.0,
+     "waarschuwing": "⚠ 73 km, max 30",
+     "detail": "Nieuwegein → Arnhem: ca. 73 km over de weg (max 30)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist B, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 0.912,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting sterk (cosine 0.79; relatief binnen de vacatureset 0.91; na correctie 0.91)"
+    }
+   },
+   "afstand_km": 73.1,
+   "salaris_indicatie": "€ 5.200 – € 6.400 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, energie",
+    "niveau": "Kandidaat is medior, vacature is senior",
+    "certificaten": "Kandidaat heeft VOL-VCA, vacature VCA basis",
+    "ervaring": "5 jaar ervaring, maar minimaal 8 jaar vereist",
+    "afstand": "Afstand is 73 km, boven de 30 km",
+    "rijbewijs": "Kandidaat heeft rijbewijs B",
+    "semantisch": "Sterke aansluiting, maar functie-inhoud is senior"
+   },
+   "oordeel": "Niet voorstellen, ondergekwalificeerd en te ver weg."
+  },
+  {
+   "vacature_id": "V04",
+   "titel": "Werkvoorbereider Kabels & Leidingen",
+   "werkgever": "Polderlijn Netwerken B.V.",
+   "plaats": "Almere",
+   "vakgebied": "werkvoorbereiding",
+   "score": 54.0,
+   "semantisch": 0.75,
+   "filter_fit": 0.4,
+   "factoren": {
+    "vakgebied": {
+     "score": 0.0,
+     "waarschuwing": "⚠ Ander vakgebied: Energie vs Werkvoorbereiding",
+     "detail": "Kandidaat Energie, vacature Werkvoorbereiding"
+    },
+    "niveau": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Kandidaat medior (5 jaar ervaring), vacature medior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VCA basis; kandidaat: VOL-VCA"
+    },
+    "ervaring": {
+     "score": 0.0,
+     "waarschuwing": "⚠ Geen ervaring in dit vakgebied",
+     "detail": "5 jaar ervaring, maar in een ander vakgebied"
+    },
+    "afstand": {
+     "score": 0.0,
+     "waarschuwing": "⚠ 49 km, max 30",
+     "detail": "Nieuwegein → Almere: ca. 49 km over de weg (max 30)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist B, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 0.75,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting sterk (cosine 0.75; relatief binnen de vacatureset 0.75; na correctie 0.75)"
+    }
+   },
+   "afstand_km": 49.3,
+   "salaris_indicatie": "€ 3.600 – € 4.400 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Kandidaat in energie, vacature in werkvoorbereiding",
+    "niveau": "Kandidaat is medior, vacature ook medior",
+    "certificaten": "Kandidaat heeft VOL-VCA, vacature VCA basis",
+    "ervaring": "5 jaar ervaring, maar in ander vakgebied",
+    "afstand": "Afstand is 49 km, boven de 30 km",
+    "rijbewijs": "Kandidaat heeft rijbewijs B",
+    "semantisch": "Sterke aansluiting, maar ander vakgebied"
+   },
+   "oordeel": "Niet voorstellen, ander vakgebied en te ver weg."
+  }
+ ],
+ "alle_scores": {
+  "V07": 100.0,
+  "V16": 79.2,
+  "V04": 54.0,
+  "V10": 52.6,
+  "V14": 44.7,
+  "V12": 43.9,
+  "V18": 41.3,
+  "V01": 39.7,
+  "V13": 38.6,
+  "V15": 36.9,
+  "V06": 32.6,
+  "V09": 32.4,
+  "V11": 31.4,
+  "V08": 30.3,
+  "V02": 30.1,
+  "V05": 29.4,
+  "V20": 26.4,
+  "V19": 24.0,
+  "V17": 19.9,
+  "V03": 17.7
+ },
+ "geen_sterke_match": false,
+ "timings": {
+  "extractie_s": 4.1,
+  "matching_s": 0.05,
+  "uitleg_s": 4.62
+ },
+ "usage": {
+  "extractie": {
+   "latency_s": 0.003,
+   "api_latency_s": 4.096,
+   "input_tokens": 2086,
+   "output_tokens": 329,
+   "cost_usd": 0.0005103,
+   "attempts": 1,
+   "cached": true,
+   "model": "gpt-4o-mini"
+  },
+  "embedding": {
+   "model": "text-embedding-3-small",
+   "latency_s": 0.0,
+   "input_tokens": 0,
+   "cost_usd": 0.0,
+   "cached": true,
+   "n_api": 0
+  },
+  "uitleg": {
+   "model": "gpt-4o-mini",
+   "latency_s": 4.623,
+   "input_tokens": 1807,
+   "output_tokens": 432,
+   "cost_usd": 0.00053025,
+   "cached": true
+  }
+ },
+ "kosten_usd": 0.001041,
+ "uit_cache": true
+}

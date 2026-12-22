@@ -1,0 +1,281 @@
+{
+ "bron": "11_ricardo",
+ "transcript_hash": "996b7cc1d7b23545",
+ "verwerkt_op": "2026-12-14T00:27:40",
+ "model": "gpt-4o-mini",
+ "embed_model": "text-embedding-3-small",
+ "profiel": {
+  "naam": "Ricardo Martens",
+  "woonplaats": "Veldhoven",
+  "max_reisafstand_km": 35,
+  "vakgebied": "installatietechniek",
+  "huidige_functie": "monteur laagspanning",
+  "huidige_werkgever": null,
+  "ervaring_jaren": 8.0,
+  "opleiding": "MBO 4 Elektrotechniek",
+  "certificaten": [
+   "VCA basis",
+   "NEN 3140",
+   "BEI-LS"
+  ],
+  "rijbewijs": "B",
+  "eigen_vervoer": true,
+  "machines_tools": [
+   "elektromonteur",
+   "laadpalen",
+   "zonnepanelen"
+  ],
+  "beschikbaar_per": null,
+  "opzegtermijn": "1 maand",
+  "reden_vertrek": "onregelmatige werktijden door storingsdiensten",
+  "salariswens_bruto_maand": 3600,
+  "samenvatting": "Ricardo Martens heeft 8 jaar ervaring in de installatietechniek en energie. Hij heeft gewerkt als elektromonteur en momenteel als monteur laagspanning bij een aannemer van de netbeheerder. Hij heeft een MBO 4 opleiding Elektrotechniek en beschikt over relevante certificaten. Ricardo zoekt een functie waarin hij zowel installatietechniek als energie kan combineren.",
+  "red_flags": [],
+  "ontbrekende_info": [],
+  "vervolgacties": [
+   {
+    "actie": "Kopie van NEN 3140 en BEI sturen",
+    "deadline": "eind van de week"
+   }
+  ],
+  "niveau": "medior"
+ },
+ "team": "Team Installatietechniek",
+ "matches": [
+  {
+   "vacature_id": "V10",
+   "titel": "Monteur Installatietechniek & Energie",
+   "werkgever": "Kempen Energietechniek B.V.",
+   "plaats": "Eindhoven",
+   "vakgebied": "installatietechniek",
+   "score": 100.0,
+   "semantisch": 1.0,
+   "filter_fit": 1.0,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Installatietechniek)"
+    },
+    "niveau": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Kandidaat medior (8 jaar ervaring), vacature medior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VCA basis, NEN 3140; kandidaat: VCA basis, NEN 3140, BEI-LS"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "8 jaar relevante ervaring, minimaal 2 vereist"
+    },
+    "afstand": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Veldhoven → Eindhoven: ca. 7 km over de weg (max 35)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist B, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting sterk (cosine 0.85; relatief binnen de vacatureset 1.00; na correctie 1.00)"
+    }
+   },
+   "afstand_km": 6.8,
+   "salaris_indicatie": "€ 2.900 – € 3.600 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, installatietechniek is perfect.",
+    "niveau": "Kandidaat is medior, wat overeenkomt met de vacature.",
+    "certificaten": "Vereiste certificaten zijn allemaal aanwezig.",
+    "ervaring": "8 jaar ervaring is ruim voldoende voor deze functie.",
+    "afstand": "Afstand van 7 km is goed binnen de max.",
+    "rijbewijs": "Rijbewijs B is vereist en aanwezig.",
+    "semantisch": "Sterke aansluiting tussen ervaring en functie-inhoud."
+   },
+   "oordeel": "Zeer goede match, direct voorstellen."
+  },
+  {
+   "vacature_id": "V14",
+   "titel": "Servicemonteur Elektrotechniek",
+   "werkgever": "Dommelstroom Techniek B.V.",
+   "plaats": "'s-Hertogenbosch",
+   "vakgebied": "installatietechniek",
+   "score": 85.3,
+   "semantisch": 0.742,
+   "filter_fit": 0.927,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Installatietechniek)"
+    },
+    "niveau": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Kandidaat medior (8 jaar ervaring), vacature medior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VCA basis, NEN 3140; kandidaat: VCA basis, NEN 3140, BEI-LS"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "8 jaar relevante ervaring, minimaal 3 vereist"
+    },
+    "afstand": {
+     "score": 0.634,
+     "waarschuwing": "⚠ 41 km, max 35",
+     "detail": "Veldhoven → 's-Hertogenbosch: ca. 41 km over de weg (max 35)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist B, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 0.742,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting sterk (cosine 0.77; relatief binnen de vacatureset 0.74; na correctie 0.74)"
+    }
+   },
+   "afstand_km": 41.4,
+   "salaris_indicatie": "€ 3.200 – € 3.800 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, installatietechniek is perfect.",
+    "niveau": "Kandidaat is medior, wat overeenkomt met de vacature.",
+    "certificaten": "Vereiste certificaten zijn allemaal aanwezig.",
+    "ervaring": "8 jaar ervaring is meer dan voldoende.",
+    "afstand": "Afstand van 41 km overschrijdt de max van 35 km.",
+    "rijbewijs": "Rijbewijs B is vereist en aanwezig.",
+    "semantisch": "Sterke aansluiting, maar iets minder dan de eerste vacature."
+   },
+   "oordeel": "Overweeg afstand te bespreken, maar goede match."
+  },
+  {
+   "vacature_id": "V18",
+   "titel": "Leerling Monteur Elektrotechniek (BBL)",
+   "werkgever": "Markdal Elektro B.V.",
+   "plaats": "Breda",
+   "vakgebied": "installatietechniek",
+   "score": 68.6,
+   "semantisch": 0.59,
+   "filter_fit": 0.75,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Installatietechniek)"
+    },
+    "niveau": {
+     "score": 0.5,
+     "waarschuwing": "⚠ Overgekwalificeerd: 8 jaar ervaring voor junior-functie",
+     "detail": "Kandidaat medior (8 jaar ervaring), vacature junior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VCA basis; kandidaat: VCA basis, NEN 3140, BEI-LS"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "8 jaar relevante ervaring, minimaal 0 vereist"
+    },
+    "afstand": {
+     "score": 0.0,
+     "waarschuwing": "⚠ 61 km, max 35",
+     "detail": "Veldhoven → Breda: ca. 61 km over de weg (max 35)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Geen rijbewijs vereist"
+    },
+    "semantisch": {
+     "score": 0.59,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting redelijk (cosine 0.73; relatief binnen de vacatureset 0.59; na correctie 0.59)"
+    }
+   },
+   "afstand_km": 61.4,
+   "salaris_indicatie": "€ 2.200 – € 2.700 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, installatietechniek is perfect.",
+    "niveau": "Kandidaat is medior, vacature is junior; overgekwalificeerd.",
+    "certificaten": "Vereiste certificaten zijn allemaal aanwezig.",
+    "ervaring": "8 jaar ervaring is meer dan voldoende voor deze functie.",
+    "afstand": "Afstand van 61 km overschrijdt de max van 35 km.",
+    "rijbewijs": "Geen rijbewijs vereist, dus dat is geen probleem.",
+    "semantisch": "Redelijke aansluiting, maar minder relevant voor junior rol."
+   },
+   "oordeel": "Niet voorstellen vanwege overkwalificatie en afstand."
+  }
+ ],
+ "alle_scores": {
+  "V10": 100.0,
+  "V14": 85.3,
+  "V18": 68.6,
+  "V07": 58.8,
+  "V16": 53.2,
+  "V12": 46.3,
+  "V19": 42.2,
+  "V13": 40.1,
+  "V04": 38.2,
+  "V01": 38.0,
+  "V06": 30.8,
+  "V15": 24.8,
+  "V09": 24.0,
+  "V03": 22.1,
+  "V05": 16.5,
+  "V11": 16.2,
+  "V08": 15.4,
+  "V17": 12.6,
+  "V02": 12.1,
+  "V20": 10.4
+ },
+ "geen_sterke_match": false,
+ "timings": {
+  "extractie_s": 5.09,
+  "matching_s": 0.06,
+  "uitleg_s": 4.69
+ },
+ "usage": {
+  "extractie": {
+   "latency_s": 0.003,
+   "api_latency_s": 5.092,
+   "input_tokens": 2213,
+   "output_tokens": 372,
+   "cost_usd": 0.00055515,
+   "attempts": 1,
+   "cached": true,
+   "model": "gpt-4o-mini"
+  },
+  "embedding": {
+   "model": "text-embedding-3-small",
+   "latency_s": 0.0,
+   "input_tokens": 0,
+   "cost_usd": 0.0,
+   "cached": true,
+   "n_api": 0
+  },
+  "uitleg": {
+   "model": "gpt-4o-mini",
+   "latency_s": 4.692,
+   "input_tokens": 1891,
+   "output_tokens": 445,
+   "cost_usd": 0.00055065,
+   "cached": true
+  }
+ },
+ "kosten_usd": 0.001106,
+ "uit_cache": true
+}

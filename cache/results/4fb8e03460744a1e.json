@@ -1,0 +1,285 @@
+{
+ "bron": "10_tim",
+ "transcript_hash": "4fb8e03460744a1e",
+ "verwerkt_op": "2026-12-14T00:27:40",
+ "model": "gpt-4o-mini",
+ "embed_model": "text-embedding-3-small",
+ "profiel": {
+  "naam": "Tim",
+  "woonplaats": "Helmond",
+  "max_reisafstand_km": 30,
+  "vakgebied": "installatietechniek",
+  "huidige_functie": "monteur",
+  "huidige_werkgever": null,
+  "ervaring_jaren": 6.0,
+  "opleiding": "MBO 3 Elektrotechniek",
+  "certificaten": [
+   "NEN 3140"
+  ],
+  "rijbewijs": "B",
+  "eigen_vervoer": true,
+  "machines_tools": [
+   "laadpalen",
+   "zonnepanelen",
+   "warmtepompen"
+  ],
+  "beschikbaar_per": null,
+  "opzegtermijn": "1 maand",
+  "reden_vertrek": "Salaris en storingsdiensten.",
+  "salariswens_bruto_maand": 3300,
+  "samenvatting": "Tim is een ervaren monteur installatietechniek met zes jaar ervaring, voornamelijk in laadpalen, zonnepanelen en warmtepompen. Hij woont in Helmond en heeft een maximale reisafstand van 30 kilometer. Tim zoekt een nieuwe uitdaging vanwege zijn salaris en de verplichte storingsdiensten, die hij niet meer kan combineren met zijn gezinsleven.",
+  "red_flags": [
+   "Geen VCA certificaat, wat een eis is bij de werkgever."
+  ],
+  "ontbrekende_info": [],
+  "vervolgacties": [
+   {
+    "actie": "Stuur vacature en info over VCA-cursus",
+    "deadline": null
+   },
+   {
+    "actie": "Bel Tim morgen terug om gesprek in te plannen",
+    "deadline": "morgen"
+   }
+  ],
+  "niveau": "medior"
+ },
+ "team": "Team Installatietechniek",
+ "matches": [
+  {
+   "vacature_id": "V10",
+   "titel": "Monteur Installatietechniek & Energie",
+   "werkgever": "Kempen Energietechniek B.V.",
+   "plaats": "Eindhoven",
+   "vakgebied": "installatietechniek",
+   "score": 96.4,
+   "semantisch": 1.0,
+   "filter_fit": 0.94,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Installatietechniek)"
+    },
+    "niveau": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Kandidaat medior (6 jaar ervaring), vacature medior"
+    },
+    "certificaten": {
+     "score": 0.7,
+     "waarschuwing": "⚠ Mist VCA basis (binnen 1 dag te halen)",
+     "detail": "Vereist: VCA basis, NEN 3140; kandidaat: NEN 3140"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "6 jaar relevante ervaring, minimaal 2 vereist"
+    },
+    "afstand": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Helmond → Eindhoven: ca. 18 km over de weg (max 30)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist B, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting sterk (cosine 0.82; relatief binnen de vacatureset 1.00; na correctie 1.00)"
+    }
+   },
+   "afstand_km": 17.7,
+   "salaris_indicatie": "€ 2.900 – € 3.600 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, installatietechniek.",
+    "niveau": "Kandidaat is medior, vacature ook medior.",
+    "certificaten": "Mist VCA basis, kan snel behaald worden.",
+    "ervaring": "Zes jaar ervaring, meer dan voldoende.",
+    "afstand": "Afstand is 18 km, binnen de 30 km.",
+    "rijbewijs": "Rijbewijs B is vereist en aanwezig.",
+    "semantisch": "Sterke inhoudelijke aansluiting op de vacature."
+   },
+   "oordeel": "Voorstellen, maar VCA basis snel laten behalen."
+  },
+  {
+   "vacature_id": "V14",
+   "titel": "Servicemonteur Elektrotechniek",
+   "werkgever": "Dommelstroom Techniek B.V.",
+   "plaats": "'s-Hertogenbosch",
+   "vakgebied": "installatietechniek",
+   "score": 74.0,
+   "semantisch": 0.736,
+   "filter_fit": 0.743,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Installatietechniek)"
+    },
+    "niveau": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Kandidaat medior (6 jaar ervaring), vacature medior"
+    },
+    "certificaten": {
+     "score": 0.7,
+     "waarschuwing": "⚠ Mist VCA basis (binnen 1 dag te halen)",
+     "detail": "Vereist: VCA basis, NEN 3140; kandidaat: NEN 3140"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "6 jaar relevante ervaring, minimaal 3 vereist"
+    },
+    "afstand": {
+     "score": 0.013,
+     "waarschuwing": "⚠ 45 km, max 30",
+     "detail": "Helmond → 's-Hertogenbosch: ca. 45 km over de weg (max 30)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist B, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 0.736,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting redelijk (cosine 0.74; relatief binnen de vacatureset 0.74; na correctie 0.74)"
+    }
+   },
+   "afstand_km": 44.8,
+   "salaris_indicatie": "€ 3.200 – € 3.800 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, installatietechniek.",
+    "niveau": "Kandidaat is medior, vacature ook medior.",
+    "certificaten": "Mist VCA basis, kan snel behaald worden.",
+    "ervaring": "Zes jaar ervaring, meer dan voldoende.",
+    "afstand": "Afstand is 45 km, overschrijdt de 30 km.",
+    "rijbewijs": "Rijbewijs B is vereist en aanwezig.",
+    "semantisch": "Redelijke inhoudelijke aansluiting op de vacature."
+   },
+   "oordeel": "Niet voorstellen vanwege te grote afstand."
+  },
+  {
+   "vacature_id": "V18",
+   "titel": "Leerling Monteur Elektrotechniek (BBL)",
+   "werkgever": "Markdal Elektro B.V.",
+   "plaats": "Breda",
+   "vakgebied": "installatietechniek",
+   "score": 58.5,
+   "semantisch": 0.427,
+   "filter_fit": 0.69,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Installatietechniek)"
+    },
+    "niveau": {
+     "score": 0.5,
+     "waarschuwing": "⚠ Overgekwalificeerd: 6 jaar ervaring voor junior-functie",
+     "detail": "Kandidaat medior (6 jaar ervaring), vacature junior"
+    },
+    "certificaten": {
+     "score": 0.7,
+     "waarschuwing": "⚠ Mist VCA basis (binnen 1 dag te halen)",
+     "detail": "Vereist: VCA basis; kandidaat: NEN 3140"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "6 jaar relevante ervaring, minimaal 0 vereist"
+    },
+    "afstand": {
+     "score": 0.0,
+     "waarschuwing": "⚠ 81 km, max 30",
+     "detail": "Helmond → Breda: ca. 81 km over de weg (max 30)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Geen rijbewijs vereist"
+    },
+    "semantisch": {
+     "score": 0.427,
+     "waarschuwing": "⚠ Zwakke inhoudelijke aansluiting op de vacaturetekst",
+     "detail": "Inhoudelijke aansluiting zwak (cosine 0.66; relatief binnen de vacatureset 0.50; na correctie 0.43)"
+    }
+   },
+   "afstand_km": 81.0,
+   "salaris_indicatie": "€ 2.200 – € 2.700 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, installatietechniek.",
+    "niveau": "Kandidaat is medior, vacature is junior.",
+    "certificaten": "Mist VCA basis, kan snel behaald worden.",
+    "ervaring": "Zes jaar ervaring, overgekwalificeerd voor junior functie.",
+    "afstand": "Afstand is 81 km, overschrijdt de 30 km.",
+    "rijbewijs": "Geen rijbewijs vereist.",
+    "semantisch": "Zwakke inhoudelijke aansluiting op de vacature."
+   },
+   "oordeel": "Niet voorstellen vanwege overkwalificatie en afstand."
+  }
+ ],
+ "alle_scores": {
+  "V10": 96.4,
+  "V14": 74.0,
+  "V18": 58.5,
+  "V12": 41.0,
+  "V07": 40.4,
+  "V16": 35.5,
+  "V04": 23.4,
+  "V19": 22.9,
+  "V13": 22.3,
+  "V01": 21.8,
+  "V09": 20.4,
+  "V15": 20.4,
+  "V03": 18.4,
+  "V05": 16.2,
+  "V06": 16.2,
+  "V11": 16.2,
+  "V08": 13.7,
+  "V17": 12.5,
+  "V02": 12.0,
+  "V20": 10.4
+ },
+ "geen_sterke_match": false,
+ "timings": {
+  "extractie_s": 5.22,
+  "matching_s": 0.04,
+  "uitleg_s": 4.64
+ },
+ "usage": {
+  "extractie": {
+   "latency_s": 0.002,
+   "api_latency_s": 5.218,
+   "input_tokens": 2114,
+   "output_tokens": 377,
+   "cost_usd": 0.0005432999999999999,
+   "attempts": 1,
+   "cached": true,
+   "model": "gpt-4o-mini"
+  },
+  "embedding": {
+   "model": "text-embedding-3-small",
+   "latency_s": 0.0,
+   "input_tokens": 0,
+   "cost_usd": 0.0,
+   "cached": true,
+   "n_api": 0
+  },
+  "uitleg": {
+   "model": "gpt-4o-mini",
+   "latency_s": 4.642,
+   "input_tokens": 1909,
+   "output_tokens": 426,
+   "cost_usd": 0.0005419499999999999,
+   "cached": true
+  }
+ },
+ "kosten_usd": 0.001085,
+ "uit_cache": true
+}

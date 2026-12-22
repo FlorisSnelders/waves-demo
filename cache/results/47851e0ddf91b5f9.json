@@ -1,0 +1,277 @@
+{
+ "bron": "05_kevin",
+ "transcript_hash": "47851e0ddf91b5f9",
+ "verwerkt_op": "2026-12-14T00:27:40",
+ "model": "gpt-4o-mini",
+ "embed_model": "text-embedding-3-small",
+ "profiel": {
+  "naam": "Kevin Ligtvoet",
+  "woonplaats": "Etten-Leur",
+  "max_reisafstand_km": 40,
+  "vakgebied": "uitvoering",
+  "huidige_functie": "assistent uitvoerder",
+  "huidige_werkgever": null,
+  "ervaring_jaren": 2.0,
+  "opleiding": "MBO 4, GWW",
+  "certificaten": [
+   "VOL-VCA"
+  ],
+  "rijbewijs": "B",
+  "eigen_vervoer": true,
+  "machines_tools": [
+   "GPS"
+  ],
+  "beschikbaar_per": null,
+  "opzegtermijn": "1 maand",
+  "reden_vertrek": "Zoekt grotere projecten en doorgroeimogelijkheden.",
+  "salariswens_bruto_maand": 3500,
+  "samenvatting": "Kevin Ligtvoet is assistent uitvoerder met 2,5 jaar ervaring in de GWW-sector. Hij heeft een MBO 4-opleiding in GWW afgerond en beschikt over een VOL-VCA certificaat. Kevin zoekt een rol bij een groter bedrijf met doorgroeimogelijkheden, en heeft een salariswens van 3500 euro bruto per maand.",
+  "red_flags": [],
+  "ontbrekende_info": [],
+  "vervolgacties": [
+   {
+    "actie": "CV en kopie VCA-diploma opsturen",
+    "deadline": "morgen"
+   }
+  ],
+  "niveau": "junior"
+ },
+ "team": "Team Uitvoering",
+ "matches": [
+  {
+   "vacature_id": "V05",
+   "titel": "Assistent Uitvoerder GWW",
+   "werkgever": "Baronie Wegen & Riolering B.V.",
+   "plaats": "Breda",
+   "vakgebied": "uitvoering",
+   "score": 100.0,
+   "semantisch": 1.0,
+   "filter_fit": 1.0,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Uitvoering)"
+    },
+    "niveau": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Kandidaat junior (2 jaar ervaring), vacature junior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VOL-VCA; kandidaat: VOL-VCA"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "2 jaar relevante ervaring, minimaal 2 vereist"
+    },
+    "afstand": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Etten-Leur → Breda: ca. 12 km over de weg (max 40)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist B, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting sterk (cosine 0.83; relatief binnen de vacatureset 1.00; na correctie 1.00)"
+    }
+   },
+   "afstand_km": 11.9,
+   "salaris_indicatie": "€ 3.300 – € 3.900 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, uitvoering",
+    "niveau": "Kandidaat is junior, vacature is ook junior",
+    "certificaten": "Beide hebben VOL-VCA",
+    "ervaring": "Kandidaat heeft 2 jaar, minimaal 2 vereist",
+    "afstand": "Afstand is 12 km, binnen de 40 km",
+    "rijbewijs": "Kandidaat heeft rijbewijs B",
+    "semantisch": "Sterke aansluiting tussen ervaring en functie-inhoud"
+   },
+   "oordeel": "Dit is een uitstekende match, zeker voorstellen."
+  },
+  {
+   "vacature_id": "V11",
+   "titel": "Uitvoerder GWW",
+   "werkgever": "Kreekrand Civiel B.V.",
+   "plaats": "Breda",
+   "vakgebied": "uitvoering",
+   "score": 85.5,
+   "semantisch": 0.863,
+   "filter_fit": 0.85,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Uitvoering)"
+    },
+    "niveau": {
+     "score": 0.1,
+     "waarschuwing": "⚠ Ondergekwalificeerd: 2 jaar ervaring voor senior-functie",
+     "detail": "Kandidaat junior (2 jaar ervaring), vacature senior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VOL-VCA; kandidaat: VOL-VCA"
+    },
+    "ervaring": {
+     "score": 0.4,
+     "waarschuwing": "⚠ 2 jaar ervaring, min. 5",
+     "detail": "2 jaar relevante ervaring, minimaal 5 vereist"
+    },
+    "afstand": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Etten-Leur → Breda: ca. 12 km over de weg (max 40)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist B, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 0.863,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting sterk (cosine 0.79; relatief binnen de vacatureset 0.86; na correctie 0.86)"
+    }
+   },
+   "afstand_km": 11.9,
+   "salaris_indicatie": "€ 4.300 – € 5.400 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, uitvoering",
+    "niveau": "Kandidaat is junior, vacature is senior",
+    "certificaten": "Beide hebben VOL-VCA",
+    "ervaring": "Kandidaat heeft 2 jaar, minimaal 5 vereist",
+    "afstand": "Afstand is 12 km, binnen de 40 km",
+    "rijbewijs": "Kandidaat heeft rijbewijs B",
+    "semantisch": "Sterke aansluiting, maar functie is te hoog voor kandidaat"
+   },
+   "oordeel": "Kandidaat is ondergekwalificeerd, niet voorstellen."
+  },
+  {
+   "vacature_id": "V06",
+   "titel": "Uitvoerder Riolering & Wegenbouw",
+   "werkgever": "Hartveld GWW B.V.",
+   "plaats": "Tilburg",
+   "vakgebied": "uitvoering",
+   "score": 78.2,
+   "semantisch": 0.694,
+   "filter_fit": 0.84,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Uitvoering)"
+    },
+    "niveau": {
+     "score": 0.1,
+     "waarschuwing": "⚠ Ondergekwalificeerd: 2 jaar ervaring voor senior-functie",
+     "detail": "Kandidaat junior (2 jaar ervaring), vacature senior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VOL-VCA; kandidaat: VOL-VCA"
+    },
+    "ervaring": {
+     "score": 0.4,
+     "waarschuwing": "⚠ 2 jaar ervaring, min. 5",
+     "detail": "2 jaar relevante ervaring, minimaal 5 vereist"
+    },
+    "afstand": {
+     "score": 0.95,
+     "waarschuwing": "⚠ 41 km, max 40",
+     "detail": "Etten-Leur → Tilburg: ca. 41 km over de weg (max 40)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist B, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 0.694,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting sterk (cosine 0.75; relatief binnen de vacatureset 0.69; na correctie 0.69)"
+    }
+   },
+   "afstand_km": 41.0,
+   "salaris_indicatie": "€ 4.200 – € 5.300 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, uitvoering",
+    "niveau": "Kandidaat is junior, vacature is senior",
+    "certificaten": "Beide hebben VOL-VCA",
+    "ervaring": "Kandidaat heeft 2 jaar, minimaal 5 vereist",
+    "afstand": "Afstand is 41 km, net boven de 40 km",
+    "rijbewijs": "Kandidaat heeft rijbewijs B",
+    "semantisch": "Sterke aansluiting, maar functie is te hoog voor kandidaat"
+   },
+   "oordeel": "Kandidaat is ondergekwalificeerd en afstand is te groot, niet voorstellen."
+  }
+ ],
+ "alle_scores": {
+  "V05": 100.0,
+  "V11": 85.5,
+  "V06": 78.2,
+  "V15": 64.2,
+  "V19": 60.0,
+  "V13": 57.6,
+  "V01": 50.8,
+  "V04": 49.2,
+  "V03": 46.9,
+  "V18": 38.1,
+  "V02": 37.6,
+  "V17": 32.4,
+  "V12": 30.8,
+  "V08": 27.4,
+  "V09": 25.2,
+  "V07": 21.4,
+  "V16": 19.0,
+  "V14": 15.5,
+  "V10": 15.0,
+  "V20": 14.6
+ },
+ "geen_sterke_match": false,
+ "timings": {
+  "extractie_s": 4.31,
+  "matching_s": 0.05,
+  "uitleg_s": 5.09
+ },
+ "usage": {
+  "extractie": {
+   "latency_s": 0.002,
+   "api_latency_s": 4.312,
+   "input_tokens": 2142,
+   "output_tokens": 332,
+   "cost_usd": 0.0005205,
+   "attempts": 1,
+   "cached": true,
+   "model": "gpt-4o-mini"
+  },
+  "embedding": {
+   "model": "text-embedding-3-small",
+   "latency_s": 0.0,
+   "input_tokens": 0,
+   "cost_usd": 0.0,
+   "cached": true,
+   "n_api": 0
+  },
+  "uitleg": {
+   "model": "gpt-4o-mini",
+   "latency_s": 5.091,
+   "input_tokens": 1809,
+   "output_tokens": 425,
+   "cost_usd": 0.0005263499999999999,
+   "cached": true
+  }
+ },
+ "kosten_usd": 0.001047,
+ "uit_cache": true
+}

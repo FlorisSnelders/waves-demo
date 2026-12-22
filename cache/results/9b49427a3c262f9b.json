@@ -1,0 +1,280 @@
+{
+ "bron": "03_bram",
+ "transcript_hash": "9b49427a3c262f9b",
+ "verwerkt_op": "2026-12-14T00:27:40",
+ "model": "gpt-4o-mini",
+ "embed_model": "text-embedding-3-small",
+ "profiel": {
+  "naam": "Bram",
+  "woonplaats": "Oss",
+  "max_reisafstand_km": 30,
+  "vakgebied": "infra",
+  "huidige_functie": "assistent boormeester",
+  "huidige_werkgever": "Kessels",
+  "ervaring_jaren": 2.0,
+  "opleiding": "MBO 2, Medewerker GWW",
+  "certificaten": [
+   "VCA basis"
+  ],
+  "rijbewijs": "B",
+  "eigen_vervoer": true,
+  "machines_tools": [
+   "mengunit",
+   "minigraver"
+  ],
+  "beschikbaar_per": "per direct",
+  "opzegtermijn": "geen",
+  "reden_vertrek": "faillissement van werkgever",
+  "salariswens_bruto_maand": 3000,
+  "samenvatting": "Bram heeft twee jaar ervaring als assistent boormeester bij Kessels in Berghem. Hij heeft een MBO 2 opleiding in Medewerker GWW en beschikt over een VCA basis certificaat. Hij is per direct beschikbaar en heeft een salariswens van 3000 euro bruto per maand. Bram is gemotiveerd om door te groeien naar boormeester.",
+  "red_flags": [
+   "Rijbewijs C ontbreekt, terwijl dit vereist is voor de vacature."
+  ],
+  "ontbrekende_info": [],
+  "vervolgacties": [
+   {
+    "actie": "Stuur vacature en vraag of rijbewijs C geregeld kan worden",
+    "deadline": "vrijdag"
+   }
+  ],
+  "niveau": "junior"
+ },
+ "team": "Team Infra / ondergrondse infra",
+ "matches": [
+  {
+   "vacature_id": "V03",
+   "titel": "Assistent Boormeester",
+   "werkgever": "Maaskant Boortechniek B.V.",
+   "plaats": "Heesch",
+   "vakgebied": "infra",
+   "score": 95.8,
+   "semantisch": 1.0,
+   "filter_fit": 0.93,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Infra / ondergrondse infra)"
+    },
+    "niveau": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Kandidaat junior (2 jaar ervaring), vacature junior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VCA basis; kandidaat: VCA basis"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "2 jaar relevante ervaring, minimaal 1 vereist"
+    },
+    "afstand": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Oss → Heesch: ca. 5 km over de weg (max 30)"
+    },
+    "rijbewijs": {
+     "score": 0.3,
+     "waarschuwing": "⚠ Rijbewijs C vereist, kandidaat heeft B",
+     "detail": "Vereist C, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting sterk (cosine 0.88; relatief binnen de vacatureset 1.00; na correctie 1.00)"
+    }
+   },
+   "afstand_km": 4.7,
+   "salaris_indicatie": "€ 2.900 – € 3.400 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, infra is perfect",
+    "niveau": "Kandidaat is junior, past goed",
+    "certificaten": "VCA basis is vereist en aanwezig",
+    "ervaring": "2 jaar ervaring, meer dan minimaal vereist",
+    "afstand": "Afstand is slechts 5 km, goed bereikbaar",
+    "rijbewijs": "Rijbewijs C ontbreekt, vereist voor functie",
+    "semantisch": "Inhoudelijke aansluiting is sterk, zeer relevant"
+   },
+   "oordeel": "Voorstellen, maar let op het ontbrekende rijbewijs C."
+  },
+  {
+   "vacature_id": "V17",
+   "titel": "Boormeester HDD",
+   "werkgever": "Waalkade Boortechniek B.V.",
+   "plaats": "Nijmegen",
+   "vakgebied": "infra",
+   "score": 70.5,
+   "semantisch": 0.712,
+   "filter_fit": 0.7,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Infra / ondergrondse infra)"
+    },
+    "niveau": {
+     "score": 0.1,
+     "waarschuwing": "⚠ Ondergekwalificeerd: 2 jaar ervaring voor senior-functie",
+     "detail": "Kandidaat junior (2 jaar ervaring), vacature senior"
+    },
+    "certificaten": {
+     "score": 0.6,
+     "waarschuwing": "⚠ Mist VOL-VCA (cursus van 2 dagen)",
+     "detail": "Vereist: VOL-VCA; kandidaat: VCA basis"
+    },
+    "ervaring": {
+     "score": 0.4,
+     "waarschuwing": "⚠ 2 jaar ervaring, min. 5",
+     "detail": "2 jaar relevante ervaring, minimaal 5 vereist"
+    },
+    "afstand": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Oss → Nijmegen: ca. 29 km over de weg (max 30)"
+    },
+    "rijbewijs": {
+     "score": 0.3,
+     "waarschuwing": "⚠ Rijbewijs CE vereist, kandidaat heeft B",
+     "detail": "Vereist CE, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 0.712,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting sterk (cosine 0.79; relatief binnen de vacatureset 0.71; na correctie 0.71)"
+    }
+   },
+   "afstand_km": 29.4,
+   "salaris_indicatie": "€ 3.900 – € 4.700 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, infra is perfect",
+    "niveau": "Kandidaat is junior, vacature is senior",
+    "certificaten": "Mist VOL-VCA, vereist voor functie",
+    "ervaring": "2 jaar ervaring, minimaal 5 vereist",
+    "afstand": "Afstand is 29 km, binnen max 30",
+    "rijbewijs": "Rijbewijs CE ontbreekt, vereist voor functie",
+    "semantisch": "Inhoudelijke aansluiting is sterk, maar functie is te hoog"
+   },
+   "oordeel": "Niet voorstellen, kandidaat is ondergekwalificeerd voor deze functie."
+  },
+  {
+   "vacature_id": "V13",
+   "titel": "Grondwerker Kabels & Leidingen",
+   "werkgever": "Zwaluwhoek Kabelbouw B.V.",
+   "plaats": "Breda",
+   "vakgebied": "infra",
+   "score": 68.6,
+   "semantisch": 0.59,
+   "filter_fit": 0.75,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Infra / ondergrondse infra)"
+    },
+    "niveau": {
+     "score": 0.5,
+     "waarschuwing": "⚠ Ondergekwalificeerd: 2 jaar ervaring voor medior-functie",
+     "detail": "Kandidaat junior (2 jaar ervaring), vacature medior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VCA basis; kandidaat: VCA basis"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "2 jaar relevante ervaring, minimaal 2 vereist"
+    },
+    "afstand": {
+     "score": 0.0,
+     "waarschuwing": "⚠ 73 km, max 30",
+     "detail": "Oss → Breda: ca. 73 km over de weg (max 30)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist B, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 0.59,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting redelijk (cosine 0.75; relatief binnen de vacatureset 0.59; na correctie 0.59)"
+    }
+   },
+   "afstand_km": 72.8,
+   "salaris_indicatie": "€ 2.700 – € 3.200 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, infra is perfect",
+    "niveau": "Kandidaat is junior, vacature is medior",
+    "certificaten": "VCA basis is vereist en aanwezig",
+    "ervaring": "2 jaar ervaring, voldoet aan minimum",
+    "afstand": "Afstand is 73 km, veel te ver",
+    "rijbewijs": "Vereist B, kandidaat heeft B",
+    "semantisch": "Inhoudelijke aansluiting is redelijk, niet optimaal"
+   },
+   "oordeel": "Niet voorstellen, afstand is te groot."
+  }
+ ],
+ "alle_scores": {
+  "V03": 95.8,
+  "V17": 70.5,
+  "V13": 68.6,
+  "V19": 68.5,
+  "V01": 64.3,
+  "V02": 57.1,
+  "V05": 53.1,
+  "V15": 48.5,
+  "V11": 43.5,
+  "V06": 41.6,
+  "V04": 37.9,
+  "V08": 32.0,
+  "V14": 32.0,
+  "V12": 29.6,
+  "V18": 29.5,
+  "V09": 26.9,
+  "V07": 21.0,
+  "V16": 19.3,
+  "V10": 15.3,
+  "V20": 13.8
+ },
+ "geen_sterke_match": false,
+ "timings": {
+  "extractie_s": 5.08,
+  "matching_s": 0.06,
+  "uitleg_s": 5.4
+ },
+ "usage": {
+  "extractie": {
+   "latency_s": 0.003,
+   "api_latency_s": 5.076,
+   "input_tokens": 2179,
+   "output_tokens": 346,
+   "cost_usd": 0.0005344499999999999,
+   "attempts": 1,
+   "cached": true,
+   "model": "gpt-4o-mini"
+  },
+  "embedding": {
+   "model": "text-embedding-3-small",
+   "latency_s": 0.0,
+   "input_tokens": 0,
+   "cost_usd": 0.0,
+   "cached": true,
+   "n_api": 0
+  },
+  "uitleg": {
+   "model": "gpt-4o-mini",
+   "latency_s": 5.403,
+   "input_tokens": 1853,
+   "output_tokens": 409,
+   "cost_usd": 0.0005233499999999999,
+   "cached": true
+  }
+ },
+ "kosten_usd": 0.001058,
+ "uit_cache": true
+}

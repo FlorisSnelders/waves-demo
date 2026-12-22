@@ -1,0 +1,281 @@
+{
+ "bron": "t07_kim",
+ "transcript_hash": "a3e189ef637dad5d",
+ "verwerkt_op": "2026-12-14T00:27:41",
+ "model": "gpt-4o-mini",
+ "embed_model": "text-embedding-3-small",
+ "profiel": {
+  "naam": "Kim",
+  "woonplaats": "Oss",
+  "max_reisafstand_km": null,
+  "vakgebied": "infra",
+  "huidige_functie": "boorhulp",
+  "huidige_werkgever": null,
+  "ervaring_jaren": 2.0,
+  "opleiding": null,
+  "certificaten": [],
+  "rijbewijs": "B",
+  "eigen_vervoer": null,
+  "machines_tools": [],
+  "beschikbaar_per": null,
+  "opzegtermijn": null,
+  "reden_vertrek": null,
+  "salariswens_bruto_maand": null,
+  "samenvatting": "Kim werkt momenteel als boorhulp bij een boorbedrijf en heeft daar ongeveer twee jaar ervaring. Ze is bezig met het behalen van haar VCA-certificaat en heeft een rijbewijs B. Kim woont in Oss en is bereid om binnenkort te beginnen, maar haar opzegtermijn is nog onduidelijk.",
+  "red_flags": [
+   "Geen VCA-certificaat",
+   "Onbekende opzegtermijn"
+  ],
+  "ontbrekende_info": [
+   "Salaris niet besproken",
+   "Maximale reisafstand niet besproken",
+   "Opleiding niet besproken",
+   "Opzegtermijn / beschikbaarheid niet besproken"
+  ],
+  "vervolgacties": [
+   {
+    "actie": "Stuur vacature en vraag om cv",
+    "deadline": null
+   }
+  ],
+  "niveau": "junior"
+ },
+ "team": "Team Infra / ondergrondse infra",
+ "matches": [
+  {
+   "vacature_id": "V03",
+   "titel": "Assistent Boormeester",
+   "werkgever": "Maaskant Boortechniek B.V.",
+   "plaats": "Heesch",
+   "vakgebied": "infra",
+   "score": 92.2,
+   "semantisch": 1.0,
+   "filter_fit": 0.87,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Infra / ondergrondse infra)"
+    },
+    "niveau": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Kandidaat junior (2 jaar ervaring), vacature junior"
+    },
+    "certificaten": {
+     "score": 0.7,
+     "waarschuwing": "⚠ Mist VCA basis (binnen 1 dag te halen)",
+     "detail": "Vereist: VCA basis; kandidaat: geen"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "2 jaar relevante ervaring, minimaal 1 vereist"
+    },
+    "afstand": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Oss → Heesch: ca. 5 km over de weg (max 50 (standaard))"
+    },
+    "rijbewijs": {
+     "score": 0.3,
+     "waarschuwing": "⚠ Rijbewijs C vereist, kandidaat heeft B",
+     "detail": "Vereist C, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting redelijk (cosine 0.70; relatief binnen de vacatureset 1.00; na correctie 1.00)"
+    }
+   },
+   "afstand_km": 4.7,
+   "salaris_indicatie": "€ 2.900 – € 3.400 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, infra is perfect",
+    "niveau": "Kandidaat is junior, past goed",
+    "certificaten": "Mist VCA basis, snel te behalen",
+    "ervaring": "2 jaar ervaring, meer dan minimaal vereist",
+    "afstand": "Heesch is dichtbij Oss, slechts 5 km",
+    "rijbewijs": "Vereist C, kandidaat heeft B",
+    "semantisch": "Inhoudelijke aansluiting is sterk, goed passend"
+   },
+   "oordeel": "Voorstellen, maar let op het ontbreken van VCA."
+  },
+  {
+   "vacature_id": "V17",
+   "titel": "Boormeester HDD",
+   "werkgever": "Waalkade Boortechniek B.V.",
+   "plaats": "Nijmegen",
+   "vakgebied": "infra",
+   "score": 79.8,
+   "semantisch": 0.944,
+   "filter_fit": 0.7,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Infra / ondergrondse infra)"
+    },
+    "niveau": {
+     "score": 0.1,
+     "waarschuwing": "⚠ Ondergekwalificeerd: 2 jaar ervaring voor senior-functie",
+     "detail": "Kandidaat junior (2 jaar ervaring), vacature senior"
+    },
+    "certificaten": {
+     "score": 0.6,
+     "waarschuwing": "⚠ Mist VOL-VCA (cursus van 2 dagen)",
+     "detail": "Vereist: VOL-VCA; kandidaat: geen"
+    },
+    "ervaring": {
+     "score": 0.4,
+     "waarschuwing": "⚠ 2 jaar ervaring, min. 5",
+     "detail": "2 jaar relevante ervaring, minimaal 5 vereist"
+    },
+    "afstand": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Oss → Nijmegen: ca. 29 km over de weg (max 50 (standaard))"
+    },
+    "rijbewijs": {
+     "score": 0.3,
+     "waarschuwing": "⚠ Rijbewijs CE vereist, kandidaat heeft B",
+     "detail": "Vereist CE, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 0.944,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting redelijk (cosine 0.69; relatief binnen de vacatureset 0.94; na correctie 0.94)"
+    }
+   },
+   "afstand_km": 29.4,
+   "salaris_indicatie": "€ 3.900 – € 4.700 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, infra is perfect",
+    "niveau": "Kandidaat is junior, vacature is senior",
+    "certificaten": "Mist VOL-VCA, cursus van 2 dagen nodig",
+    "ervaring": "2 jaar ervaring, minimaal 5 vereist",
+    "afstand": "Nijmegen is 29 km van Oss, goed bereikbaar",
+    "rijbewijs": "Vereist CE, kandidaat heeft B",
+    "semantisch": "Inhoudelijke aansluiting is redelijk, maar niet ideaal"
+   },
+   "oordeel": "Niet voorstellen, kandidaat is ondergekwalificeerd."
+  },
+  {
+   "vacature_id": "V19",
+   "titel": "Machinist Mobiele Graafmachine",
+   "werkgever": "Heikant Grondverzet B.V.",
+   "plaats": "Tilburg",
+   "vakgebied": "infra",
+   "score": 74.8,
+   "semantisch": 0.585,
+   "filter_fit": 0.857,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Infra / ondergrondse infra)"
+    },
+    "niveau": {
+     "score": 0.5,
+     "waarschuwing": "⚠ Ondergekwalificeerd: 2 jaar ervaring voor medior-functie",
+     "detail": "Kandidaat junior (2 jaar ervaring), vacature medior"
+    },
+    "certificaten": {
+     "score": 0.7,
+     "waarschuwing": "⚠ Mist VCA basis (binnen 1 dag te halen)",
+     "detail": "Vereist: VCA basis; kandidaat: geen"
+    },
+    "ervaring": {
+     "score": 0.667,
+     "waarschuwing": "⚠ 2 jaar ervaring, min. 3",
+     "detail": "2 jaar relevante ervaring, minimaal 3 vereist"
+    },
+    "afstand": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Oss → Tilburg: ca. 49 km over de weg (max 50 (standaard))"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist B, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 0.585,
+     "waarschuwing": "⚠ Zwakke inhoudelijke aansluiting op de vacaturetekst",
+     "detail": "Inhoudelijke aansluiting zwak (cosine 0.65; relatief binnen de vacatureset 0.75; na correctie 0.59)"
+    }
+   },
+   "afstand_km": 48.8,
+   "salaris_indicatie": "€ 3.100 – € 3.700 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, infra is perfect",
+    "niveau": "Kandidaat is junior, vacature is medior",
+    "certificaten": "Mist VCA basis, snel te behalen",
+    "ervaring": "2 jaar ervaring, minimaal 3 vereist",
+    "afstand": "Tilburg is 49 km van Oss, goed bereikbaar",
+    "rijbewijs": "Vereist B, kandidaat heeft B",
+    "semantisch": "Inhoudelijke aansluiting is zwak, niet optimaal"
+   },
+   "oordeel": "Niet voorstellen, kandidaat is ondergekwalificeerd."
+  }
+ ],
+ "alle_scores": {
+  "V03": 92.2,
+  "V17": 79.8,
+  "V19": 74.8,
+  "V02": 72.4,
+  "V13": 71.1,
+  "V01": 68.8,
+  "V06": 38.6,
+  "V08": 36.3,
+  "V05": 34.7,
+  "V12": 32.5,
+  "V04": 30.4,
+  "V15": 30.1,
+  "V16": 27.0,
+  "V11": 25.6,
+  "V18": 25.3,
+  "V10": 25.2,
+  "V14": 25.2,
+  "V07": 25.1,
+  "V20": 21.7,
+  "V09": 17.4
+ },
+ "geen_sterke_match": false,
+ "timings": {
+  "extractie_s": 5.0,
+  "matching_s": 0.05,
+  "uitleg_s": 5.21
+ },
+ "usage": {
+  "extractie": {
+   "latency_s": 0.012,
+   "api_latency_s": 4.998,
+   "input_tokens": 1788,
+   "output_tokens": 316,
+   "cost_usd": 0.00045779999999999996,
+   "attempts": 1,
+   "cached": true,
+   "model": "gpt-4o-mini"
+  },
+  "embedding": {
+   "model": "text-embedding-3-small",
+   "latency_s": 0.0,
+   "input_tokens": 0,
+   "cost_usd": 0.0,
+   "cached": true,
+   "n_api": 0
+  },
+  "uitleg": {
+   "model": "gpt-4o-mini",
+   "latency_s": 5.205,
+   "input_tokens": 1873,
+   "output_tokens": 410,
+   "cost_usd": 0.0005269500000000001,
+   "cached": true
+  }
+ },
+ "kosten_usd": 0.000985,
+ "uit_cache": true
+}

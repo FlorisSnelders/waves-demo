@@ -1,0 +1,36 @@
+Recruiter: Goedemiddag, met Waves. Spreek ik met Ricardo Martens?
+Kandidaat: Ja, met Ricardo.
+Recruiter: Hoi Ricardo. Ik zag dat je je CV bij ons hebt achtergelaten. Heb je even tijd?
+Kandidaat: Ja, ik heb pauze. Zeg het maar.
+Recruiter: Ik zie op je CV twee dingen: installatietechniek en werk voor de netbeheerder. Vertel eens.
+Kandidaat: Klopt. Ik ben begonnen als elektromonteur bij een installatiebedrijf. Utiliteitsbouw, kantoren, laadpleinen, en een beetje zonnepanelen. Dat heb ik vijf jaar gedaan.
+Recruiter: En daarna?
+Kandidaat: Daarna ben ik naar een aannemer van de netbeheerder gegaan. Daar doe ik nu drie jaar laagspanning. Aansluitingen, meterkasten, kabelmoffen, storingen. Dus meer energie, zeg maar.
+Recruiter: Wat vind je zelf het leukst?
+Kandidaat: Eerlijk? Allebei. Bij de netbeheerder vind ik het werk zelf mooi, maar het zijn veel storingsdiensten en nachtwerk. Bij de installateur had ik meer variatie en normale tijden. Ik zou eigenlijk het liefst iets hebben waar ik allebei kan doen. Laadpalen, zonnepanelen, en ook de aansluiting.
+Recruiter: Snap ik. Welke certificaten heb je?
+Kandidaat: VCA basis, NEN 3140, en BEI LS. Ik ben VP voor laagspanning.
+Recruiter: Mooi. Opleiding?
+Kandidaat: MBO 4 Elektrotechniek. Eerste monteur.
+Recruiter: Rijbewijs?
+Kandidaat: B.
+Recruiter: Waar woon je?
+Kandidaat: Veldhoven.
+Recruiter: Hoe ver wil je reizen?
+Kandidaat: Ik zeg 35 kilometer. Eindhoven, Den Bosch nog net, Helmond.
+Recruiter: Wat verdien je nu?
+Kandidaat: 3400, maar dan zonder de toeslagen van de storingsdiensten. Daarmee is het meer. Ik zou zonder storing 3600 willen.
+Recruiter: Dat kan krap worden in sommige rollen, maar ik heb er wel een in Eindhoven die bij je past. Monteur installatietechniek en energie: laadpalen, zonnepanelen, warmtepompen, thuisbatterijen. Storingsdiensten zijn vrijwillig.
+Kandidaat: Eindhoven is vlakbij. Dat klinkt goed. Is het wel echt monteurswerk? Ik wil niet achter een bureau.
+Recruiter: Ja, je bent de hele dag op pad met je eigen bus.
+Kandidaat: Top.
+Recruiter: Wat is je opzegtermijn?
+Kandidaat: Een maand.
+Recruiter: Waarom zou je eigenlijk weggaan bij de netbeheerder? Vaak is dat een vaste plek.
+Kandidaat: Ja, het zijn de nachten. Ik slaap slecht als ik storingsdienst heb. En mijn vriendin werkt in de zorg, ook onregelmatig. Dat gaat niet samen.
+Recruiter: Snap ik helemaal. Ik ga je voorstellen bij die werkgever in Eindhoven. Ik heb je CV al, ik heb alleen nog een kopie van je NEN 3140 en BEI nodig.
+Kandidaat: De aanwijzing is van mijn huidige werkgever, mag ik die zomaar delen?
+Recruiter: Een kopie van het certificaat is genoeg. De aanwijzing krijg je toch opnieuw van een nieuwe werkgever.
+Kandidaat: Oké, dan stuur ik het certificaat.
+Recruiter: Top, ik laat je eind van de week weten hoe het staat.
+Kandidaat: Dank je, tot dan.

@@ -1,0 +1,30 @@
+Recruiter: Hallo, met Waves, team Energie. Spreek ik met Lotte?
+Kandidaat: Ja, met Lotte Brinkman.
+Recruiter: Hoi Lotte. Ik zag je profiel op LinkedIn en ik heb een rol die volgens mij goed past. Heb je even?
+Kandidaat: Ik heb ongeveer tien minuten, dan heb ik een overleg. Is dat genoeg?
+Recruiter: Prima, dan doen we de belangrijkste dingen. Wat doe je nu?
+Kandidaat: Ik ben projectcoördinator bij een netwerkaannemer. Netverzwaring, nieuwe aansluitingen voor bedrijven, laagspanning en middenspanning. Voor de netbeheerder in de regio Utrecht en Gelderland.
+Recruiter: Hoe lang al?
+Kandidaat: Vier jaar nu. Daarvoor heb ik een jaar als planner gewerkt, bij hetzelfde bedrijf.
+Recruiter: En wat doe je precies op een dag?
+Kandidaat: Planning maken, afstemmen met de netbeheerder, monteurs inplannen, onderaannemers aansturen voor het graafwerk. En de voortgang bewaken, budget, rapportages. We werken in SAP, en ik maak dashboards in Power BI. Veel Excel natuurlijk. En GIS om de tracés te bekijken.
+Recruiter: Wat heb je gestudeerd?
+Kandidaat: HBO Elektrotechniek, in Utrecht.
+Recruiter: Certificaten?
+Kandidaat: VCA VOL. En ik heb een BEI-instructie gehad, maar daar heb ik geen aanwijzing voor, dus dat telt niet echt denk ik.
+Recruiter: Klopt, zonder aanwijzing telt het niet. Rijbewijs?
+Kandidaat: Ja, B.
+Recruiter: En je woont in?
+Kandidaat: Nieuwegein.
+Recruiter: Hoe ver wil je reizen?
+Kandidaat: Liefst in de regio Utrecht. Een half uur max. Ik fiets ook graag naar m'n werk als het kan, dus Utrecht zelf zou top zijn.
+Recruiter: Nou, de vacature is in Utrecht. Projectcoördinator netverzwaring, laag- en middenspanning.
+Kandidaat: Oh, dat is eigenlijk precies wat ik nu doe. Waarom zou ik overstappen, zeg maar? Haha.
+Recruiter: Goede vraag. Wat mis je nu?
+Kandidaat: Eh, nou. Ik zit nu vooral op de aansluitingen voor bedrijven, dat is best repetitief. En de werkdruk is hoog, we zijn met te weinig mensen. Ik zou wel grotere projecten willen. Echt een stationsuitbreiding of zo.
+Recruiter: Die zitten er bij deze werkgever wel in. Ik weet niet precies welke, dat ga ik voor je uitzoeken.
+Kandidaat: Graag. Oh sorry, ik moet echt naar mijn overleg. Kunnen we het later afmaken?
+Recruiter: Natuurlijk. Ik stuur je een mail met de vacature, en dan plannen we een vervolg. Wanneer past het?
+Kandidaat: Donderdag na vieren?
+Recruiter: Prima, donderdag na vieren bel ik je.
+Kandidaat: Top. Doei!

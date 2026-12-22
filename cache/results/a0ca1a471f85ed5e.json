@@ -1,0 +1,283 @@
+{
+ "bron": "02_ruud",
+ "transcript_hash": "a0ca1a471f85ed5e",
+ "verwerkt_op": "2026-12-14T00:27:40",
+ "model": "gpt-4o-mini",
+ "embed_model": "text-embedding-3-small",
+ "profiel": {
+  "naam": "Ruud Hoogendoorn",
+  "woonplaats": "Hardinxveld-Giessendam",
+  "max_reisafstand_km": 40,
+  "vakgebied": "infra",
+  "huidige_functie": "boormeester",
+  "huidige_werkgever": null,
+  "ervaring_jaren": 9.0,
+  "opleiding": "MBO 3, grond-, water- en wegenbouw",
+  "certificaten": [
+   "VOL-VCA",
+   "BHV"
+  ],
+  "rijbewijs": "CE",
+  "eigen_vervoer": true,
+  "machines_tools": [
+   "Fermeer",
+   "D36",
+   "D24",
+   "Ditch Witch",
+   "DigiTrak",
+   "Falcon"
+  ],
+  "beschikbaar_per": null,
+  "opzegtermijn": "2 maanden",
+  "reden_vertrek": "Wil 's avonds thuis zijn en niet meer in hotels verblijven.",
+  "salariswens_bruto_maand": 4400,
+  "samenvatting": "Ruud Hoogendoorn is een ervaren boormeester met negen jaar ervaring in horizontaal gestuurd boren. Hij woont in Hardinxveld-Giessendam en is op zoek naar een functie waarbij hij elke avond thuis kan zijn. Hij heeft een MBO 3-opleiding in grond-, water- en wegenbouw en beschikt over de certificaten VOL-VCA en BHV.",
+  "red_flags": [],
+  "ontbrekende_info": [],
+  "vervolgacties": [
+   {
+    "actie": "Stuur vacature en opzet CV",
+    "deadline": "vandaag"
+   }
+  ],
+  "niveau": "senior"
+ },
+ "team": "Team Infra / ondergrondse infra",
+ "matches": [
+  {
+   "vacature_id": "V02",
+   "titel": "Boormeester HDD",
+   "werkgever": "Boorbedrijf De Lingeboog B.V.",
+   "plaats": "Gorinchem",
+   "vakgebied": "infra",
+   "score": 99.3,
+   "semantisch": 0.983,
+   "filter_fit": 1.0,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Infra / ondergrondse infra)"
+    },
+    "niveau": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Kandidaat senior (9 jaar ervaring), vacature senior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VOL-VCA; kandidaat: VOL-VCA, BHV"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "9 jaar relevante ervaring, minimaal 5 vereist"
+    },
+    "afstand": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Hardinxveld-Giessendam → Gorinchem: ca. 12 km over de weg (max 40)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist CE, kandidaat heeft CE"
+    },
+    "semantisch": {
+     "score": 0.983,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting sterk (cosine 0.87; relatief binnen de vacatureset 0.98; na correctie 0.98)"
+    }
+   },
+   "afstand_km": 12.2,
+   "salaris_indicatie": "€ 3.800 – € 4.600 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, infra en ondergrondse infra.",
+    "niveau": "Kandidaat is senior, vacature is ook senior.",
+    "certificaten": "Beide hebben VOL-VCA, wat vereist is.",
+    "ervaring": "Kandidaat heeft 9 jaar ervaring, minimaal 5 vereist.",
+    "afstand": "Afstand van 12 km is prima binnen de max.",
+    "rijbewijs": "Kandidaat heeft het vereiste CE rijbewijs.",
+    "semantisch": "Sterke aansluiting tussen ervaring en functie-inhoud."
+   },
+   "oordeel": "Zeer goede match, zeker voorstellen."
+  },
+  {
+   "vacature_id": "V17",
+   "titel": "Boormeester HDD",
+   "werkgever": "Waalkade Boortechniek B.V.",
+   "plaats": "Nijmegen",
+   "vakgebied": "infra",
+   "score": 88.0,
+   "semantisch": 1.0,
+   "filter_fit": 0.8,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Infra / ondergrondse infra)"
+    },
+    "niveau": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Kandidaat senior (9 jaar ervaring), vacature senior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VOL-VCA; kandidaat: VOL-VCA, BHV"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "9 jaar relevante ervaring, minimaal 5 vereist"
+    },
+    "afstand": {
+     "score": 0.0,
+     "waarschuwing": "⚠ 89 km, max 40",
+     "detail": "Hardinxveld-Giessendam → Nijmegen: ca. 89 km over de weg (max 40)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist CE, kandidaat heeft CE"
+    },
+    "semantisch": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting sterk (cosine 0.87; relatief binnen de vacatureset 1.00; na correctie 1.00)"
+    }
+   },
+   "afstand_km": 89.2,
+   "salaris_indicatie": "€ 3.900 – € 4.700 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, infra en ondergrondse infra.",
+    "niveau": "Kandidaat is senior, vacature is ook senior.",
+    "certificaten": "Beide hebben VOL-VCA, wat vereist is.",
+    "ervaring": "Kandidaat heeft 9 jaar ervaring, minimaal 5 vereist.",
+    "afstand": "Afstand van 89 km overschrijdt de max van 40 km.",
+    "rijbewijs": "Kandidaat heeft het vereiste CE rijbewijs.",
+    "semantisch": "Sterke aansluiting tussen ervaring en functie-inhoud."
+   },
+   "oordeel": "Afstand is te groot, niet voorstellen."
+  },
+  {
+   "vacature_id": "V19",
+   "titel": "Machinist Mobiele Graafmachine",
+   "werkgever": "Heikant Grondverzet B.V.",
+   "plaats": "Tilburg",
+   "vakgebied": "infra",
+   "score": 78.9,
+   "semantisch": 0.621,
+   "filter_fit": 0.901,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Infra / ondergrondse infra)"
+    },
+    "niveau": {
+     "score": 0.5,
+     "waarschuwing": "⚠ Overgekwalificeerd: 9 jaar ervaring voor medior-functie",
+     "detail": "Kandidaat senior (9 jaar ervaring), vacature medior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VCA basis; kandidaat: VOL-VCA, BHV"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "9 jaar relevante ervaring, minimaal 3 vereist"
+    },
+    "afstand": {
+     "score": 0.755,
+     "waarschuwing": "⚠ 45 km, max 40",
+     "detail": "Hardinxveld-Giessendam → Tilburg: ca. 45 km over de weg (max 40)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist B, kandidaat heeft CE"
+    },
+    "semantisch": {
+     "score": 0.621,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting sterk (cosine 0.75; relatief binnen de vacatureset 0.62; na correctie 0.62)"
+    }
+   },
+   "afstand_km": 44.9,
+   "salaris_indicatie": "€ 3.100 – € 3.700 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, infra en ondergrondse infra.",
+    "niveau": "Kandidaat is senior, vacature is medior; overgekwalificeerd.",
+    "certificaten": "Kandidaat heeft VOL-VCA, vacature vraagt VCA basis.",
+    "ervaring": "Kandidaat heeft 9 jaar ervaring, minimaal 3 vereist.",
+    "afstand": "Afstand van 45 km overschrijdt de max van 40 km.",
+    "rijbewijs": "Kandidaat heeft CE, vacature vraagt B.",
+    "semantisch": "Redelijke aansluiting, maar niet optimaal."
+   },
+   "oordeel": "Afstand en niveau zijn probleem, niet voorstellen."
+  }
+ ],
+ "alle_scores": {
+  "V02": 99.3,
+  "V17": 88.0,
+  "V19": 78.9,
+  "V01": 78.6,
+  "V13": 78.3,
+  "V03": 77.4,
+  "V06": 65.9,
+  "V11": 64.3,
+  "V15": 61.6,
+  "V05": 59.5,
+  "V04": 42.4,
+  "V18": 33.2,
+  "V12": 31.5,
+  "V07": 29.3,
+  "V14": 28.1,
+  "V09": 25.9,
+  "V16": 24.8,
+  "V20": 23.7,
+  "V08": 20.5,
+  "V10": 15.3
+ },
+ "geen_sterke_match": false,
+ "timings": {
+  "extractie_s": 5.4,
+  "matching_s": 0.06,
+  "uitleg_s": 5.09
+ },
+ "usage": {
+  "extractie": {
+   "latency_s": 0.004,
+   "api_latency_s": 5.399,
+   "input_tokens": 2214,
+   "output_tokens": 373,
+   "cost_usd": 0.0005559,
+   "attempts": 1,
+   "cached": true,
+   "model": "gpt-4o-mini"
+  },
+  "embedding": {
+   "model": "text-embedding-3-small",
+   "latency_s": 0.0,
+   "input_tokens": 0,
+   "cost_usd": 0.0,
+   "cached": true,
+   "n_api": 0
+  },
+  "uitleg": {
+   "model": "gpt-4o-mini",
+   "latency_s": 5.095,
+   "input_tokens": 1823,
+   "output_tokens": 462,
+   "cost_usd": 0.00055065,
+   "cached": true
+  }
+ },
+ "kosten_usd": 0.001107,
+ "uit_cache": true
+}

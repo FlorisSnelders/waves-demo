@@ -1,0 +1,277 @@
+{
+ "bron": "t10_joost",
+ "transcript_hash": "9031f49a1643eb30",
+ "verwerkt_op": "2026-12-14T00:27:41",
+ "model": "gpt-4o-mini",
+ "embed_model": "text-embedding-3-small",
+ "profiel": {
+  "naam": "Joost Mertens",
+  "woonplaats": "Oosterhout",
+  "max_reisafstand_km": 30,
+  "vakgebied": "uitvoering",
+  "huidige_functie": "uitvoerder",
+  "huidige_werkgever": null,
+  "ervaring_jaren": 6.0,
+  "opleiding": "MBO 4 GWW",
+  "certificaten": [
+   "VOL-VCA"
+  ],
+  "rijbewijs": "B",
+  "eigen_vervoer": null,
+  "machines_tools": [
+   "GPS"
+  ],
+  "beschikbaar_per": null,
+  "opzegtermijn": "1 maand",
+  "reden_vertrek": null,
+  "salariswens_bruto_maand": 4300,
+  "samenvatting": "Joost Mertens is een ervaren uitvoerder met zes jaar ervaring in de riolering en bestrating. Hij heeft een MBO 4 GWW opleiding afgerond en beschikt over een VOL VCA certificaat. Joost is momenteel werkzaam bij een klein bedrijf in Oosterhout en is op zoek naar een nieuwe uitdaging bij een groter bedrijf, bij voorkeur als uitvoerder.",
+  "red_flags": [],
+  "ontbrekende_info": [],
+  "vervolgacties": [
+   {
+    "actie": "Kijk naar vacatures in Breda",
+    "deadline": null
+   }
+  ],
+  "niveau": "medior"
+ },
+ "team": "Team Uitvoering",
+ "matches": [
+  {
+   "vacature_id": "V05",
+   "titel": "Assistent Uitvoerder GWW",
+   "werkgever": "Baronie Wegen & Riolering B.V.",
+   "plaats": "Breda",
+   "vakgebied": "uitvoering",
+   "score": 97.0,
+   "semantisch": 1.0,
+   "filter_fit": 0.95,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Uitvoering)"
+    },
+    "niveau": {
+     "score": 0.5,
+     "waarschuwing": "⚠ Overgekwalificeerd: 6 jaar ervaring voor assistent-functie",
+     "detail": "Kandidaat medior (6 jaar ervaring), vacature junior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VOL-VCA; kandidaat: VOL-VCA"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "6 jaar relevante ervaring, minimaal 2 vereist"
+    },
+    "afstand": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Oosterhout → Breda: ca. 13 km over de weg (max 30)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist B, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting sterk (cosine 0.80; relatief binnen de vacatureset 1.00; na correctie 1.00)"
+    }
+   },
+   "afstand_km": 13.4,
+   "salaris_indicatie": "€ 3.300 – € 3.900 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, uitvoering",
+    "niveau": "Kandidaat is medior, vacature is junior",
+    "certificaten": "VOL-VCA is vereist en aanwezig",
+    "ervaring": "6 jaar ervaring, meer dan de 2 jaar vereist",
+    "afstand": "Afstand is 13 km, binnen de 30 km",
+    "rijbewijs": "Rijbewijs B is vereist en aanwezig",
+    "semantisch": "Sterke inhoudelijke aansluiting met de vacature"
+   },
+   "oordeel": "Joost is overgekwalificeerd, maar kan overwogen worden."
+  },
+  {
+   "vacature_id": "V11",
+   "titel": "Uitvoerder GWW",
+   "werkgever": "Kreekrand Civiel B.V.",
+   "plaats": "Breda",
+   "vakgebied": "uitvoering",
+   "score": 95.9,
+   "semantisch": 0.973,
+   "filter_fit": 0.95,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Uitvoering)"
+    },
+    "niveau": {
+     "score": 0.5,
+     "waarschuwing": "⚠ Ondergekwalificeerd: 6 jaar ervaring voor senior-functie",
+     "detail": "Kandidaat medior (6 jaar ervaring), vacature senior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VOL-VCA; kandidaat: VOL-VCA"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "6 jaar relevante ervaring, minimaal 5 vereist"
+    },
+    "afstand": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Oosterhout → Breda: ca. 13 km over de weg (max 30)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist B, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 0.973,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting sterk (cosine 0.80; relatief binnen de vacatureset 0.97; na correctie 0.97)"
+    }
+   },
+   "afstand_km": 13.4,
+   "salaris_indicatie": "€ 4.300 – € 5.400 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, uitvoering",
+    "niveau": "Kandidaat is medior, vacature is senior",
+    "certificaten": "VOL-VCA is vereist en aanwezig",
+    "ervaring": "6 jaar ervaring, voldoet aan de 5 jaar eis",
+    "afstand": "Afstand is 13 km, binnen de 30 km",
+    "rijbewijs": "Rijbewijs B is vereist en aanwezig",
+    "semantisch": "Sterke inhoudelijke aansluiting met de vacature"
+   },
+   "oordeel": "Joost is ondergekwalificeerd voor deze senior functie."
+  },
+  {
+   "vacature_id": "V06",
+   "titel": "Uitvoerder Riolering & Wegenbouw",
+   "werkgever": "Hartveld GWW B.V.",
+   "plaats": "Tilburg",
+   "vakgebied": "uitvoering",
+   "score": 94.0,
+   "semantisch": 0.924,
+   "filter_fit": 0.95,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Uitvoering)"
+    },
+    "niveau": {
+     "score": 0.5,
+     "waarschuwing": "⚠ Ondergekwalificeerd: 6 jaar ervaring voor senior-functie",
+     "detail": "Kandidaat medior (6 jaar ervaring), vacature senior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VOL-VCA; kandidaat: VOL-VCA"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "6 jaar relevante ervaring, minimaal 5 vereist"
+    },
+    "afstand": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Oosterhout → Tilburg: ca. 24 km over de weg (max 30)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist B, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 0.924,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting sterk (cosine 0.78; relatief binnen de vacatureset 0.92; na correctie 0.92)"
+    }
+   },
+   "afstand_km": 24.5,
+   "salaris_indicatie": "€ 4.200 – € 5.300 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, uitvoering",
+    "niveau": "Kandidaat is medior, vacature is senior",
+    "certificaten": "VOL-VCA is vereist en aanwezig",
+    "ervaring": "6 jaar ervaring, voldoet aan de 5 jaar eis",
+    "afstand": "Afstand is 24 km, binnen de 30 km",
+    "rijbewijs": "Rijbewijs B is vereist en aanwezig",
+    "semantisch": "Sterke inhoudelijke aansluiting met de vacature"
+   },
+   "oordeel": "Joost is ondergekwalificeerd voor deze senior functie."
+  }
+ ],
+ "alle_scores": {
+  "V05": 97.0,
+  "V11": 95.9,
+  "V06": 94.0,
+  "V15": 68.7,
+  "V19": 68.6,
+  "V13": 67.6,
+  "V02": 55.5,
+  "V01": 52.0,
+  "V03": 50.7,
+  "V04": 49.4,
+  "V17": 46.4,
+  "V12": 36.1,
+  "V18": 33.0,
+  "V09": 28.5,
+  "V07": 24.1,
+  "V14": 23.9,
+  "V16": 21.8,
+  "V08": 20.9,
+  "V10": 18.3,
+  "V20": 11.4
+ },
+ "geen_sterke_match": false,
+ "timings": {
+  "extractie_s": 5.1,
+  "matching_s": 0.05,
+  "uitleg_s": 5.81
+ },
+ "usage": {
+  "extractie": {
+   "latency_s": 0.009,
+   "api_latency_s": 5.102,
+   "input_tokens": 1854,
+   "output_tokens": 304,
+   "cost_usd": 0.0004605,
+   "attempts": 1,
+   "cached": true,
+   "model": "gpt-4o-mini"
+  },
+  "embedding": {
+   "model": "text-embedding-3-small",
+   "latency_s": 0.0,
+   "input_tokens": 0,
+   "cost_usd": 0.0,
+   "cached": true,
+   "n_api": 0
+  },
+  "uitleg": {
+   "model": "gpt-4o-mini",
+   "latency_s": 5.809,
+   "input_tokens": 1793,
+   "output_tokens": 414,
+   "cost_usd": 0.0005173499999999999,
+   "cached": true
+  }
+ },
+ "kosten_usd": 0.000978,
+ "uit_cache": true
+}

@@ -1,0 +1,34 @@
+Recruiter: Goedemiddag, met Waves, team Werkvoorbereiding. Spreek ik met Mohamed?
+Kandidaat: Ja, dat klopt. Goedemiddag.
+Recruiter: Je had op LinkedIn gereageerd op een bericht van ons. Is dit een goed moment?
+Kandidaat: Ja hoor. Ik zit in de auto, op de handsfree. Ik hoor je goed.
+Recruiter: Fijn. Vertel eens wat je nu doet.
+Kandidaat: Ik ben werkvoorbereider bij een netwerkaannemer in Utrecht. Kabels en leidingen. Vooral voor de netbeheerder, middenspanning, laagspanning, en een beetje gas.
+Recruiter: Hoe lang doe je dat al?
+Kandidaat: Vijf jaar. Daarvoor was ik tekenaar, maar dat was maar een jaartje, tijdens mijn studie eigenlijk.
+Recruiter: En wat zijn je taken?
+Kandidaat: Tracés tekenen in AutoCAD, KLIC-meldingen doen, vergunningen aanvragen bij de gemeente. Werkmappen maken voor de uitvoering. En materiaal bestellen. Planning in MS Project, en veel Excel natuurlijk.
+Recruiter: Herkenbaar. Wat is je opleiding?
+Kandidaat: MBO 4 Civiele Techniek. En ik ben begonnen aan de HBO in deeltijd, maar daar ben ik mee gestopt. Te druk met werk en de kinderen.
+Recruiter: Snap ik. Welke certificaten heb je?
+Kandidaat: VCA. Gewoon basis. Meer heb ik voor mijn werk niet nodig.
+Recruiter: En je rijbewijs?
+Kandidaat: B. Ik heb nu een auto van de zaak, maar ik heb ook een eigen auto.
+Recruiter: Waar woon je?
+Kandidaat: Lelystad. En dat is precies het probleem, ik rij elke dag naar Utrecht. Dat is soms anderhalf uur heen in de file bij eh... Muiderberg, die hele A6, A1. Echt verschrikkelijk.
+Recruiter: Ja, dat is een slechte route. Wat zou je maximale reisafstand zijn?
+Kandidaat: Almere, Lelystad, Zwolle eventueel. Ik zeg max 45 kilometer.
+Recruiter: Ik heb namelijk een vacature in Almere. Werkvoorbereider kabels en leidingen, voor netbeheerders in Flevoland en Noord-Holland.
+Kandidaat: Oh, dat klinkt eigenlijk precies goed. Almere is twintig minuten voor mij.
+Recruiter: Wat is je opzegtermijn?
+Kandidaat: Een maand.
+Recruiter: En ben je ook nog met andere partijen in gesprek?
+Kandidaat: Eén ander bureau heeft me gebeld, maar daar heb ik nog niks mee gedaan. Ik wil eerst zien wat er is.
+Recruiter: Helder. Hoe zou je je eigen sterke punt omschrijven?
+Kandidaat: Ik ben heel precies. Als ik een werkmap maak, dan klopt die. De uitvoerders bellen mij nooit met vragen. Nou ja, bijna nooit, haha.
+Recruiter: Haha, dat horen ze graag. Ik wil graag je CV ontvangen, en dan stuur ik je de vacature. Kun je volgende week dinsdag of donderdag voor een gesprek in Almere?
+Kandidaat: Donderdag is beter. Dinsdag heb ik een oplevering.
+Recruiter: Dan probeer ik donderdag. Ik mail je vandaag nog de vacature.
+Kandidaat: Top. Mijn CV stuur ik vanavond.
+Recruiter: Super, dank je wel Mohamed. Rij voorzichtig.
+Kandidaat: Doe ik, doei.

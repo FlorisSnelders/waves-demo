@@ -1,0 +1,279 @@
+{
+ "bron": "t02_rob",
+ "transcript_hash": "ed99a14b748a2872",
+ "verwerkt_op": "2026-12-14T00:27:41",
+ "model": "gpt-4o-mini",
+ "embed_model": "text-embedding-3-small",
+ "profiel": {
+  "naam": "Rob van Dalen",
+  "woonplaats": "Eindhoven",
+  "max_reisafstand_km": 60,
+  "vakgebied": "uitvoering",
+  "huidige_functie": "uitvoerder",
+  "huidige_werkgever": null,
+  "ervaring_jaren": 11.0,
+  "opleiding": "MBO 4 Infra, uitvoerder GWW",
+  "certificaten": [
+   "VOL-VCA"
+  ],
+  "rijbewijs": "B",
+  "eigen_vervoer": true,
+  "machines_tools": [
+   "MS Project"
+  ],
+  "beschikbaar_per": null,
+  "opzegtermijn": "2 maanden",
+  "reden_vertrek": "Het bedrijf groeit niet meer. Ik doe al jaren dezelfde wijken. Ik wil weer eens een groot project, een hele herinrichting.",
+  "salariswens_bruto_maand": 5200,
+  "samenvatting": "Rob van Dalen is een ervaren uitvoerder met elf jaar ervaring in de wegenbouw en klimaatadaptatie. Hij heeft een MBO 4 Infra opleiding en een opleiding tot uitvoerder GWW afgerond. Rob is momenteel werkzaam bij een aannemer in Eindhoven en is op zoek naar een nieuwe uitdaging met grotere projecten.",
+  "red_flags": [
+   "BHV-certificaat is verlopen"
+  ],
+  "ontbrekende_info": [],
+  "vervolgacties": [
+   {
+    "actie": "Recruiter kijkt naar passende vacatures in Brabant",
+    "deadline": null
+   }
+  ],
+  "niveau": "senior"
+ },
+ "team": "Team Uitvoering",
+ "matches": [
+  {
+   "vacature_id": "V06",
+   "titel": "Uitvoerder Riolering & Wegenbouw",
+   "werkgever": "Hartveld GWW B.V.",
+   "plaats": "Tilburg",
+   "vakgebied": "uitvoering",
+   "score": 99.3,
+   "semantisch": 0.984,
+   "filter_fit": 1.0,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Uitvoering)"
+    },
+    "niveau": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Kandidaat senior (11 jaar ervaring), vacature senior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VOL-VCA; kandidaat: VOL-VCA"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "11 jaar relevante ervaring, minimaal 5 vereist"
+    },
+    "afstand": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Eindhoven → Tilburg: ca. 38 km over de weg (max 60)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist B, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 0.984,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting sterk (cosine 0.80; relatief binnen de vacatureset 0.98; na correctie 0.98)"
+    }
+   },
+   "afstand_km": 37.8,
+   "salaris_indicatie": "€ 4.200 – € 5.300 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, uitvoerder",
+    "niveau": "Kandidaat is senior, vacature ook senior",
+    "certificaten": "VOL-VCA is vereist en aanwezig",
+    "ervaring": "11 jaar ervaring, meer dan voldoende",
+    "afstand": "38 km van Eindhoven naar Tilburg",
+    "rijbewijs": "Rijbewijs B is vereist en aanwezig",
+    "semantisch": "Sterke inhoudelijke aansluiting met de vacature"
+   },
+   "oordeel": "Zeer goede match, zeker voorstellen."
+  },
+  {
+   "vacature_id": "V11",
+   "titel": "Uitvoerder GWW",
+   "werkgever": "Kreekrand Civiel B.V.",
+   "plaats": "Breda",
+   "vakgebied": "uitvoering",
+   "score": 97.6,
+   "semantisch": 1.0,
+   "filter_fit": 0.961,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Uitvoering)"
+    },
+    "niveau": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Kandidaat senior (11 jaar ervaring), vacature senior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VOL-VCA; kandidaat: VOL-VCA"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "11 jaar relevante ervaring, minimaal 5 vereist"
+    },
+    "afstand": {
+     "score": 0.803,
+     "waarschuwing": "⚠ 66 km, max 60",
+     "detail": "Eindhoven → Breda: ca. 66 km over de weg (max 60)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist B, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting sterk (cosine 0.81; relatief binnen de vacatureset 1.00; na correctie 1.00)"
+    }
+   },
+   "afstand_km": 65.9,
+   "salaris_indicatie": "€ 4.300 – € 5.400 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, uitvoerder",
+    "niveau": "Kandidaat is senior, vacature ook senior",
+    "certificaten": "VOL-VCA is vereist en aanwezig",
+    "ervaring": "11 jaar ervaring, meer dan voldoende",
+    "afstand": "66 km van Eindhoven naar Breda, te ver",
+    "rijbewijs": "Rijbewijs B is vereist en aanwezig",
+    "semantisch": "Sterke inhoudelijke aansluiting met de vacature"
+   },
+   "oordeel": "Afstand is te groot, eerst afstand bespreken."
+  },
+  {
+   "vacature_id": "V05",
+   "titel": "Assistent Uitvoerder GWW",
+   "werkgever": "Baronie Wegen & Riolering B.V.",
+   "plaats": "Breda",
+   "vakgebied": "uitvoering",
+   "score": 91.5,
+   "semantisch": 0.982,
+   "filter_fit": 0.871,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Uitvoering)"
+    },
+    "niveau": {
+     "score": 0.1,
+     "waarschuwing": "⚠ Overgekwalificeerd: 11 jaar ervaring voor assistent-functie",
+     "detail": "Kandidaat senior (11 jaar ervaring), vacature junior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VOL-VCA; kandidaat: VOL-VCA"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "11 jaar relevante ervaring, minimaal 2 vereist"
+    },
+    "afstand": {
+     "score": 0.803,
+     "waarschuwing": "⚠ 66 km, max 60",
+     "detail": "Eindhoven → Breda: ca. 66 km over de weg (max 60)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist B, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 0.982,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting sterk (cosine 0.80; relatief binnen de vacatureset 0.98; na correctie 0.98)"
+    }
+   },
+   "afstand_km": 65.9,
+   "salaris_indicatie": "€ 3.300 – € 3.900 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, uitvoerder",
+    "niveau": "Kandidaat is senior, vacature is junior",
+    "certificaten": "VOL-VCA is vereist en aanwezig",
+    "ervaring": "11 jaar ervaring, meer dan voldoende",
+    "afstand": "66 km van Eindhoven naar Breda, te ver",
+    "rijbewijs": "Rijbewijs B is vereist en aanwezig",
+    "semantisch": "Sterke inhoudelijke aansluiting met de vacature"
+   },
+   "oordeel": "Overgekwalificeerd voor deze functie, niet voorstellen."
+  }
+ ],
+ "alle_scores": {
+  "V06": 99.3,
+  "V11": 97.6,
+  "V05": 91.5,
+  "V15": 65.3,
+  "V19": 59.4,
+  "V13": 58.3,
+  "V17": 56.7,
+  "V04": 51.4,
+  "V02": 50.8,
+  "V01": 50.5,
+  "V03": 49.3,
+  "V12": 34.9,
+  "V09": 31.4,
+  "V16": 29.0,
+  "V18": 28.2,
+  "V10": 27.3,
+  "V14": 27.3,
+  "V08": 24.0,
+  "V07": 23.2,
+  "V20": 15.8
+ },
+ "geen_sterke_match": false,
+ "timings": {
+  "extractie_s": 5.8,
+  "matching_s": 0.05,
+  "uitleg_s": 4.99
+ },
+ "usage": {
+  "extractie": {
+   "latency_s": 0.011,
+   "api_latency_s": 5.804,
+   "input_tokens": 1892,
+   "output_tokens": 334,
+   "cost_usd": 0.00048420000000000006,
+   "attempts": 1,
+   "cached": true,
+   "model": "gpt-4o-mini"
+  },
+  "embedding": {
+   "model": "text-embedding-3-small",
+   "latency_s": 0.0,
+   "input_tokens": 0,
+   "cost_usd": 0.0,
+   "cached": true,
+   "n_api": 0
+  },
+  "uitleg": {
+   "model": "gpt-4o-mini",
+   "latency_s": 4.985,
+   "input_tokens": 1774,
+   "output_tokens": 381,
+   "cost_usd": 0.0004946999999999999,
+   "cached": true
+  }
+ },
+ "kosten_usd": 0.000979,
+ "uit_cache": true
+}

@@ -1,0 +1,278 @@
+{
+ "bron": "t01_sander",
+ "transcript_hash": "3ca97bc3472a3e04",
+ "verwerkt_op": "2026-12-14T00:27:41",
+ "model": "gpt-4o-mini",
+ "embed_model": "text-embedding-3-small",
+ "profiel": {
+  "naam": "Sander",
+  "woonplaats": "Gorinchem",
+  "max_reisafstand_km": 45,
+  "vakgebied": "infra",
+  "huidige_functie": "grondwerker",
+  "huidige_werkgever": null,
+  "ervaring_jaren": 4.0,
+  "opleiding": "VMBO, en toen MBO 2 infra",
+  "certificaten": [
+   "VCA basis"
+  ],
+  "rijbewijs": "B",
+  "eigen_vervoer": null,
+  "machines_tools": [
+   "mini graver",
+   "trilplaat"
+  ],
+  "beschikbaar_per": null,
+  "opzegtermijn": "1 maand",
+  "reden_vertrek": "reistijd en wens om bij een bedrijf zelf in dienst te zijn",
+  "salariswens_bruto_maand": 3100,
+  "samenvatting": "Sander is een ervaren grondwerker met vier jaar ervaring in het aanleggen van kabels en leidingen, voornamelijk voor gas en water. Hij heeft een VCA basis certificaat en werkt met een mini graver en trilplaat. Sander zoekt een nieuwe uitdaging dichter bij huis vanwege zijn huidige lange reistijd.",
+  "red_flags": [],
+  "ontbrekende_info": [],
+  "vervolgacties": [
+   {
+    "actie": "Recruiter zoekt passende vacatures en stuurt informatie door",
+    "deadline": null
+   }
+  ],
+  "niveau": "medior"
+ },
+ "team": "Team Infra / ondergrondse infra",
+ "matches": [
+  {
+   "vacature_id": "V13",
+   "titel": "Grondwerker Kabels & Leidingen",
+   "werkgever": "Zwaluwhoek Kabelbouw B.V.",
+   "plaats": "Breda",
+   "vakgebied": "infra",
+   "score": 100.0,
+   "semantisch": 1.0,
+   "filter_fit": 1.0,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Infra / ondergrondse infra)"
+    },
+    "niveau": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Kandidaat medior (4 jaar ervaring), vacature medior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VCA basis; kandidaat: VCA basis"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "4 jaar relevante ervaring, minimaal 2 vereist"
+    },
+    "afstand": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Gorinchem → Breda: ca. 42 km over de weg (max 45)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist B, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting sterk (cosine 0.82; relatief binnen de vacatureset 1.00; na correctie 1.00)"
+    }
+   },
+   "afstand_km": 41.7,
+   "salaris_indicatie": "€ 2.700 – € 3.200 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, infra is perfect",
+    "niveau": "Kandidaat is medior, dat past goed",
+    "certificaten": "VCA basis is vereist en aanwezig",
+    "ervaring": "4 jaar ervaring, meer dan minimaal vereist",
+    "afstand": "Afstand van 42 km is binnen de limiet",
+    "rijbewijs": "Rijbewijs B is vereist en aanwezig",
+    "semantisch": "Sterke aansluiting tussen ervaring en functie-inhoud"
+   },
+   "oordeel": "Zeer goede match, direct voorstellen."
+  },
+  {
+   "vacature_id": "V01",
+   "titel": "Grondwerker kabels & leidingen",
+   "werkgever": "Klaverveld Infra B.V.",
+   "plaats": "Rotterdam",
+   "vakgebied": "infra",
+   "score": 99.0,
+   "semantisch": 0.993,
+   "filter_fit": 0.988,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Infra / ondergrondse infra)"
+    },
+    "niveau": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Kandidaat medior (4 jaar ervaring), vacature medior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VCA basis; kandidaat: VCA basis"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "4 jaar relevante ervaring, minimaal 2 vereist"
+    },
+    "afstand": {
+     "score": 0.938,
+     "waarschuwing": "⚠ 46 km, max 45",
+     "detail": "Gorinchem → Rotterdam: ca. 46 km over de weg (max 45)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist B, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 0.993,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting sterk (cosine 0.82; relatief binnen de vacatureset 0.99; na correctie 0.99)"
+    }
+   },
+   "afstand_km": 46.4,
+   "salaris_indicatie": "€ 2.800 – € 3.300 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, infra is perfect",
+    "niveau": "Kandidaat is medior, dat past goed",
+    "certificaten": "VCA basis is vereist en aanwezig",
+    "ervaring": "4 jaar ervaring, meer dan minimaal vereist",
+    "afstand": "Afstand van 46 km is net te ver",
+    "rijbewijs": "Rijbewijs B is vereist en aanwezig",
+    "semantisch": "Sterke aansluiting tussen ervaring en functie-inhoud"
+   },
+   "oordeel": "Afstand is een probleem, eerst dit checken."
+  },
+  {
+   "vacature_id": "V19",
+   "titel": "Machinist Mobiele Graafmachine",
+   "werkgever": "Heikant Grondverzet B.V.",
+   "plaats": "Tilburg",
+   "vakgebied": "infra",
+   "score": 91.3,
+   "semantisch": 0.783,
+   "filter_fit": 1.0,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Infra / ondergrondse infra)"
+    },
+    "niveau": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Kandidaat medior (4 jaar ervaring), vacature medior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VCA basis; kandidaat: VCA basis"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "4 jaar relevante ervaring, minimaal 3 vereist"
+    },
+    "afstand": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Gorinchem → Tilburg: ca. 41 km over de weg (max 45)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist B, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 0.783,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting sterk (cosine 0.77; relatief binnen de vacatureset 0.78; na correctie 0.78)"
+    }
+   },
+   "afstand_km": 41.1,
+   "salaris_indicatie": "€ 3.100 – € 3.700 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, infra is perfect",
+    "niveau": "Kandidaat is medior, dat past goed",
+    "certificaten": "VCA basis is vereist en aanwezig",
+    "ervaring": "4 jaar ervaring, meer dan minimaal vereist",
+    "afstand": "Afstand van 41 km is binnen de limiet",
+    "rijbewijs": "Rijbewijs B is vereist en aanwezig",
+    "semantisch": "Redelijke aansluiting, maar minder sterk dan andere vacatures"
+   },
+   "oordeel": "Goede match, maar minder sterk; overweeg andere opties."
+  }
+ ],
+ "alle_scores": {
+  "V13": 100.0,
+  "V01": 99.0,
+  "V19": 91.3,
+  "V03": 75.4,
+  "V02": 68.1,
+  "V15": 63.4,
+  "V17": 58.8,
+  "V04": 56.8,
+  "V06": 53.7,
+  "V05": 53.0,
+  "V11": 47.5,
+  "V18": 40.6,
+  "V12": 39.7,
+  "V07": 37.2,
+  "V14": 37.2,
+  "V09": 26.1,
+  "V16": 23.7,
+  "V20": 22.4,
+  "V08": 20.0,
+  "V10": 19.8
+ },
+ "geen_sterke_match": false,
+ "timings": {
+  "extractie_s": 5.88,
+  "matching_s": 0.06,
+  "uitleg_s": 5.42
+ },
+ "usage": {
+  "extractie": {
+   "latency_s": 0.015,
+   "api_latency_s": 5.879,
+   "input_tokens": 2000,
+   "output_tokens": 324,
+   "cost_usd": 0.0004944,
+   "attempts": 1,
+   "cached": true,
+   "model": "gpt-4o-mini"
+  },
+  "embedding": {
+   "model": "text-embedding-3-small",
+   "latency_s": 0.0,
+   "input_tokens": 0,
+   "cost_usd": 0.0,
+   "cached": true,
+   "n_api": 0
+  },
+  "uitleg": {
+   "model": "gpt-4o-mini",
+   "latency_s": 5.424,
+   "input_tokens": 1757,
+   "output_tokens": 405,
+   "cost_usd": 0.00050655,
+   "cached": true
+  }
+ },
+ "kosten_usd": 0.001001,
+ "uit_cache": true
+}

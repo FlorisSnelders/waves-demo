@@ -1,0 +1,284 @@
+{
+ "bron": "15_marco",
+ "transcript_hash": "49a76cf34a7969ee",
+ "verwerkt_op": "2026-12-14T00:27:41",
+ "model": "gpt-4o-mini",
+ "embed_model": "text-embedding-3-small",
+ "profiel": {
+  "naam": "Marco Schouten",
+  "woonplaats": "Schiedam",
+  "max_reisafstand_km": null,
+  "vakgebied": "infra",
+  "huidige_functie": "grondwerker",
+  "huidige_werkgever": "een aannemer in Vlaardingen",
+  "ervaring_jaren": 10.0,
+  "opleiding": null,
+  "certificaten": [
+   "VCA basis"
+  ],
+  "rijbewijs": "onbekend",
+  "eigen_vervoer": null,
+  "machines_tools": [
+   "minigraver",
+   "mobiele kraan"
+  ],
+  "beschikbaar_per": null,
+  "opzegtermijn": null,
+  "reden_vertrek": "Wil dichter bij huis werken.",
+  "salariswens_bruto_maand": null,
+  "samenvatting": "Marco Schouten is een ervaren grondwerker met tien jaar ervaring in het vak. Hij werkt momenteel bij een aannemer in Vlaardingen, maar is op zoek naar een functie dichter bij huis vanwege lange reistijden naar projecten in Brabant. Hij heeft een VCA-certificaat en is bekend met het werken op een minigraver en mobiele kraan.",
+  "red_flags": [],
+  "ontbrekende_info": [
+   "Salaris niet besproken",
+   "Opzegtermijn niet besproken",
+   "Rijbewijs niet besproken",
+   "Maximale reisafstand niet besproken",
+   "Opleiding niet besproken"
+  ],
+  "vervolgacties": [
+   {
+    "actie": "Recruiter belt Marco terug na zessen",
+    "deadline": null
+   }
+  ],
+  "niveau": "senior"
+ },
+ "team": "Team Infra / ondergrondse infra",
+ "matches": [
+  {
+   "vacature_id": "V01",
+   "titel": "Grondwerker kabels & leidingen",
+   "werkgever": "Klaverveld Infra B.V.",
+   "plaats": "Rotterdam",
+   "vakgebied": "infra",
+   "score": 86.9,
+   "semantisch": 0.807,
+   "filter_fit": 0.91,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Infra / ondergrondse infra)"
+    },
+    "niveau": {
+     "score": 0.5,
+     "waarschuwing": "⚠ Overgekwalificeerd: 10 jaar ervaring voor medior-functie",
+     "detail": "Kandidaat senior (10 jaar ervaring), vacature medior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VCA basis; kandidaat: VCA basis"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "10 jaar relevante ervaring, minimaal 2 vereist"
+    },
+    "afstand": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Schiedam → Rotterdam: ca. 7 km over de weg (max 50 (standaard))"
+    },
+    "rijbewijs": {
+     "score": 0.6,
+     "waarschuwing": "⚠ Rijbewijs niet besproken (vereist: B)",
+     "detail": "Vereist B, kandidaat onbekend"
+    },
+    "semantisch": {
+     "score": 0.807,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting redelijk (cosine 0.72; relatief binnen de vacatureset 0.81; na correctie 0.81)"
+    }
+   },
+   "afstand_km": 7.1,
+   "salaris_indicatie": "€ 2.800 – € 3.300 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, infra is perfect",
+    "niveau": "Overgekwalificeerd voor medior functie",
+    "certificaten": "VCA basis is vereist en aanwezig",
+    "ervaring": "10 jaar ervaring, meer dan genoeg",
+    "afstand": "Slechts 7 km van Schiedam",
+    "rijbewijs": "Onbekend, B is vereist",
+    "semantisch": "Redelijke aansluiting op functie-inhoud"
+   },
+   "oordeel": "Voorstellen, maar rijbewijs bespreken."
+  },
+  {
+   "vacature_id": "V13",
+   "titel": "Grondwerker Kabels & Leidingen",
+   "werkgever": "Zwaluwhoek Kabelbouw B.V.",
+   "plaats": "Breda",
+   "vakgebied": "infra",
+   "score": 85.3,
+   "semantisch": 0.889,
+   "filter_fit": 0.829,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Infra / ondergrondse infra)"
+    },
+    "niveau": {
+     "score": 0.5,
+     "waarschuwing": "⚠ Overgekwalificeerd: 10 jaar ervaring voor medior-functie",
+     "detail": "Kandidaat senior (10 jaar ervaring), vacature medior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VCA basis; kandidaat: VCA basis"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "10 jaar relevante ervaring, minimaal 2 vereist"
+    },
+    "afstand": {
+     "score": 0.596,
+     "waarschuwing": "⚠ 60 km, max 50 (standaard)",
+     "detail": "Schiedam → Breda: ca. 60 km over de weg (max 50 (standaard))"
+    },
+    "rijbewijs": {
+     "score": 0.6,
+     "waarschuwing": "⚠ Rijbewijs niet besproken (vereist: B)",
+     "detail": "Vereist B, kandidaat onbekend"
+    },
+    "semantisch": {
+     "score": 0.889,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting redelijk (cosine 0.74; relatief binnen de vacatureset 0.89; na correctie 0.89)"
+    }
+   },
+   "afstand_km": 60.1,
+   "salaris_indicatie": "€ 2.700 – € 3.200 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, infra is perfect",
+    "niveau": "Overgekwalificeerd voor medior functie",
+    "certificaten": "VCA basis is vereist en aanwezig",
+    "ervaring": "10 jaar ervaring, meer dan genoeg",
+    "afstand": "Afstand van 60 km is aan de hoge kant",
+    "rijbewijs": "Onbekend, B is vereist",
+    "semantisch": "Redelijke aansluiting op functie-inhoud"
+   },
+   "oordeel": "Voorstellen, maar afstand en rijbewijs bespreken."
+  },
+  {
+   "vacature_id": "V19",
+   "titel": "Machinist Mobiele Graafmachine",
+   "werkgever": "Heikant Grondverzet B.V.",
+   "plaats": "Tilburg",
+   "vakgebied": "infra",
+   "score": 82.6,
+   "semantisch": 1.0,
+   "filter_fit": 0.71,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Infra / ondergrondse infra)"
+    },
+    "niveau": {
+     "score": 0.5,
+     "waarschuwing": "⚠ Overgekwalificeerd: 10 jaar ervaring voor medior-functie",
+     "detail": "Kandidaat senior (10 jaar ervaring), vacature medior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VCA basis; kandidaat: VCA basis"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "10 jaar relevante ervaring, minimaal 3 vereist"
+    },
+    "afstand": {
+     "score": 0.0,
+     "waarschuwing": "⚠ 81 km, max 50 (standaard)",
+     "detail": "Schiedam → Tilburg: ca. 81 km over de weg (max 50 (standaard))"
+    },
+    "rijbewijs": {
+     "score": 0.6,
+     "waarschuwing": "⚠ Rijbewijs niet besproken (vereist: B)",
+     "detail": "Vereist B, kandidaat onbekend"
+    },
+    "semantisch": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting sterk (cosine 0.77; relatief binnen de vacatureset 1.00; na correctie 1.00)"
+    }
+   },
+   "afstand_km": 81.3,
+   "salaris_indicatie": "€ 3.100 – € 3.700 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, infra is perfect",
+    "niveau": "Overgekwalificeerd voor medior functie",
+    "certificaten": "VCA basis is vereist en aanwezig",
+    "ervaring": "10 jaar ervaring, meer dan genoeg",
+    "afstand": "Afstand van 81 km is te ver",
+    "rijbewijs": "Onbekend, B is vereist",
+    "semantisch": "Sterke aansluiting op functie-inhoud"
+   },
+   "oordeel": "Niet voorstellen vanwege te grote afstand."
+  }
+ ],
+ "alle_scores": {
+  "V01": 86.9,
+  "V13": 85.3,
+  "V19": 82.6,
+  "V02": 74.1,
+  "V03": 71.0,
+  "V17": 67.7,
+  "V15": 62.3,
+  "V11": 62.0,
+  "V06": 54.8,
+  "V05": 53.5,
+  "V04": 39.2,
+  "V12": 29.8,
+  "V18": 27.7,
+  "V09": 22.3,
+  "V16": 22.0,
+  "V07": 21.5,
+  "V08": 17.5,
+  "V14": 17.3,
+  "V20": 15.6,
+  "V10": 14.6
+ },
+ "geen_sterke_match": false,
+ "timings": {
+  "extractie_s": 4.17,
+  "matching_s": 0.05,
+  "uitleg_s": 4.09
+ },
+ "usage": {
+  "extractie": {
+   "latency_s": 0.002,
+   "api_latency_s": 4.165,
+   "input_tokens": 1868,
+   "output_tokens": 331,
+   "cost_usd": 0.00047879999999999993,
+   "attempts": 1,
+   "cached": true,
+   "model": "gpt-4o-mini"
+  },
+  "embedding": {
+   "model": "text-embedding-3-small",
+   "latency_s": 0.0,
+   "input_tokens": 0,
+   "cost_usd": 0.0,
+   "cached": true,
+   "n_api": 0
+  },
+  "uitleg": {
+   "model": "gpt-4o-mini",
+   "latency_s": 4.086,
+   "input_tokens": 1868,
+   "output_tokens": 373,
+   "cost_usd": 0.000504,
+   "cached": true
+  }
+ },
+ "kosten_usd": 0.000983,
+ "uit_cache": true
+}

@@ -1,0 +1,36 @@
+Recruiter: Hoi, met Waves. Spreek ik met Tim?
+Kandidaat: Ja, met Tim.
+Recruiter: Hoi Tim. Je had gereageerd op de vacature monteur installatietechniek en energie in Eindhoven. Heb je even?
+Kandidaat: Ja, ik zit in de bus, op weg naar een klant. Ik heb even.
+Recruiter: Wat doe je op dit moment?
+Kandidaat: Ik ben monteur bij een installatiebedrijf in Helmond. Ik doe vooral laadpalen en zonnepanelen. En de laatste tijd steeds meer warmtepompen, de hybride. Zes jaar doe ik dat nu.
+Recruiter: Mooi. Werk je zelfstandig?
+Kandidaat: Ja, meestal alleen of met een leerling. Ik krijg 's ochtends mijn klussen op de tablet en dan ga ik.
+Recruiter: Ook thuisbatterijen?
+Kandidaat: Ja, een paar keer gedaan. Dat wordt steeds meer.
+Recruiter: Opleiding?
+Kandidaat: MBO 3 Elektrotechniek. Eerste monteur, eh, nee, gewoon monteur elektrotechnische installaties.
+Recruiter: Welke certificaten heb je?
+Kandidaat: NEN 3140, ik ben VP. Voldoende... eh, vakbekwaam persoon.
+Recruiter: En VCA?
+Kandidaat: VCA? Nee, die heb ik eigenlijk nooit gehaald. Bij ons in de woningbouw vroeg niemand erom.
+Recruiter: Oké. Dat is wel een eis bij deze werkgever. Maar VCA basis haal je in één dag, dus dat is goed op te lossen.
+Kandidaat: Ja, dat wil ik best doen. Kan dat voor ik begin?
+Recruiter: Ja, ik kan je een cursus aanraden, of ik vraag of de werkgever hem regelt. Rijbewijs?
+Kandidaat: B. Ik rij nu in een bus van de zaak.
+Recruiter: Bij deze werkgever krijg je ook een eigen ingerichte bus. Waar woon je?
+Kandidaat: Helmond. Brandevoort.
+Recruiter: Hoe ver wil je rijden?
+Kandidaat: Max dertig kilometer, half uurtje. Eindhoven is twintig minuten, dat is prima.
+Recruiter: Waarom zoek je iets anders?
+Kandidaat: Ja, het salaris eerlijk gezegd. En de storingsdiensten. Ik zit elke drie weken een week met storingsdienst, en ik heb een dochtertje van één. Dat gaat niet meer.
+Recruiter: Bij deze werkgever zijn storingsdiensten vrijwillig.
+Kandidaat: Echt? Oh, dat is wel heel fijn.
+Recruiter: Wat verdien je nu?
+Kandidaat: 3100 bruto. Ik zou 3300 willen, en geen verplichte storing.
+Recruiter: Dat kan. Opzegtermijn?
+Kandidaat: Een maand.
+Recruiter: Prima. Ik stuur je de vacature en de info over een VCA-cursus. Kun je je CV sturen?
+Kandidaat: Ja, maar ik ben nu op de weg. Vanavond?
+Recruiter: Vanavond is prima. Dan bel ik je morgen even terug om een gesprek in te plannen.
+Kandidaat: Top. Tot morgen.

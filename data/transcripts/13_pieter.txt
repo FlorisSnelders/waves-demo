@@ -1,0 +1,32 @@
+Recruiter: Goedemiddag, met Waves, team Engineering. Spreek ik met Pieter Dijkstra?
+Kandidaat: Ja, dat ben ik.
+Recruiter: Hoi Pieter. Je hebt een open sollicitatie gestuurd. Heb je even tijd?
+Kandidaat: Ja, ik heb tijd. Ik zit in een vergaderruimte, dus het is rustig.
+Recruiter: Vertel eens wat je doet.
+Kandidaat: Ik ben werktuigbouwkundig constructeur bij een machinebouwer in Zwolle. We maken verpakkingsmachines voor de voedingsmiddelenindustrie. Ik doe dat nu acht jaar.
+Recruiter: Welke software gebruik je?
+Kandidaat: SolidWorks, vooral. En ik ken Inventor van vroeger. Ik maak 3D-ontwerpen, sterkteberekeningen, productietekeningen.
+Recruiter: Opleiding?
+Kandidaat: HBO Werktuigbouwkunde, Windesheim.
+Recruiter: En waarom kijk je om je heen?
+Kandidaat: Ik wil graag hybride werken. Bij ons moet je vijf dagen op kantoor zijn. En ik zou graag iets met duurzaamheid doen. Energietransitie, of zoiets.
+Recruiter: Snap ik. Heb je certificaten, VCA bijvoorbeeld?
+Kandidaat: Nee. Ik zit altijd op kantoor. Nou ja, soms in de werkplaats.
+Recruiter: Rijbewijs?
+Kandidaat: B.
+Recruiter: Hoe ver wil je reizen?
+Kandidaat: Niet ver, eigenlijk. Ik woon in Zwolle en ik wil hier blijven. Max 25 kilometer. Dus Zwolle, Kampen, Deventer misschien.
+Recruiter: Oké. En salaris?
+Kandidaat: Ik verdien nu 4200. Ik zou 4500 willen.
+Recruiter: Opzegtermijn?
+Kandidaat: Een maand.
+Recruiter: Eerlijk gezegd, Pieter, de vacatures die ik nu heb zitten allemaal in de infra en de energie, en niet in de regio Zwolle. Werktuigbouwkundig constructeur heb ik op dit moment niet.
+Kandidaat: Oh. Ja, dat dacht ik al een beetje.
+Recruiter: Ik ga wel even navragen bij mijn collega's of ze iets in de pijplijn hebben. Mag ik je in ons bestand houden?
+Kandidaat: Ja, dat is goed.
+Recruiter: Dan zet ik in je profiel: constructeur, SolidWorks, regio Zwolle, hybride. Als er iets langskomt, bel ik je.
+Kandidaat: Prima. Moet ik nog iets doen?
+Recruiter: Als je je CV nog even up-to-date stuurt, dan heb ik de laatste versie.
+Kandidaat: Doe ik.
+Recruiter: Dank je, Pieter. Fijne dag nog.
+Kandidaat: Jij ook.

@@ -1,0 +1,277 @@
+{
+ "bron": "08_sanne",
+ "transcript_hash": "ac23ee4bd3d8fed1",
+ "verwerkt_op": "2026-12-14T00:27:40",
+ "model": "gpt-4o-mini",
+ "embed_model": "text-embedding-3-small",
+ "profiel": {
+  "naam": "Sanne Wijnands",
+  "woonplaats": "Arnhem",
+  "max_reisafstand_km": 35,
+  "vakgebied": "KAM & omgevingsmanagement",
+  "huidige_functie": "KAM-coördinator",
+  "huidige_werkgever": null,
+  "ervaring_jaren": 6.0,
+  "opleiding": "HBO Integrale Veiligheidskunde",
+  "certificaten": [
+   "VOL-VCA",
+   "BHV",
+   "HVK"
+  ],
+  "rijbewijs": "B",
+  "eigen_vervoer": null,
+  "machines_tools": [],
+  "beschikbaar_per": null,
+  "opzegtermijn": "1 maand",
+  "reden_vertrek": "KAM-afdeling wordt gecentraliseerd in Zwolle",
+  "salariswens_bruto_maand": 4600,
+  "samenvatting": "Sanne Wijnands is een ervaren KAM-coördinator met zes jaar ervaring in de GWW-sector. Ze heeft een HBO-opleiding Integrale Veiligheidskunde en beschikt over relevante certificaten zoals HVK, VOL-VCA en BHV. Sanne is op zoek naar een nieuwe uitdaging omdat haar huidige bedrijf de KAM-afdeling centraliseert in Zwolle, wat voor haar niet haalbaar is.",
+  "red_flags": [],
+  "ontbrekende_info": [],
+  "vervolgacties": [
+   {
+    "actie": "CV en kopie HVK-diploma sturen",
+    "deadline": "vanmiddag"
+   }
+  ],
+  "niveau": "medior"
+ },
+ "team": "Team KAM & omgevingsmanagement",
+ "matches": [
+  {
+   "vacature_id": "V08",
+   "titel": "KAM & Veiligheidscoördinator",
+   "werkgever": "Veluwezoom Infra Groep B.V.",
+   "plaats": "Elst",
+   "vakgebied": "KAM & omgevingsmanagement",
+   "score": 98.0,
+   "semantisch": 0.95,
+   "filter_fit": 1.0,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (KAM & omgevingsmanagement)"
+    },
+    "niveau": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Kandidaat medior (6 jaar ervaring), vacature medior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VOL-VCA, MVK, BHV; kandidaat: VOL-VCA, BHV, HVK"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "6 jaar relevante ervaring, minimaal 3 vereist"
+    },
+    "afstand": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Arnhem → Elst: ca. 10 km over de weg (max 35)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist B, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 0.95,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting sterk (cosine 0.79; relatief binnen de vacatureset 0.95; na correctie 0.95)"
+    }
+   },
+   "afstand_km": 10.5,
+   "salaris_indicatie": "€ 3.800 – € 4.700 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, KAM & omgevingsmanagement.",
+    "niveau": "Kandidaat is medior, vacature ook medior.",
+    "certificaten": "Vereiste certificaten zijn aanwezig, inclusief VOL-VCA.",
+    "ervaring": "Kandidaat heeft 6 jaar ervaring, minimaal 3 vereist.",
+    "afstand": "Afstand van Arnhem naar Elst is 10 km, goed binnen max.",
+    "rijbewijs": "Kandidaat heeft rijbewijs B, voldoet aan eis.",
+    "semantisch": "Inhoudelijke aansluiting is sterk."
+   },
+   "oordeel": "Zeer goede match, zeker voorstellen."
+  },
+  {
+   "vacature_id": "V20",
+   "titel": "Senior KAM-adviseur",
+   "werkgever": "Domstad Veiligheid & Infra B.V.",
+   "plaats": "Utrecht",
+   "vakgebied": "KAM & omgevingsmanagement",
+   "score": 83.5,
+   "semantisch": 1.0,
+   "filter_fit": 0.725,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (KAM & omgevingsmanagement)"
+    },
+    "niveau": {
+     "score": 0.5,
+     "waarschuwing": "⚠ Ondergekwalificeerd: 6 jaar ervaring voor senior-functie",
+     "detail": "Kandidaat medior (6 jaar ervaring), vacature senior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VOL-VCA, HVK; kandidaat: VOL-VCA, BHV, HVK"
+    },
+    "ervaring": {
+     "score": 0.75,
+     "waarschuwing": "⚠ 6 jaar ervaring, min. 8",
+     "detail": "6 jaar relevante ervaring, minimaal 8 vereist"
+    },
+    "afstand": {
+     "score": 0.0,
+     "waarschuwing": "⚠ 71 km, max 35",
+     "detail": "Arnhem → Utrecht: ca. 71 km over de weg (max 35)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist B, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting sterk (cosine 0.81; relatief binnen de vacatureset 1.00; na correctie 1.00)"
+    }
+   },
+   "afstand_km": 70.8,
+   "salaris_indicatie": "€ 5.000 – € 6.200 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, KAM & omgevingsmanagement.",
+    "niveau": "Kandidaat is medior, vacature is senior (ondergekwalificeerd).",
+    "certificaten": "Vereiste certificaten zijn aanwezig, inclusief VOL-VCA.",
+    "ervaring": "Kandidaat heeft 6 jaar ervaring, minimaal 8 vereist (tekort).",
+    "afstand": "Afstand van Arnhem naar Utrecht is 71 km, te ver.",
+    "rijbewijs": "Kandidaat heeft rijbewijs B, voldoet aan eis.",
+    "semantisch": "Inhoudelijke aansluiting is sterk."
+   },
+   "oordeel": "Niet voorstellen, ondergekwalificeerd en te ver weg."
+  },
+  {
+   "vacature_id": "V09",
+   "titel": "Omgevingsmanager",
+   "werkgever": "Amstelkade Projecten B.V.",
+   "plaats": "Amsterdam",
+   "vakgebied": "KAM & omgevingsmanagement",
+   "score": 75.2,
+   "semantisch": 0.681,
+   "filter_fit": 0.8,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (KAM & omgevingsmanagement)"
+    },
+    "niveau": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Kandidaat medior (6 jaar ervaring), vacature medior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VCA basis; kandidaat: VOL-VCA, BHV, HVK"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "6 jaar relevante ervaring, minimaal 4 vereist"
+    },
+    "afstand": {
+     "score": 0.0,
+     "waarschuwing": "⚠ 104 km, max 35",
+     "detail": "Arnhem → Amsterdam: ca. 104 km over de weg (max 35)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist B, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 0.681,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting redelijk (cosine 0.70; relatief binnen de vacatureset 0.68; na correctie 0.68)"
+    }
+   },
+   "afstand_km": 104.1,
+   "salaris_indicatie": null,
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, KAM & omgevingsmanagement.",
+    "niveau": "Kandidaat is medior, vacature ook medior.",
+    "certificaten": "Vereiste VCA basis is aanwezig, kandidaat heeft VOL-VCA.",
+    "ervaring": "Kandidaat heeft 6 jaar ervaring, minimaal 4 vereist.",
+    "afstand": "Afstand van Arnhem naar Amsterdam is 104 km, te ver.",
+    "rijbewijs": "Kandidaat heeft rijbewijs B, voldoet aan eis.",
+    "semantisch": "Inhoudelijke aansluiting is redelijk."
+   },
+   "oordeel": "Niet voorstellen, afstand is te groot."
+  }
+ ],
+ "alle_scores": {
+  "V08": 98.0,
+  "V20": 83.5,
+  "V09": 75.2,
+  "V16": 36.7,
+  "V15": 31.2,
+  "V11": 28.9,
+  "V17": 28.9,
+  "V04": 27.1,
+  "V05": 26.9,
+  "V07": 26.4,
+  "V06": 25.0,
+  "V01": 24.0,
+  "V13": 24.0,
+  "V19": 24.0,
+  "V18": 21.0,
+  "V03": 19.7,
+  "V12": 18.6,
+  "V10": 18.0,
+  "V14": 18.0,
+  "V02": 16.8
+ },
+ "geen_sterke_match": false,
+ "timings": {
+  "extractie_s": 4.29,
+  "matching_s": 0.06,
+  "uitleg_s": 5.65
+ },
+ "usage": {
+  "extractie": {
+   "latency_s": 0.002,
+   "api_latency_s": 4.294,
+   "input_tokens": 2197,
+   "output_tokens": 356,
+   "cost_usd": 0.00054315,
+   "attempts": 1,
+   "cached": true,
+   "model": "gpt-4o-mini"
+  },
+  "embedding": {
+   "model": "text-embedding-3-small",
+   "latency_s": 0.0,
+   "input_tokens": 0,
+   "cost_usd": 0.0,
+   "cached": true,
+   "n_api": 0
+  },
+  "uitleg": {
+   "model": "gpt-4o-mini",
+   "latency_s": 5.648,
+   "input_tokens": 1865,
+   "output_tokens": 474,
+   "cost_usd": 0.00056415,
+   "cached": true
+  }
+ },
+ "kosten_usd": 0.001107,
+ "uit_cache": true
+}

@@ -1,0 +1,13 @@
+[theme]
+base = "light"
+primaryColor = "#1E6FD9"          # Waves blue (no waves.svg found; replace with the logo's blue if you add it)
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F2F6FC"
+textColor = "#16202E"
+font = "sans serif"
+
+[client]
+toolbarMode = "minimal"           # hides the Deploy button and the developer menu
+
+[browser]
+gatherUsageStats = false

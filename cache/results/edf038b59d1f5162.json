@@ -1,0 +1,281 @@
+{
+ "bron": "t04_gerrit",
+ "transcript_hash": "edf038b59d1f5162",
+ "verwerkt_op": "2026-12-14T00:27:41",
+ "model": "gpt-4o-mini",
+ "embed_model": "text-embedding-3-small",
+ "profiel": {
+  "naam": "Gerrit Willemsen",
+  "woonplaats": "Nijmegen",
+  "max_reisafstand_km": 30,
+  "vakgebied": "infra",
+  "huidige_functie": "boormeester",
+  "huidige_werkgever": null,
+  "ervaring_jaren": 15.0,
+  "opleiding": "LTS en vakopleiding grond-, water- en wegenbouw",
+  "certificaten": [
+   "VOL-VCA"
+  ],
+  "rijbewijs": "CE",
+  "eigen_vervoer": true,
+  "machines_tools": [
+   "Vermeer D60",
+   "Vermeer D36",
+   "DigiTrak"
+  ],
+  "beschikbaar_per": null,
+  "opzegtermijn": "1 maand",
+  "reden_vertrek": "Bedrijf is overgenomen, lange reistijden naar projecten.",
+  "salariswens_bruto_maand": 4500,
+  "samenvatting": "Gerrit Willemsen is een ervaren boormeester met vijftien jaar ervaring in horizontaal gestuurd boren. Hij woont in Nijmegen en heeft een voorkeur voor een maximale reistijd van een half uur. Gerrit heeft een VOL-VCA certificaat en een CE rijbewijs. Hij is op zoek naar een nieuwe uitdaging omdat zijn huidige werkgever lange reistijden naar projecten vereist.",
+  "red_flags": [],
+  "ontbrekende_info": [
+   "Certificaten niet volledig besproken"
+  ],
+  "vervolgacties": [
+   {
+    "actie": "Stuur cv op",
+    "deadline": "vanavond"
+   }
+  ],
+  "niveau": "senior"
+ },
+ "team": "Team Infra / ondergrondse infra",
+ "matches": [
+  {
+   "vacature_id": "V17",
+   "titel": "Boormeester HDD",
+   "werkgever": "Waalkade Boortechniek B.V.",
+   "plaats": "Nijmegen",
+   "vakgebied": "infra",
+   "score": 100.0,
+   "semantisch": 1.0,
+   "filter_fit": 1.0,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Infra / ondergrondse infra)"
+    },
+    "niveau": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Kandidaat senior (15 jaar ervaring), vacature senior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VOL-VCA; kandidaat: VOL-VCA"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "15 jaar relevante ervaring, minimaal 5 vereist"
+    },
+    "afstand": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Nijmegen → Nijmegen: ca. 0 km over de weg (max 30)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist CE, kandidaat heeft CE"
+    },
+    "semantisch": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting sterk (cosine 0.82; relatief binnen de vacatureset 1.00; na correctie 1.00)"
+    }
+   },
+   "afstand_km": 0.0,
+   "salaris_indicatie": "€ 3.900 – € 4.700 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, infra",
+    "niveau": "Kandidaat is senior, vacature ook",
+    "certificaten": "Beide hebben VOL-VCA",
+    "ervaring": "15 jaar ervaring, minimaal 5 vereist",
+    "afstand": "Geen afstand, beide in Nijmegen",
+    "rijbewijs": "Beide vereisen CE",
+    "semantisch": "Sterke inhoudelijke aansluiting"
+   },
+   "oordeel": "Zeer goede match, zeker voorstellen."
+  },
+  {
+   "vacature_id": "V03",
+   "titel": "Assistent Boormeester",
+   "werkgever": "Maaskant Boortechniek B.V.",
+   "plaats": "Heesch",
+   "vakgebied": "infra",
+   "score": 91.7,
+   "semantisch": 0.93,
+   "filter_fit": 0.907,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Infra / ondergrondse infra)"
+    },
+    "niveau": {
+     "score": 0.1,
+     "waarschuwing": "⚠ Overgekwalificeerd: 15 jaar ervaring voor assistent-functie",
+     "detail": "Kandidaat senior (15 jaar ervaring), vacature junior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VCA basis; kandidaat: VOL-VCA"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "15 jaar relevante ervaring, minimaal 1 vereist"
+    },
+    "afstand": {
+     "score": 0.987,
+     "waarschuwing": "⚠ 30 km, max 30",
+     "detail": "Nijmegen → Heesch: ca. 30 km over de weg (max 30)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist C, kandidaat heeft CE"
+    },
+    "semantisch": {
+     "score": 0.93,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting sterk (cosine 0.81; relatief binnen de vacatureset 0.93; na correctie 0.93)"
+    }
+   },
+   "afstand_km": 30.2,
+   "salaris_indicatie": "€ 2.900 – € 3.400 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, infra",
+    "niveau": "Kandidaat is senior, vacature junior",
+    "certificaten": "Kandidaat heeft VOL-VCA, vacature VCA basis",
+    "ervaring": "15 jaar ervaring, minimaal 1 vereist",
+    "afstand": "30 km, maximaal 30 km",
+    "rijbewijs": "Kandidaat heeft CE, vacature C",
+    "semantisch": "Sterke inhoudelijke aansluiting"
+   },
+   "oordeel": "Overgekwalificeerd, niet voorstellen."
+  },
+  {
+   "vacature_id": "V02",
+   "titel": "Boormeester HDD",
+   "werkgever": "Boorbedrijf De Lingeboog B.V.",
+   "plaats": "Gorinchem",
+   "vakgebied": "infra",
+   "score": 86.4,
+   "semantisch": 0.96,
+   "filter_fit": 0.8,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Infra / ondergrondse infra)"
+    },
+    "niveau": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Kandidaat senior (15 jaar ervaring), vacature senior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VOL-VCA; kandidaat: VOL-VCA"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "15 jaar relevante ervaring, minimaal 5 vereist"
+    },
+    "afstand": {
+     "score": 0.0,
+     "waarschuwing": "⚠ 77 km, max 30",
+     "detail": "Nijmegen → Gorinchem: ca. 77 km over de weg (max 30)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist CE, kandidaat heeft CE"
+    },
+    "semantisch": {
+     "score": 0.96,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting sterk (cosine 0.81; relatief binnen de vacatureset 0.96; na correctie 0.96)"
+    }
+   },
+   "afstand_km": 77.1,
+   "salaris_indicatie": "€ 3.800 – € 4.600 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, infra",
+    "niveau": "Kandidaat is senior, vacature ook",
+    "certificaten": "Beide hebben VOL-VCA",
+    "ervaring": "15 jaar ervaring, minimaal 5 vereist",
+    "afstand": "77 km, max 30 km",
+    "rijbewijs": "Beide vereisen CE",
+    "semantisch": "Sterke inhoudelijke aansluiting"
+   },
+   "oordeel": "Te grote afstand, niet voorstellen."
+  }
+ ],
+ "alle_scores": {
+  "V17": 100.0,
+  "V03": 91.7,
+  "V02": 86.4,
+  "V19": 75.4,
+  "V01": 69.8,
+  "V13": 69.7,
+  "V06": 63.2,
+  "V11": 61.5,
+  "V15": 57.3,
+  "V05": 54.2,
+  "V04": 43.4,
+  "V16": 37.8,
+  "V08": 33.8,
+  "V12": 31.8,
+  "V09": 25.3,
+  "V14": 21.2,
+  "V07": 21.0,
+  "V18": 20.9,
+  "V20": 16.6,
+  "V10": 15.9
+ },
+ "geen_sterke_match": false,
+ "timings": {
+  "extractie_s": 6.17,
+  "matching_s": 0.06,
+  "uitleg_s": 5.01
+ },
+ "usage": {
+  "extractie": {
+   "latency_s": 0.011,
+   "api_latency_s": 6.166,
+   "input_tokens": 2703,
+   "output_tokens": 354,
+   "cost_usd": 0.00061785,
+   "attempts": 1,
+   "cached": true,
+   "model": "gpt-4o-mini"
+  },
+  "embedding": {
+   "model": "text-embedding-3-small",
+   "latency_s": 0.0,
+   "input_tokens": 0,
+   "cost_usd": 0.0,
+   "cached": true,
+   "n_api": 0
+  },
+  "uitleg": {
+   "model": "gpt-4o-mini",
+   "latency_s": 5.013,
+   "input_tokens": 1792,
+   "output_tokens": 358,
+   "cost_usd": 0.00048360000000000005,
+   "cached": true
+  }
+ },
+ "kosten_usd": 0.001101,
+ "uit_cache": true
+}

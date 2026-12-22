@@ -1,0 +1,38 @@
+Recruiter: Goedemorgen, je spreekt met Waves. Is dit Henk-Jan Verbeek?
+Kandidaat: Ja, met Verbeek.
+Recruiter: Goedemorgen. U had gereageerd op de vacature uitvoerder riolering en wegenbouw. Komt het uit?
+Kandidaat: Ja, zeg maar je hoor. Ik heb een kwartier, dan moet ik naar de bouwvergadering.
+Recruiter: Prima. Vertel eens over je huidige werk.
+Kandidaat: Ik ben uitvoerder, al veertien jaar. Riolering, wegenbouw, herinrichtingen. Projecten tot een paar miljoen. Nu zit ik bij een middelgrote aannemer in Rosmalen, maar die gaat reorganiseren. Ze worden overgenomen.
+Recruiter: Ah, vandaar.
+Kandidaat: Ja. Ik weet niet of mijn functie blijft. Ik wacht niet af tot ze het mij komen vertellen.
+Recruiter: Verstandig. Hoeveel mensen stuur je aan?
+Kandidaat: Twee ploegen eigen mensen, plus de onderaannemers. Gemiddeld een man of vijftien op een project.
+Recruiter: En welke systemen gebruik je?
+Kandidaat: MS Project voor de planning. KLIC uiteraard. Ik doe de budgetbewaking samen met de projectleider. En ik maak de V&G-plannen.
+Recruiter: Opleiding?
+Kandidaat: MTS Weg- en Waterbouw, zo heette het toen. En later een cursus uitvoerder GWW bij de SOMA.
+Recruiter: Certificaten?
+Kandidaat: VOL VCA, BHV. En ik heb vroeger ook nog de... ach, de VIL-VCU? Nee, die heb ik niet. VOL en BHV, dat is het.
+Recruiter: Rijbewijs?
+Kandidaat: B. En BE, maar dat gebruik ik nooit.
+Recruiter: Waar woon je?
+Kandidaat: Den Bosch.
+Recruiter: Hoe ver wil je reizen?
+Kandidaat: Max veertig kilometer. Tilburg is prima, Eindhoven ook nog net.
+Recruiter: Dan de arbeidsvoorwaarden. Wat verdien je nu en wat zoek je?
+Kandidaat: Nu zit ik op 5200. Ik wil naar 6800 bruto. Plus een leaseauto, en een bonus van tien procent.
+Recruiter: Oké. Dat is wel een flinke stap. Eerlijk is eerlijk, de vacature die ik heb zit tussen de 4200 en 5300.
+Kandidaat: Ja, maar ik heb ook veertien jaar ervaring. Uitvoerders zijn schaars, dat weet jij ook.
+Recruiter: Klopt, dat zie ik ook. Maar 6800 zit boven wat de markt voor uitvoerders in deze regio betaalt. Ik denk dat we eerder rond de 5300, 5500 moeten denken, met een goede leaseauto.
+Kandidaat: Hm. Daar ga ik niet voor weg. Ik moet er wel echt op vooruit gaan.
+Recruiter: Begrijpelijk. Ik ga het bij de werkgever neerleggen en kijken wat de ruimte is. Wat is je opzegtermijn?
+Kandidaat: Twee maanden.
+Recruiter: Wat vind je het belangrijkst in je volgende baan, naast salaris?
+Kandidaat: Dat ik mijn eigen projecten kan draaien. Dat er niet iemand de hele tijd over mijn schouder meekijkt. En een goede ploeg.
+Recruiter: Bij dit bedrijf in Tilburg draai je echt zelfstandig je projecten, je rapporteert aan een projectleider.
+Kandidaat: Dat klinkt goed. Maar het salaris moet wel kloppen.
+Recruiter: Helder. Ik bel de werkgever deze week over de salarisruimte en ik laat het je vrijdag weten.
+Kandidaat: Goed. Stuur me de vacature maar.
+Recruiter: Doe ik. Succes met je vergadering.
+Kandidaat: Dank je.

@@ -1,0 +1,500 @@
+[
+  {
+    "id": "V01",
+    "titel": "Grondwerker kabels & leidingen",
+    "werkgever": "Klaverveld Infra B.V.",
+    "plaats": "Rotterdam",
+    "vakgebied": "infra",
+    "uren": 40,
+    "contract": "direct op contract",
+    "vereiste_certificaten": [
+      "VCA basis"
+    ],
+    "rijbewijs_vereist": "B",
+    "min_ervaring_jaren": 2,
+    "niveau": "medior",
+    "machines_tools": [
+      "minigraver",
+      "trilplaat",
+      "kabelploeg",
+      "handgereedschap",
+      "KLIC-tekening lezen"
+    ],
+    "opleiding": "Geen harde eis; MBO 2 Infra is een pré",
+    "omschrijving": "Je werkt in een vaste ploeg aan de aanleg en het onderhoud van kabels en leidingen voor glasvezel, elektra en water in de regio Rotterdam. Je graaft sleuven, legt mantelbuizen en kabels, en zorgt dat de bestrating weer netjes terugkomt. Je leest zelf de KLIC-tekening en werkt veilig rond bestaande leidingen. De projecten zijn in de regio, dus je bent elke avond thuis.",
+    "salaris_indicatie": "€ 2.800 – € 3.300 bruto per maand"
+  },
+  {
+    "id": "V02",
+    "titel": "Boormeester HDD",
+    "werkgever": "Boorbedrijf De Lingeboog B.V.",
+    "plaats": "Gorinchem",
+    "vakgebied": "infra",
+    "uren": 40,
+    "contract": "direct op contract",
+    "vereiste_certificaten": [
+      "VOL-VCA"
+    ],
+    "rijbewijs_vereist": "CE",
+    "min_ervaring_jaren": 5,
+    "niveau": "senior",
+    "machines_tools": [
+      "HDD-boorstelling (Vermeer, Ditch Witch)",
+      "bentoniet-mengunit",
+      "plaatsbepalingssysteem (DigiTrak)",
+      "boorplan lezen"
+    ],
+    "opleiding": "MBO 3/4 Infra of gelijkwaardig door ervaring",
+    "omschrijving": "Als boormeester ben je eindverantwoordelijk voor horizontaal gestuurde boringen (HDD) onder wegen, dijken en waterwegen. Je stuurt een ploeg van twee tot drie man aan, bedient de boorstelling en bewaakt boorplan, spoeling en veiligheid. Je rijdt zelf de combinatie met boorstelling naar het project, daarom is rijbewijs CE nodig. Projecten liggen vooral in Zuid-Holland en Gelderland.",
+    "salaris_indicatie": "€ 3.800 – € 4.600 bruto per maand"
+  },
+  {
+    "id": "V03",
+    "titel": "Assistent Boormeester",
+    "werkgever": "Maaskant Boortechniek B.V.",
+    "plaats": "Heesch",
+    "vakgebied": "infra",
+    "uren": 40,
+    "contract": "direct op contract",
+    "vereiste_certificaten": [
+      "VCA basis"
+    ],
+    "rijbewijs_vereist": "C",
+    "min_ervaring_jaren": 1,
+    "niveau": "junior",
+    "machines_tools": [
+      "bentoniet-mengunit",
+      "boorstangen",
+      "minigraver",
+      "vrachtwagen met kraan"
+    ],
+    "opleiding": "MBO 2/3 of aantoonbare ervaring in de infra",
+    "omschrijving": "Je ondersteunt de boormeester bij gestuurde boringen voor kabels en leidingen in Brabant en Gelderland. Je zorgt voor de bentonietspoeling, wisselt boorstangen, graaft in- en uittredeputten en houdt de bouwplaats op orde. Je rijdt de vrachtwagen met materiaal naar het werk, dus rijbewijs C is nodig. Wie wil doorgroeien naar boormeester krijgt daar opleiding en begeleiding voor.",
+    "salaris_indicatie": "€ 2.900 – € 3.400 bruto per maand"
+  },
+  {
+    "id": "V04",
+    "titel": "Werkvoorbereider Kabels & Leidingen",
+    "werkgever": "Polderlijn Netwerken B.V.",
+    "plaats": "Almere",
+    "vakgebied": "werkvoorbereiding",
+    "uren": 40,
+    "contract": "direct op contract",
+    "vereiste_certificaten": [
+      "VCA basis"
+    ],
+    "rijbewijs_vereist": "B",
+    "min_ervaring_jaren": 3,
+    "niveau": "medior",
+    "machines_tools": [
+      "AutoCAD",
+      "KLIC-meldingen",
+      "vergunningsaanvragen",
+      "Excel",
+      "MS Project"
+    ],
+    "opleiding": "MBO 4 of HBO Civiele Techniek / Infra",
+    "omschrijving": "Je bereidt projecten voor in de aanleg van kabels en leidingen voor netbeheerders in Flevoland en Noord-Holland. Je maakt tracétekeningen in AutoCAD, doet KLIC-meldingen, vraagt vergunningen aan en stemt af met gemeenten en grondeigenaren. Je zorgt dat de uitvoering een complete werkmap krijgt en dat materiaal op tijd besteld is. Je werkt nauw samen met de uitvoerders en projectleiders.",
+    "salaris_indicatie": "€ 3.600 – € 4.400 bruto per maand"
+  },
+  {
+    "id": "V05",
+    "titel": "Assistent Uitvoerder GWW",
+    "werkgever": "Baronie Wegen & Riolering B.V.",
+    "plaats": "Breda",
+    "vakgebied": "uitvoering",
+    "uren": 40,
+    "contract": "direct op contract",
+    "vereiste_certificaten": [
+      "VOL-VCA"
+    ],
+    "rijbewijs_vereist": "B",
+    "min_ervaring_jaren": 2,
+    "niveau": "junior",
+    "machines_tools": [
+      "KLIC",
+      "maatvoering (GPS / total station)",
+      "weekplanning",
+      "dagrapportages"
+    ],
+    "opleiding": "MBO 4 GWW / Infra",
+    "omschrijving": "Je ondersteunt de uitvoerder bij riolerings- en wegenbouwprojecten in West-Brabant. Je regelt de dagelijkse gang van zaken op de bouwplaats, zet maatvoering uit en houdt de weekplanning en dagrapportages bij. Je bent aanspreekpunt voor de ploegen en onderaannemers als de uitvoerder er niet is. Er is een duidelijk doorgroeipad naar uitvoerder.",
+    "salaris_indicatie": "€ 3.300 – € 3.900 bruto per maand"
+  },
+  {
+    "id": "V06",
+    "titel": "Uitvoerder Riolering & Wegenbouw",
+    "werkgever": "Hartveld GWW B.V.",
+    "plaats": "Tilburg",
+    "vakgebied": "uitvoering",
+    "uren": 40,
+    "contract": "direct op contract",
+    "vereiste_certificaten": [
+      "VOL-VCA"
+    ],
+    "rijbewijs_vereist": "B",
+    "min_ervaring_jaren": 5,
+    "niveau": "senior",
+    "machines_tools": [
+      "MS Project",
+      "KLIC",
+      "maatvoering",
+      "budgetbewaking",
+      "V&G-plan"
+    ],
+    "opleiding": "MBO 4 of HBO GWW / Civiele Techniek",
+    "omschrijving": "Als uitvoerder ben je verantwoordelijk voor de uitvoering van rioolvervanging en herinrichting van wegen in Midden-Brabant, met budgetten tot enkele miljoenen. Je stuurt de eigen ploegen en onderaannemers aan, bewaakt planning, kwaliteit, veiligheid en budget, en onderhoudt het contact met opdrachtgever en omwonenden. Je rapporteert aan de projectleider. Leaseauto en telefoon zijn inbegrepen.",
+    "salaris_indicatie": "€ 4.200 – € 5.300 bruto per maand"
+  },
+  {
+    "id": "V07",
+    "titel": "Projectcoördinator Netverzwaring",
+    "werkgever": "Stroomwerk Midden B.V.",
+    "plaats": "Utrecht",
+    "vakgebied": "energie",
+    "uren": 40,
+    "contract": "direct op contract",
+    "vereiste_certificaten": [
+      "VCA basis"
+    ],
+    "rijbewijs_vereist": "B",
+    "min_ervaring_jaren": 3,
+    "niveau": "medior",
+    "machines_tools": [
+      "SAP",
+      "Excel",
+      "planningssoftware",
+      "GIS",
+      "netbeheerder-portalen"
+    ],
+    "opleiding": "HBO Elektrotechniek, Technische Bedrijfskunde of gelijkwaardig",
+    "omschrijving": "Je coördineert projecten voor netverzwaring en nieuwe aansluitingen op het laag- en middenspanningsnet in de provincie Utrecht. Je plant de werkzaamheden, stemt af tussen netbeheerder, monteurs en onderaannemers, en bewaakt voortgang en budget. Je signaleert knelpunten vroeg en lost ze op. Je werkt op kantoor in Utrecht en bent regelmatig op de projecten.",
+    "salaris_indicatie": "€ 3.900 – € 4.800 bruto per maand"
+  },
+  {
+    "id": "V08",
+    "titel": "KAM & Veiligheidscoördinator",
+    "werkgever": "Veluwezoom Infra Groep B.V.",
+    "plaats": "Elst",
+    "vakgebied": "KAM & omgevingsmanagement",
+    "uren": 40,
+    "contract": "direct op contract",
+    "vereiste_certificaten": [
+      "VOL-VCA",
+      "MVK",
+      "BHV"
+    ],
+    "rijbewijs_vereist": "B",
+    "min_ervaring_jaren": 3,
+    "niveau": "medior",
+    "machines_tools": [
+      "VCA**",
+      "ISO 9001 / 14001 / 45001",
+      "CO2-prestatieladder",
+      "incidentregistratie",
+      "werkplekinspecties"
+    ],
+    "opleiding": "MBO 4 of HBO met MVK of HVK",
+    "omschrijving": "Je bent de vraagbaak voor kwaliteit, arbo en milieu binnen een infrabedrijf met zo'n 120 medewerkers. Je onderhoudt het VCA**- en ISO-systeem, voert werkplekinspecties en interne audits uit, onderzoekt incidenten en geeft toolboxen. Je ondersteunt projecten met V&G-plannen en de CO2-prestatieladder. Je bent veel op de bouwplaatsen in Gelderland te vinden.",
+    "salaris_indicatie": "€ 3.800 – € 4.700 bruto per maand"
+  },
+  {
+    "id": "V09",
+    "titel": "Omgevingsmanager",
+    "werkgever": "Amstelkade Projecten B.V.",
+    "plaats": "Amsterdam",
+    "vakgebied": "KAM & omgevingsmanagement",
+    "uren": 40,
+    "contract": "direct op contract",
+    "vereiste_certificaten": [
+      "VCA basis"
+    ],
+    "rijbewijs_vereist": "B",
+    "min_ervaring_jaren": 4,
+    "niveau": "medior",
+    "machines_tools": [
+      "stakeholderanalyse",
+      "BLVC-plan",
+      "vergunningen Omgevingswet",
+      "communicatieplannen",
+      "bewonersavonden"
+    ],
+    "opleiding": "HBO, bijvoorbeeld Ruimtelijke Ordening, Civiele Techniek of Communicatie",
+    "omschrijving": "Je bent het gezicht van grote infraprojecten in en rond Amsterdam, zoals kade- en brugvernieuwing. Je brengt belanghebbenden in kaart, organiseert bewonersavonden, regelt vergunningen en stelt BLVC-plannen op. Je zorgt dat de omgeving tijdig en eerlijk geïnformeerd wordt en dat klachten snel worden opgepakt. Je werkt nauw samen met het projectmanagement en de uitvoering.",
+    "salaris_indicatie": null
+  },
+  {
+    "id": "V10",
+    "titel": "Monteur Installatietechniek & Energie",
+    "werkgever": "Kempen Energietechniek B.V.",
+    "plaats": "Eindhoven",
+    "vakgebied": "installatietechniek",
+    "uren": 40,
+    "contract": "direct op contract",
+    "vereiste_certificaten": [
+      "VCA basis",
+      "NEN 3140"
+    ],
+    "rijbewijs_vereist": "B",
+    "min_ervaring_jaren": 2,
+    "niveau": "medior",
+    "machines_tools": [
+      "laadpalen",
+      "zonnepanelen en omvormers",
+      "warmtepompen",
+      "installatietester",
+      "meterkasten"
+    ],
+    "opleiding": "MBO 3/4 Elektrotechniek",
+    "omschrijving": "Je installeert en onderhoudt laadpalen, zonnepanelen, thuisbatterijen en warmtepompen bij bedrijven en particulieren in de regio Eindhoven. Je werkt zelfstandig of in een duo, test de installatie en draagt hem netjes over aan de klant. Je krijgt een eigen ingerichte bus. Storingsdiensten zijn op vrijwillige basis.",
+    "salaris_indicatie": "€ 2.900 – € 3.600 bruto per maand"
+  },
+  {
+    "id": "V11",
+    "titel": "Uitvoerder GWW",
+    "werkgever": "Kreekrand Civiel B.V.",
+    "plaats": "Breda",
+    "vakgebied": "uitvoering",
+    "uren": 40,
+    "contract": "direct op contract",
+    "vereiste_certificaten": [
+      "VOL-VCA"
+    ],
+    "rijbewijs_vereist": "B",
+    "min_ervaring_jaren": 5,
+    "niveau": "senior",
+    "machines_tools": [
+      "MS Project",
+      "KLIC",
+      "maatvoering (GPS)",
+      "V&G-plan",
+      "budgetbewaking"
+    ],
+    "opleiding": "MBO 4 of HBO GWW / Civiele Techniek",
+    "omschrijving": "Als uitvoerder ben je eindverantwoordelijk op de bouwplaats voor herinrichtingen, riolering en wegenbouw in West-Brabant, met projecten tot enkele miljoenen. Je stuurt twee eigen ploegen en de onderaannemers aan, bewaakt planning, kwaliteit en veiligheid en bent het aanspreekpunt voor opdrachtgever en omwonenden. Je werkt samen met een assistent-uitvoerder en rapporteert aan de projectleider.",
+    "salaris_indicatie": "€ 4.300 – € 5.400 bruto per maand"
+  },
+  {
+    "id": "V12",
+    "titel": "Werkvoorbereider Installatietechniek",
+    "werkgever": "Eemhof Installatiegroep B.V.",
+    "plaats": "Amersfoort",
+    "vakgebied": "werkvoorbereiding",
+    "uren": 40,
+    "contract": "direct op contract",
+    "vereiste_certificaten": [
+      "VCA basis",
+      "NEN 3140"
+    ],
+    "rijbewijs_vereist": "B",
+    "min_ervaring_jaren": 3,
+    "niveau": "medior",
+    "machines_tools": [
+      "Stabicad",
+      "AutoCAD",
+      "materiaalstaten",
+      "calculatiesoftware",
+      "planning monteurs"
+    ],
+    "opleiding": "MBO 4 of HBO Elektrotechniek / Installatietechniek",
+    "omschrijving": "Je bereidt elektrotechnische installatieprojecten voor in utiliteitsbouw en woningbouw: tekeningen in Stabicad, materiaalstaten, inkoop en de planning voor de monteurs. Je vertaalt het bestek naar werkbare tekeningen en werkpakketten en bent de schakel tussen projectleider en monteurs. Ervaring als elektromonteur is een pré: je weet wat er op de bouw gebeurt.",
+    "salaris_indicatie": "€ 3.500 – € 4.300 bruto per maand"
+  },
+  {
+    "id": "V13",
+    "titel": "Grondwerker Kabels & Leidingen",
+    "werkgever": "Zwaluwhoek Kabelbouw B.V.",
+    "plaats": "Breda",
+    "vakgebied": "infra",
+    "uren": 40,
+    "contract": "direct op contract",
+    "vereiste_certificaten": [
+      "VCA basis"
+    ],
+    "rijbewijs_vereist": "B",
+    "min_ervaring_jaren": 2,
+    "niveau": "medior",
+    "machines_tools": [
+      "minigraver",
+      "trilplaat",
+      "handgereedschap",
+      "KLIC-tekening lezen"
+    ],
+    "opleiding": "Geen harde eis; MBO 2 Infra is een pré",
+    "omschrijving": "In een vaste ploeg leg je gas- en drinkwaterleidingen en elektrakabels aan voor de netbeheerder in West-Brabant. Je graaft sleuven en proefsleuven, legt leidingen en mantelbuizen en herstelt de bestrating. Je leest de KLIC-tekening en werkt zorgvuldig rond bestaande kabels.",
+    "salaris_indicatie": "€ 2.700 – € 3.200 bruto per maand"
+  },
+  {
+    "id": "V14",
+    "titel": "Servicemonteur Elektrotechniek",
+    "werkgever": "Dommelstroom Techniek B.V.",
+    "plaats": "'s-Hertogenbosch",
+    "vakgebied": "installatietechniek",
+    "uren": 40,
+    "contract": "direct op contract",
+    "vereiste_certificaten": [
+      "VCA basis",
+      "NEN 3140"
+    ],
+    "rijbewijs_vereist": "B",
+    "min_ervaring_jaren": 3,
+    "niveau": "medior",
+    "machines_tools": [
+      "installatietester",
+      "NEN 3140-inspecties",
+      "storingsdiagnose",
+      "verdeelinrichtingen"
+    ],
+    "opleiding": "MBO 3/4 Elektrotechniek",
+    "omschrijving": "Je verhelpt storingen en voert onderhoud en NEN 3140-inspecties uit aan elektrische installaties in kantoren, scholen en zorginstellingen in de regio Den Bosch. Je werkt zelfstandig vanuit een eigen servicebus, rapporteert digitaal en adviseert klanten over verbeteringen. Storingsdienst draai je eens in de zes weken.",
+    "salaris_indicatie": "€ 3.200 – € 3.800 bruto per maand"
+  },
+  {
+    "id": "V15",
+    "titel": "Werkvoorbereider GWW",
+    "werkgever": "Maasoever Civiel B.V.",
+    "plaats": "Rotterdam",
+    "vakgebied": "werkvoorbereiding",
+    "uren": 40,
+    "contract": "direct op contract",
+    "vereiste_certificaten": [
+      "VCA basis"
+    ],
+    "rijbewijs_vereist": "B",
+    "min_ervaring_jaren": 3,
+    "niveau": "medior",
+    "machines_tools": [
+      "AutoCAD Civil 3D",
+      "KLIC-meldingen",
+      "hoeveelheden en calculatie",
+      "vergunningen",
+      "MS Project"
+    ],
+    "opleiding": "MBO 4 of HBO Civiele Techniek",
+    "omschrijving": "Je bereidt rioleringsvervangingen en herinrichtingen van straten voor in Rotterdam en omgeving: hoeveelheden uittrekken, KLIC- en vergunningaanvragen, faseringstekeningen en de planning. Je werkt nauw samen met de uitvoerder en met de gemeente als opdrachtgever.",
+    "salaris_indicatie": "€ 3.500 – € 4.300 bruto per maand"
+  },
+  {
+    "id": "V16",
+    "titel": "Projectleider Netverzwaring",
+    "werkgever": "Rijnpoort Energienetten B.V.",
+    "plaats": "Arnhem",
+    "vakgebied": "energie",
+    "uren": 40,
+    "contract": "direct op contract",
+    "vereiste_certificaten": [
+      "VCA basis"
+    ],
+    "rijbewijs_vereist": "B",
+    "min_ervaring_jaren": 8,
+    "niveau": "senior",
+    "machines_tools": [
+      "SAP",
+      "MS Project",
+      "budgetbeheer",
+      "contractmanagement (UAV)",
+      "netbeheerder-portalen"
+    ],
+    "opleiding": "HBO Elektrotechniek of gelijkwaardig",
+    "omschrijving": "Je bent eindverantwoordelijk voor een portefeuille netverzwaringsprojecten in Gelderland: nieuwe middenspanningsstations, kabeltracés en uitbreidingen van onderstations. Je stuurt projectcoördinatoren en werkvoorbereiders aan, bewaakt budget en planning en bent gesprekspartner van de netbeheerder op managementniveau.",
+    "salaris_indicatie": "€ 5.200 – € 6.400 bruto per maand"
+  },
+  {
+    "id": "V17",
+    "titel": "Boormeester HDD",
+    "werkgever": "Waalkade Boortechniek B.V.",
+    "plaats": "Nijmegen",
+    "vakgebied": "infra",
+    "uren": 40,
+    "contract": "direct op contract",
+    "vereiste_certificaten": [
+      "VOL-VCA"
+    ],
+    "rijbewijs_vereist": "CE",
+    "min_ervaring_jaren": 5,
+    "niveau": "senior",
+    "machines_tools": [
+      "HDD-boorstelling (Vermeer, Prime Drilling)",
+      "bentoniet-mengunit",
+      "plaatsbepalingssysteem (DigiTrak)",
+      "boorplan lezen"
+    ],
+    "opleiding": "MBO 3/4 Infra of gelijkwaardig door ervaring",
+    "omschrijving": "Je leidt een boorploeg van drie man bij gestuurde boringen onder rivieren, dijken en wegen in Gelderland en Brabant. Je maakt samen met de werkvoorbereider het boorplan, bedient de boorstelling en bent verantwoordelijk voor veiligheid en kwaliteit op de boorlocatie. Je rijdt zelf de combinatie met de boorstelling.",
+    "salaris_indicatie": "€ 3.900 – € 4.700 bruto per maand"
+  },
+  {
+    "id": "V18",
+    "titel": "Leerling Monteur Elektrotechniek (BBL)",
+    "werkgever": "Markdal Elektro B.V.",
+    "plaats": "Breda",
+    "vakgebied": "installatietechniek",
+    "uren": 40,
+    "contract": "direct op contract",
+    "vereiste_certificaten": [
+      "VCA basis"
+    ],
+    "rijbewijs_vereist": "none",
+    "min_ervaring_jaren": 0,
+    "niveau": "junior",
+    "machines_tools": [
+      "handgereedschap",
+      "meterkasten",
+      "groepenkasten",
+      "installatietester (onder begeleiding)"
+    ],
+    "opleiding": "Start of bezig met MBO 2/3 Elektrotechniek (BBL)",
+    "omschrijving": "Je leert het vak van elektromonteur in de praktijk: vier dagen werken naast een ervaren eerste monteur aan woning- en utiliteitsinstallaties, één dag naar school. De werkgever betaalt je BBL-opleiding en je VCA. Na je diploma groei je door naar monteur.",
+    "salaris_indicatie": "€ 2.200 – € 2.700 bruto per maand"
+  },
+  {
+    "id": "V19",
+    "titel": "Machinist Mobiele Graafmachine",
+    "werkgever": "Heikant Grondverzet B.V.",
+    "plaats": "Tilburg",
+    "vakgebied": "infra",
+    "uren": 40,
+    "contract": "direct op contract",
+    "vereiste_certificaten": [
+      "VCA basis"
+    ],
+    "rijbewijs_vereist": "B",
+    "min_ervaring_jaren": 3,
+    "niveau": "medior",
+    "machines_tools": [
+      "mobiele graafmachine (8-20 ton)",
+      "GPS-machinebesturing",
+      "sorteergrijper",
+      "KLIC-tekening lezen"
+    ],
+    "opleiding": "Geen harde eis; machinistendiploma is een pré",
+    "omschrijving": "Je bedient een mobiele graafmachine met GPS-machinebesturing op riolerings- en wegenbouwprojecten in Midden-Brabant. Je graaft sleuven en bouwputten, laadt en lost materiaal en werkt nauw samen met de grondwerkers in je ploeg. Je bent zorgvuldig rond kabels en leidingen en houdt je machine zelf in topconditie.",
+    "salaris_indicatie": "€ 3.100 – € 3.700 bruto per maand"
+  },
+  {
+    "id": "V20",
+    "titel": "Senior KAM-adviseur",
+    "werkgever": "Domstad Veiligheid & Infra B.V.",
+    "plaats": "Utrecht",
+    "vakgebied": "KAM & omgevingsmanagement",
+    "uren": 40,
+    "contract": "direct op contract",
+    "vereiste_certificaten": [
+      "VOL-VCA",
+      "HVK"
+    ],
+    "rijbewijs_vereist": "B",
+    "min_ervaring_jaren": 8,
+    "niveau": "senior",
+    "machines_tools": [
+      "VCA**",
+      "ISO 45001",
+      "RI&E",
+      "incidentonderzoek (Tripod)",
+      "CO2-prestatieladder"
+    ],
+    "opleiding": "HBO Integrale Veiligheidskunde met HVK",
+    "omschrijving": "Je bent het KAM-geweten van een infra-aannemer met 300 medewerkers: je voert RI&E's uit, leidt incidentonderzoeken, adviseert directie en projectleiders over veiligheidscultuur en bent verantwoordelijk voor de VCA**- en ISO-certificeringen. Je coacht twee KAM-coördinatoren.",
+    "salaris_indicatie": "€ 5.000 – € 6.200 bruto per maand"
+  }
+]

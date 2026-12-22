@@ -1,0 +1,281 @@
+{
+ "bron": "06_henk-jan",
+ "transcript_hash": "5ce1ccde07d655ed",
+ "verwerkt_op": "2026-12-14T00:27:40",
+ "model": "gpt-4o-mini",
+ "embed_model": "text-embedding-3-small",
+ "profiel": {
+  "naam": "Henk-Jan Verbeek",
+  "woonplaats": "'s-Hertogenbosch",
+  "max_reisafstand_km": 40,
+  "vakgebied": "uitvoering",
+  "huidige_functie": "uitvoerder",
+  "huidige_werkgever": "middelgrote aannemer",
+  "ervaring_jaren": 14.0,
+  "opleiding": "MTS Weg- en Waterbouw, cursus uitvoerder GWW bij de SOMA",
+  "certificaten": [
+   "VOL-VCA",
+   "BHV"
+  ],
+  "rijbewijs": "B",
+  "eigen_vervoer": null,
+  "machines_tools": [
+   "MS Project",
+   "KLIC"
+  ],
+  "beschikbaar_per": null,
+  "opzegtermijn": "2 maanden",
+  "reden_vertrek": "reorganisatie en overname",
+  "salariswens_bruto_maand": 6800,
+  "samenvatting": "Henk-Jan Verbeek is een ervaren uitvoerder met veertien jaar ervaring in riolering en wegenbouw. Hij werkt momenteel bij een middelgrote aannemer in 's-Hertogenbosch, maar is op zoek naar een nieuwe uitdaging vanwege een aanstaande reorganisatie. Hij heeft een duidelijke salariswens van 6800 euro bruto per maand en zoekt een functie waarin hij zelfstandig projecten kan draaien.",
+  "red_flags": [
+   "Salariswens ver boven wat de recruiter als marktconform noemt"
+  ],
+  "ontbrekende_info": [],
+  "vervolgacties": [
+   {
+    "actie": "Bel de werkgever over de salarisruimte",
+    "deadline": "deze week"
+   }
+  ],
+  "niveau": "senior"
+ },
+ "team": "Team Uitvoering",
+ "matches": [
+  {
+   "vacature_id": "V06",
+   "titel": "Uitvoerder Riolering & Wegenbouw",
+   "werkgever": "Hartveld GWW B.V.",
+   "plaats": "Tilburg",
+   "vakgebied": "uitvoering",
+   "score": 99.0,
+   "semantisch": 0.974,
+   "filter_fit": 1.0,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Uitvoering)"
+    },
+    "niveau": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Kandidaat senior (14 jaar ervaring), vacature senior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VOL-VCA; kandidaat: VOL-VCA, BHV"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "14 jaar relevante ervaring, minimaal 5 vereist"
+    },
+    "afstand": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "'s-Hertogenbosch → Tilburg: ca. 28 km over de weg (max 40)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist B, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 0.974,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting sterk (cosine 0.82; relatief binnen de vacatureset 0.97; na correctie 0.97)"
+    }
+   },
+   "afstand_km": 28.0,
+   "salaris_indicatie": "€ 4.200 – € 5.300 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, uitvoering",
+    "niveau": "Kandidaat is senior, vacature ook senior",
+    "certificaten": "VOL-VCA vereist, kandidaat heeft VOL-VCA",
+    "ervaring": "14 jaar ervaring, minimaal 5 vereist",
+    "afstand": "28 km van 's-Hertogenbosch naar Tilburg",
+    "rijbewijs": "Vereist B, kandidaat heeft B",
+    "semantisch": "Sterke aansluiting tussen ervaring en functie-inhoud"
+   },
+   "oordeel": "Zeer goede match, zeker voorstellen."
+  },
+  {
+   "vacature_id": "V11",
+   "titel": "Uitvoerder GWW",
+   "werkgever": "Kreekrand Civiel B.V.",
+   "plaats": "Breda",
+   "vakgebied": "uitvoering",
+   "score": 93.2,
+   "semantisch": 1.0,
+   "filter_fit": 0.886,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Uitvoering)"
+    },
+    "niveau": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Kandidaat senior (14 jaar ervaring), vacature senior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VOL-VCA; kandidaat: VOL-VCA, BHV"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "14 jaar relevante ervaring, minimaal 5 vereist"
+    },
+    "afstand": {
+     "score": 0.43,
+     "waarschuwing": "⚠ 51 km, max 40",
+     "detail": "'s-Hertogenbosch → Breda: ca. 51 km over de weg (max 40)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist B, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting sterk (cosine 0.83; relatief binnen de vacatureset 1.00; na correctie 1.00)"
+    }
+   },
+   "afstand_km": 51.4,
+   "salaris_indicatie": "€ 4.300 – € 5.400 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, uitvoering",
+    "niveau": "Kandidaat is senior, vacature ook senior",
+    "certificaten": "VOL-VCA vereist, kandidaat heeft VOL-VCA",
+    "ervaring": "14 jaar ervaring, minimaal 5 vereist",
+    "afstand": "51 km van 's-Hertogenbosch naar Breda, te ver",
+    "rijbewijs": "Vereist B, kandidaat heeft B",
+    "semantisch": "Sterke aansluiting tussen ervaring en functie-inhoud"
+   },
+   "oordeel": "Goede match, maar afstand is een probleem."
+  },
+  {
+   "vacature_id": "V05",
+   "titel": "Assistent Uitvoerder GWW",
+   "werkgever": "Baronie Wegen & Riolering B.V.",
+   "plaats": "Breda",
+   "vakgebied": "uitvoering",
+   "score": 86.8,
+   "semantisch": 0.976,
+   "filter_fit": 0.796,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Uitvoering)"
+    },
+    "niveau": {
+     "score": 0.1,
+     "waarschuwing": "⚠ Overgekwalificeerd: 14 jaar ervaring voor assistent-functie",
+     "detail": "Kandidaat senior (14 jaar ervaring), vacature junior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VOL-VCA; kandidaat: VOL-VCA, BHV"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "14 jaar relevante ervaring, minimaal 2 vereist"
+    },
+    "afstand": {
+     "score": 0.43,
+     "waarschuwing": "⚠ 51 km, max 40",
+     "detail": "'s-Hertogenbosch → Breda: ca. 51 km over de weg (max 40)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist B, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 0.976,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting sterk (cosine 0.82; relatief binnen de vacatureset 0.98; na correctie 0.98)"
+    }
+   },
+   "afstand_km": 51.4,
+   "salaris_indicatie": "€ 3.300 – € 3.900 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, uitvoering",
+    "niveau": "Kandidaat is senior, vacature is junior",
+    "certificaten": "VOL-VCA vereist, kandidaat heeft VOL-VCA",
+    "ervaring": "14 jaar ervaring, minimaal 2 vereist",
+    "afstand": "51 km van 's-Hertogenbosch naar Breda, te ver",
+    "rijbewijs": "Vereist B, kandidaat heeft B",
+    "semantisch": "Sterke aansluiting tussen ervaring en functie-inhoud"
+   },
+   "oordeel": "Overgekwalificeerd voor deze functie, niet voorstellen."
+  }
+ ],
+ "alle_scores": {
+  "V06": 99.0,
+  "V11": 93.2,
+  "V05": 86.8,
+  "V15": 66.7,
+  "V02": 65.9,
+  "V19": 61.3,
+  "V03": 61.0,
+  "V13": 60.8,
+  "V17": 60.1,
+  "V04": 54.7,
+  "V01": 53.1,
+  "V12": 38.6,
+  "V09": 35.8,
+  "V16": 31.0,
+  "V14": 28.2,
+  "V10": 27.0,
+  "V08": 26.9,
+  "V07": 25.6,
+  "V20": 25.0,
+  "V18": 23.8
+ },
+ "geen_sterke_match": false,
+ "timings": {
+  "extractie_s": 4.61,
+  "matching_s": 0.05,
+  "uitleg_s": 4.57
+ },
+ "usage": {
+  "extractie": {
+   "latency_s": 0.002,
+   "api_latency_s": 4.605,
+   "input_tokens": 2249,
+   "output_tokens": 358,
+   "cost_usd": 0.00055215,
+   "attempts": 1,
+   "cached": true,
+   "model": "gpt-4o-mini"
+  },
+  "embedding": {
+   "model": "text-embedding-3-small",
+   "latency_s": 0.0,
+   "input_tokens": 0,
+   "cost_usd": 0.0,
+   "cached": true,
+   "n_api": 0
+  },
+  "uitleg": {
+   "model": "gpt-4o-mini",
+   "latency_s": 4.571,
+   "input_tokens": 1829,
+   "output_tokens": 408,
+   "cost_usd": 0.00051915,
+   "cached": true
+  }
+ },
+ "kosten_usd": 0.001071,
+ "uit_cache": true
+}

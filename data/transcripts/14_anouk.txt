@@ -1,0 +1,27 @@
+Recruiter: Hoi, met Waves. Spreek ik met Anouk?
+Kandidaat: Ja! Hoi.
+Recruiter: Hoi Anouk. Je had gereageerd op de vacature projectcoördinator netverzwaring. Heb je even?
+Kandidaat: Ja, zeker. Leuk dat je belt.
+Recruiter: Vertel eens wat over jezelf.
+Kandidaat: Ik ben evenementencoördinator. Ik organiseer festivals en bedrijfsevenementen, al vijf jaar. Planning, leveranciers, vergunningen, crew aansturen. Daarvoor heb ik in de horeca gewerkt.
+Recruiter: Oké. En waarom de stap naar netverzwaring?
+Kandidaat: Ik wil iets doen wat er echt toe doet. De energietransitie, dat lijkt me zo interessant. En coördineren kan ik, dus ik dacht: waarom niet?
+Recruiter: Snap ik. Heb je technische ervaring of een technische opleiding?
+Kandidaat: Nee, eerlijk gezegd niet. MBO 4 Eventmanagement. Maar ik leer snel.
+Recruiter: Heb je certificaten, VCA bijvoorbeeld?
+Kandidaat: Nee. Wel een EHBO... eh nee, die is verlopen. Nee, dus niks.
+Recruiter: Oké. Waar woon je?
+Kandidaat: Den Helder.
+Recruiter: En de vacature is in Utrecht. Heb je een rijbewijs?
+Kandidaat: Nee, ik heb geen rijbewijs. Ik ga altijd met de trein.
+Recruiter: Hoe ver zou je willen reizen?
+Kandidaat: Met de trein is Utrecht twee uur... Hm. Dat is eigenlijk wel heel ver. Ik dacht dat het dichterbij was. Eigenlijk max een uur reizen, Alkmaar of zo.
+Recruiter: Ik ga eerlijk zijn, Anouk. De werkgever zoekt iemand met een technische achtergrond en minimaal drie jaar ervaring in de energiesector. Dat maakt het lastig.
+Kandidaat: Ja, dat snap ik. Is er dan niks voor mij?
+Recruiter: Op dit moment niet, nee. Wat ik je wel kan aanraden is om je VCA te halen, en misschien een opleiding of traineeship in de energietransitie. Netbeheerders hebben soms omscholingstrajecten.
+Kandidaat: Oh, dat wist ik niet. Hoe vind ik die?
+Recruiter: Ik stuur je een paar links. Mag ik je in ons bestand houden voor de toekomst?
+Kandidaat: Ja, graag.
+Recruiter: Prima. Ik zet erbij: interesse in energietransitie, regio Noord-Holland, geen rijbewijs.
+Kandidaat: Top. Dank je wel voor je eerlijkheid.
+Recruiter: Graag gedaan. Succes, Anouk.

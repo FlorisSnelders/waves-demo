@@ -1,0 +1,282 @@
+{
+ "bron": "t03_youssef",
+ "transcript_hash": "e206ed0389f8d0d3",
+ "verwerkt_op": "2026-12-14T00:27:41",
+ "model": "gpt-4o-mini",
+ "embed_model": "text-embedding-3-small",
+ "profiel": {
+  "naam": "Youssef",
+  "woonplaats": "Eindhoven",
+  "max_reisafstand_km": null,
+  "vakgebied": "installatietechniek",
+  "huidige_functie": "monteur zonnepanelen en laadpalen",
+  "huidige_werkgever": null,
+  "ervaring_jaren": 3.0,
+  "opleiding": null,
+  "certificaten": [
+   "VCA basis",
+   "NEN 3140"
+  ],
+  "rijbewijs": "onbekend",
+  "eigen_vervoer": null,
+  "machines_tools": [],
+  "beschikbaar_per": null,
+  "opzegtermijn": null,
+  "reden_vertrek": null,
+  "salariswens_bruto_maand": null,
+  "samenvatting": "Youssef is een monteur met drie jaar ervaring in zonnepanelen en laadpalen. Hij woont in Eindhoven en heeft de certificaten VCA basis en NEN 3140. Verdere details over zijn huidige werkgever en salariswens zijn nog niet besproken.",
+  "red_flags": [],
+  "ontbrekende_info": [
+   "Salaris niet besproken",
+   "Opzegtermijn niet besproken",
+   "Rijbewijs niet besproken",
+   "Maximale reisafstand niet besproken",
+   "Opleiding niet besproken"
+  ],
+  "vervolgacties": [
+   {
+    "actie": "Recruiter belt Youssef terug",
+    "deadline": "vanavond na zevenen"
+   }
+  ],
+  "niveau": "medior"
+ },
+ "team": "Team Installatietechniek",
+ "matches": [
+  {
+   "vacature_id": "V10",
+   "titel": "Monteur Installatietechniek & Energie",
+   "werkgever": "Kempen Energietechniek B.V.",
+   "plaats": "Eindhoven",
+   "vakgebied": "installatietechniek",
+   "score": 97.6,
+   "semantisch": 1.0,
+   "filter_fit": 0.96,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Installatietechniek)"
+    },
+    "niveau": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Kandidaat medior (3 jaar ervaring), vacature medior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VCA basis, NEN 3140; kandidaat: VCA basis, NEN 3140"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "3 jaar relevante ervaring, minimaal 2 vereist"
+    },
+    "afstand": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Eindhoven → Eindhoven: ca. 0 km over de weg (max 50 (standaard))"
+    },
+    "rijbewijs": {
+     "score": 0.6,
+     "waarschuwing": "⚠ Rijbewijs niet besproken (vereist: B)",
+     "detail": "Vereist B, kandidaat onbekend"
+    },
+    "semantisch": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting sterk (cosine 0.80; relatief binnen de vacatureset 1.00; na correctie 1.00)"
+    }
+   },
+   "afstand_km": 0.0,
+   "salaris_indicatie": "€ 2.900 – € 3.600 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, installatietechniek.",
+    "niveau": "Kandidaat is medior, vacature ook medior.",
+    "certificaten": "Beide hebben VCA basis en NEN 3140.",
+    "ervaring": "Kandidaat heeft 3 jaar ervaring, minimaal 2 vereist.",
+    "afstand": "Geen afstandsprobleem, beide in Eindhoven.",
+    "rijbewijs": "Rijbewijs B is vereist, kandidaat onbekend.",
+    "semantisch": "Sterke inhoudelijke aansluiting op de vacaturetekst."
+   },
+   "oordeel": "Voorstellen, maar rijbewijs bespreken."
+  },
+  {
+   "vacature_id": "V14",
+   "titel": "Servicemonteur Elektrotechniek",
+   "werkgever": "Dommelstroom Techniek B.V.",
+   "plaats": "'s-Hertogenbosch",
+   "vakgebied": "installatietechniek",
+   "score": 78.2,
+   "semantisch": 0.516,
+   "filter_fit": 0.96,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Installatietechniek)"
+    },
+    "niveau": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Kandidaat medior (3 jaar ervaring), vacature medior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VCA basis, NEN 3140; kandidaat: VCA basis, NEN 3140"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "3 jaar relevante ervaring, minimaal 3 vereist"
+    },
+    "afstand": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Eindhoven → 's-Hertogenbosch: ca. 40 km over de weg (max 50 (standaard))"
+    },
+    "rijbewijs": {
+     "score": 0.6,
+     "waarschuwing": "⚠ Rijbewijs niet besproken (vereist: B)",
+     "detail": "Vereist B, kandidaat onbekend"
+    },
+    "semantisch": {
+     "score": 0.516,
+     "waarschuwing": "⚠ Zwakke inhoudelijke aansluiting op de vacaturetekst",
+     "detail": "Inhoudelijke aansluiting zwak (cosine 0.66; relatief binnen de vacatureset 0.60; na correctie 0.52)"
+    }
+   },
+   "afstand_km": 39.9,
+   "salaris_indicatie": "€ 3.200 – € 3.800 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, installatietechniek.",
+    "niveau": "Kandidaat is medior, vacature ook medior.",
+    "certificaten": "Beide hebben VCA basis en NEN 3140.",
+    "ervaring": "Kandidaat heeft 3 jaar ervaring, minimaal 3 vereist.",
+    "afstand": "Afstand is acceptabel, 40 km van Eindhoven.",
+    "rijbewijs": "Rijbewijs B is vereist, kandidaat onbekend.",
+    "semantisch": "Zwakke inhoudelijke aansluiting op de vacaturetekst."
+   },
+   "oordeel": "Eerst inhoudelijke aansluiting checken voor voorstellen."
+  },
+  {
+   "vacature_id": "V18",
+   "titel": "Leerling Monteur Elektrotechniek (BBL)",
+   "werkgever": "Markdal Elektro B.V.",
+   "plaats": "Breda",
+   "vakgebied": "installatietechniek",
+   "score": 65.1,
+   "semantisch": 0.393,
+   "filter_fit": 0.823,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Installatietechniek)"
+    },
+    "niveau": {
+     "score": 0.5,
+     "waarschuwing": "⚠ Overgekwalificeerd: 3 jaar ervaring voor junior-functie",
+     "detail": "Kandidaat medior (3 jaar ervaring), vacature junior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VCA basis; kandidaat: VCA basis, NEN 3140"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "3 jaar relevante ervaring, minimaal 0 vereist"
+    },
+    "afstand": {
+     "score": 0.364,
+     "waarschuwing": "⚠ 66 km, max 50 (standaard)",
+     "detail": "Eindhoven → Breda: ca. 66 km over de weg (max 50 (standaard))"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Geen rijbewijs vereist"
+    },
+    "semantisch": {
+     "score": 0.393,
+     "waarschuwing": "⚠ Zwakke inhoudelijke aansluiting op de vacaturetekst",
+     "detail": "Inhoudelijke aansluiting zwak (cosine 0.64; relatief binnen de vacatureset 0.54; na correctie 0.39)"
+    }
+   },
+   "afstand_km": 65.9,
+   "salaris_indicatie": "€ 2.200 – € 2.700 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, installatietechniek.",
+    "niveau": "Kandidaat is medior, vacature is junior.",
+    "certificaten": "Beide hebben VCA basis, kandidaat meer certificaten.",
+    "ervaring": "Kandidaat heeft 3 jaar ervaring, vacature vereist geen ervaring.",
+    "afstand": "Afstand is te groot, 66 km van Eindhoven.",
+    "rijbewijs": "Geen rijbewijs vereist.",
+    "semantisch": "Zwakke inhoudelijke aansluiting op de vacaturetekst."
+   },
+   "oordeel": "Niet voorstellen, overgekwalificeerd en afstand te groot."
+  }
+ ],
+ "alle_scores": {
+  "V10": 97.6,
+  "V14": 78.2,
+  "V18": 65.1,
+  "V07": 36.0,
+  "V19": 33.6,
+  "V16": 31.3,
+  "V03": 30.6,
+  "V12": 29.5,
+  "V13": 26.2,
+  "V06": 25.8,
+  "V04": 22.9,
+  "V01": 22.6,
+  "V09": 21.6,
+  "V15": 21.6,
+  "V17": 19.6,
+  "V05": 18.2,
+  "V11": 18.2,
+  "V02": 15.4,
+  "V08": 11.3,
+  "V20": 8.0
+ },
+ "geen_sterke_match": false,
+ "timings": {
+  "extractie_s": 5.62,
+  "matching_s": 0.05,
+  "uitleg_s": 5.52
+ },
+ "usage": {
+  "extractie": {
+   "latency_s": 0.013,
+   "api_latency_s": 5.618,
+   "input_tokens": 1563,
+   "output_tokens": 318,
+   "cost_usd": 0.00042525,
+   "attempts": 1,
+   "cached": true,
+   "model": "gpt-4o-mini"
+  },
+  "embedding": {
+   "model": "text-embedding-3-small",
+   "latency_s": 0.0,
+   "input_tokens": 0,
+   "cost_usd": 0.0,
+   "cached": true,
+   "n_api": 0
+  },
+  "uitleg": {
+   "model": "gpt-4o-mini",
+   "latency_s": 5.521,
+   "input_tokens": 1892,
+   "output_tokens": 446,
+   "cost_usd": 0.0005514,
+   "cached": true
+  }
+ },
+ "kosten_usd": 0.000977,
+ "uit_cache": true
+}

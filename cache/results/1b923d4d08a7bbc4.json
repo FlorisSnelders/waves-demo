@@ -1,0 +1,283 @@
+{
+ "bron": "t09_esther",
+ "transcript_hash": "1b923d4d08a7bbc4",
+ "verwerkt_op": "2026-12-14T00:27:41",
+ "model": "gpt-4o-mini",
+ "embed_model": "text-embedding-3-small",
+ "profiel": {
+  "naam": "Esther de Graaf",
+  "woonplaats": "Tilburg",
+  "max_reisafstand_km": 25,
+  "vakgebied": "onbekend",
+  "huidige_functie": "logistiek medewerker",
+  "huidige_werkgever": null,
+  "ervaring_jaren": 6.0,
+  "opleiding": "MBO 2 Logistiek",
+  "certificaten": [
+   "VCA basis"
+  ],
+  "rijbewijs": "B",
+  "eigen_vervoer": false,
+  "machines_tools": [
+   "heftruck",
+   "reachtruck"
+  ],
+  "beschikbaar_per": null,
+  "opzegtermijn": "1 maand",
+  "reden_vertrek": "Wil naar buiten, altijd binnen in de hal.",
+  "salariswens_bruto_maand": 2900,
+  "samenvatting": "Esther de Graaf werkt momenteel als logistiek medewerker in Tilburg en heeft zes jaar ervaring in de logistiek. Ze heeft een MBO 2 opleiding in Logistiek en beschikt over een VCA basis certificaat. Esther is op zoek naar een functie als machinist, maar heeft geen ervaring met graafmachines.",
+  "red_flags": [
+   "Geen ervaring als machinist",
+   "Geen eigen vervoer"
+  ],
+  "ontbrekende_info": [
+   "Vakgebied niet te bepalen"
+  ],
+  "vervolgacties": [
+   {
+    "actie": "Esther in bestand houden voor opleidingsplekken machinisten",
+    "deadline": null
+   }
+  ],
+  "niveau": "medior"
+ },
+ "team": "Geen team: vakgebied onbekend, handmatig toewijzen",
+ "matches": [
+  {
+   "vacature_id": "V19",
+   "titel": "Machinist Mobiele Graafmachine",
+   "werkgever": "Heikant Grondverzet B.V.",
+   "plaats": "Tilburg",
+   "vakgebied": "infra",
+   "score": 76.0,
+   "semantisch": 1.0,
+   "filter_fit": 0.6,
+   "factoren": {
+    "vakgebied": {
+     "score": 0.0,
+     "waarschuwing": "⚠ Vakgebied kandidaat onbekend",
+     "detail": "Vakgebied kandidaat onbekend, vacature Infra / ondergrondse infra"
+    },
+    "niveau": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Kandidaat medior (6 jaar ervaring), vacature medior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VCA basis; kandidaat: VCA basis"
+    },
+    "ervaring": {
+     "score": 0.0,
+     "waarschuwing": "⚠ Geen ervaring in dit vakgebied",
+     "detail": "6 jaar ervaring, maar in een ander vakgebied"
+    },
+    "afstand": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Tilburg → Tilburg: ca. 0 km over de weg (max 25)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist B, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting redelijk (cosine 0.68; relatief binnen de vacatureset 1.00; na correctie 1.00)"
+    }
+   },
+   "afstand_km": 0.0,
+   "salaris_indicatie": "€ 3.100 – € 3.700 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Onbekend vakgebied, vacature in infra",
+    "niveau": "Kandidaat is medior, vacature ook medior",
+    "certificaten": "Kandidaat heeft VCA basis, vereist is ook VCA basis",
+    "ervaring": "6 jaar ervaring, maar niet in infra",
+    "afstand": "0 km, binnen de max afstand van 25 km",
+    "rijbewijs": "Kandidaat heeft rijbewijs B, vereist is B",
+    "semantisch": "Redelijke aansluiting, maar niet sterk door gebrek aan ervaring in infra"
+   },
+   "oordeel": "Niet voorstellen, gebrek aan relevante ervaring in infra."
+  },
+  {
+   "vacature_id": "V13",
+   "titel": "Grondwerker Kabels & Leidingen",
+   "werkgever": "Zwaluwhoek Kabelbouw B.V.",
+   "plaats": "Breda",
+   "vakgebied": "infra",
+   "score": 42.3,
+   "semantisch": 0.256,
+   "filter_fit": 0.534,
+   "factoren": {
+    "vakgebied": {
+     "score": 0.0,
+     "waarschuwing": "⚠ Vakgebied kandidaat onbekend",
+     "detail": "Vakgebied kandidaat onbekend, vacature Infra / ondergrondse infra"
+    },
+    "niveau": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Kandidaat medior (6 jaar ervaring), vacature medior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VCA basis; kandidaat: VCA basis"
+    },
+    "ervaring": {
+     "score": 0.0,
+     "waarschuwing": "⚠ Geen ervaring in dit vakgebied",
+     "detail": "6 jaar ervaring, maar in een ander vakgebied"
+    },
+    "afstand": {
+     "score": 0.672,
+     "waarschuwing": "⚠ 29 km, max 25",
+     "detail": "Tilburg → Breda: ca. 29 km over de weg (max 25)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist B, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 0.256,
+     "waarschuwing": "⚠ Zwakke inhoudelijke aansluiting op de vacaturetekst",
+     "detail": "Inhoudelijke aansluiting zwak (cosine 0.61; relatief binnen de vacatureset 0.56; na correctie 0.26)"
+    }
+   },
+   "afstand_km": 29.1,
+   "salaris_indicatie": "€ 2.700 – € 3.200 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Onbekend vakgebied, vacature in infra",
+    "niveau": "Kandidaat is medior, vacature ook medior",
+    "certificaten": "Kandidaat heeft VCA basis, vereist is ook VCA basis",
+    "ervaring": "6 jaar ervaring, maar niet in infra",
+    "afstand": "29 km, overschrijdt de max afstand van 25 km",
+    "rijbewijs": "Kandidaat heeft rijbewijs B, vereist is B",
+    "semantisch": "Zwakke aansluiting door gebrek aan relevante ervaring"
+   },
+   "oordeel": "Niet voorstellen, afstand en ervaring zijn problematisch."
+  },
+  {
+   "vacature_id": "V01",
+   "titel": "Grondwerker kabels & leidingen",
+   "werkgever": "Klaverveld Infra B.V.",
+   "plaats": "Rotterdam",
+   "vakgebied": "infra",
+   "score": 38.5,
+   "semantisch": 0.362,
+   "filter_fit": 0.4,
+   "factoren": {
+    "vakgebied": {
+     "score": 0.0,
+     "waarschuwing": "⚠ Vakgebied kandidaat onbekend",
+     "detail": "Vakgebied kandidaat onbekend, vacature Infra / ondergrondse infra"
+    },
+    "niveau": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Kandidaat medior (6 jaar ervaring), vacature medior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VCA basis; kandidaat: VCA basis"
+    },
+    "ervaring": {
+     "score": 0.0,
+     "waarschuwing": "⚠ Geen ervaring in dit vakgebied",
+     "detail": "6 jaar ervaring, maar in een ander vakgebied"
+    },
+    "afstand": {
+     "score": 0.0,
+     "waarschuwing": "⚠ 77 km, max 25",
+     "detail": "Tilburg → Rotterdam: ca. 77 km over de weg (max 25)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist B, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 0.362,
+     "waarschuwing": "⚠ Zwakke inhoudelijke aansluiting op de vacaturetekst",
+     "detail": "Inhoudelijke aansluiting zwak (cosine 0.62; relatief binnen de vacatureset 0.64; na correctie 0.36)"
+    }
+   },
+   "afstand_km": 76.6,
+   "salaris_indicatie": "€ 2.800 – € 3.300 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Onbekend vakgebied, vacature in infra",
+    "niveau": "Kandidaat is medior, vacature ook medior",
+    "certificaten": "Kandidaat heeft VCA basis, vereist is ook VCA basis",
+    "ervaring": "6 jaar ervaring, maar niet in infra",
+    "afstand": "77 km, overschrijdt de max afstand van 25 km",
+    "rijbewijs": "Kandidaat heeft rijbewijs B, vereist is B",
+    "semantisch": "Zwakke aansluiting door gebrek aan relevante ervaring"
+   },
+   "oordeel": "Niet voorstellen, afstand en ervaring zijn problematisch."
+  }
+ ],
+ "alle_scores": {
+  "V19": 76.0,
+  "V13": 42.3,
+  "V01": 38.5,
+  "V14": 37.2,
+  "V18": 36.2,
+  "V03": 34.6,
+  "V05": 34.2,
+  "V06": 33.1,
+  "V15": 30.5,
+  "V04": 27.9,
+  "V11": 27.9,
+  "V08": 26.3,
+  "V07": 24.0,
+  "V09": 24.0,
+  "V16": 21.0,
+  "V17": 20.0,
+  "V10": 19.1,
+  "V12": 18.8,
+  "V02": 17.5,
+  "V20": 10.4
+ },
+ "geen_sterke_match": false,
+ "timings": {
+  "extractie_s": 5.37,
+  "matching_s": 0.05,
+  "uitleg_s": 6.42
+ },
+ "usage": {
+  "extractie": {
+   "latency_s": 0.01,
+   "api_latency_s": 5.373,
+   "input_tokens": 1858,
+   "output_tokens": 328,
+   "cost_usd": 0.0004755,
+   "attempts": 1,
+   "cached": true,
+   "model": "gpt-4o-mini"
+  },
+  "embedding": {
+   "model": "text-embedding-3-small",
+   "latency_s": 0.0,
+   "input_tokens": 0,
+   "cost_usd": 0.0,
+   "cached": true,
+   "n_api": 0
+  },
+  "uitleg": {
+   "model": "gpt-4o-mini",
+   "latency_s": 6.423,
+   "input_tokens": 1857,
+   "output_tokens": 453,
+   "cost_usd": 0.00055035,
+   "cached": true
+  }
+ },
+ "kosten_usd": 0.001026,
+ "uit_cache": true
+}

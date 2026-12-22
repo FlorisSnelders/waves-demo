@@ -1,0 +1,279 @@
+{
+ "bron": "09_femke",
+ "transcript_hash": "7f5cc3e7ad7ae9b9",
+ "verwerkt_op": "2026-12-14T00:27:40",
+ "model": "gpt-4o-mini",
+ "embed_model": "text-embedding-3-small",
+ "profiel": {
+  "naam": "Femke Hofstra",
+  "woonplaats": "Groningen",
+  "max_reisafstand_km": 60,
+  "vakgebied": "KAM & omgevingsmanagement",
+  "huidige_functie": "omgevingsmanager",
+  "huidige_werkgever": null,
+  "ervaring_jaren": 7.0,
+  "opleiding": "HBO Ruimtelijke Ordening en Planologie",
+  "certificaten": [
+   "VCA basis"
+  ],
+  "rijbewijs": "B",
+  "eigen_vervoer": true,
+  "machines_tools": [],
+  "beschikbaar_per": null,
+  "opzegtermijn": "twee maanden",
+  "reden_vertrek": "Het project loopt af in de zomer en er zijn weinig nieuwe projecten in het noorden.",
+  "salariswens_bruto_maand": 5200,
+  "samenvatting": "Femke Hofstra is een ervaren omgevingsmanager met zeven jaar ervaring, momenteel werkzaam bij een ingenieursbureau. Ze heeft een HBO-opleiding in Ruimtelijke Ordening en Planologie en beschikt over het VCA basis certificaat. Femke zoekt een nieuwe uitdaging vanwege het aflopen van haar huidige project en de beperkte nieuwe projecten in het noorden.",
+  "red_flags": [],
+  "ontbrekende_info": [],
+  "vervolgacties": [
+   {
+    "actie": "Navragen hoeveel thuiswerken er kan",
+    "deadline": null
+   },
+   {
+    "actie": "Navragen of reiskosten voor de trein volledig vergoed worden",
+    "deadline": null
+   }
+  ],
+  "niveau": "medior"
+ },
+ "team": "Team KAM & omgevingsmanagement",
+ "matches": [
+  {
+   "vacature_id": "V09",
+   "titel": "Omgevingsmanager",
+   "werkgever": "Amstelkade Projecten B.V.",
+   "plaats": "Amsterdam",
+   "vakgebied": "KAM & omgevingsmanagement",
+   "score": 88.0,
+   "semantisch": 1.0,
+   "filter_fit": 0.8,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (KAM & omgevingsmanagement)"
+    },
+    "niveau": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Kandidaat medior (7 jaar ervaring), vacature medior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VCA basis; kandidaat: VCA basis"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "7 jaar relevante ervaring, minimaal 4 vereist"
+    },
+    "afstand": {
+     "score": 0.0,
+     "waarschuwing": "⚠ 190 km, max 60",
+     "detail": "Groningen → Amsterdam: ca. 190 km over de weg (max 60)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist B, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting sterk (cosine 0.76; relatief binnen de vacatureset 1.00; na correctie 1.00)"
+    }
+   },
+   "afstand_km": 190.5,
+   "salaris_indicatie": null,
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, KAM & omgevingsmanagement.",
+    "niveau": "Kandidaat is medior, passend bij vacature.",
+    "certificaten": "VCA basis is vereist en aanwezig.",
+    "ervaring": "7 jaar ervaring, meer dan de 4 jaar vereist.",
+    "afstand": "Te ver, 190 km terwijl max 60 km is.",
+    "rijbewijs": "Vereist rijbewijs B, kandidaat heeft dit.",
+    "semantisch": "Sterke inhoudelijke aansluiting op de vacature."
+   },
+   "oordeel": "Niet voorstellen vanwege te grote afstand."
+  },
+  {
+   "vacature_id": "V08",
+   "titel": "KAM & Veiligheidscoördinator",
+   "werkgever": "Veluwezoom Infra Groep B.V.",
+   "plaats": "Elst",
+   "vakgebied": "KAM & omgevingsmanagement",
+   "score": 68.6,
+   "semantisch": 0.772,
+   "filter_fit": 0.629,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (KAM & omgevingsmanagement)"
+    },
+    "niveau": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Kandidaat medior (7 jaar ervaring), vacature medior"
+    },
+    "certificaten": {
+     "score": 0.144,
+     "waarschuwing": "⚠ Mist VOL-VCA (cursus van 2 dagen), MVK (opleiding van enkele maanden), BHV (cursus van 1-2 dagen)",
+     "detail": "Vereist: VOL-VCA, MVK, BHV; kandidaat: VCA basis"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "7 jaar relevante ervaring, minimaal 3 vereist"
+    },
+    "afstand": {
+     "score": 0.0,
+     "waarschuwing": "⚠ 198 km, max 60",
+     "detail": "Groningen → Elst: ca. 198 km over de weg (max 60)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist B, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 0.772,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting redelijk (cosine 0.70; relatief binnen de vacatureset 0.77; na correctie 0.77)"
+    }
+   },
+   "afstand_km": 198.2,
+   "salaris_indicatie": "€ 3.800 – € 4.700 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, KAM & omgevingsmanagement.",
+    "niveau": "Kandidaat is medior, passend bij vacature.",
+    "certificaten": "Mist belangrijke certificaten zoals VOL-VCA.",
+    "ervaring": "7 jaar ervaring, meer dan de 3 jaar vereist.",
+    "afstand": "Te ver, 198 km terwijl max 60 km is.",
+    "rijbewijs": "Vereist rijbewijs B, kandidaat heeft dit.",
+    "semantisch": "Redelijke inhoudelijke aansluiting op de vacature."
+   },
+   "oordeel": "Niet voorstellen vanwege te grote afstand en ontbrekende certificaten."
+  },
+  {
+   "vacature_id": "V20",
+   "titel": "Senior KAM-adviseur",
+   "werkgever": "Domstad Veiligheid & Infra B.V.",
+   "plaats": "Utrecht",
+   "vakgebied": "KAM & omgevingsmanagement",
+   "score": 59.5,
+   "semantisch": 0.646,
+   "filter_fit": 0.561,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (KAM & omgevingsmanagement)"
+    },
+    "niveau": {
+     "score": 0.5,
+     "waarschuwing": "⚠ Ondergekwalificeerd: 7 jaar ervaring voor senior-functie",
+     "detail": "Kandidaat medior (7 jaar ervaring), vacature senior"
+    },
+    "certificaten": {
+     "score": 0.12,
+     "waarschuwing": "⚠ Mist VOL-VCA (cursus van 2 dagen), HVK (opleiding van ruim een jaar)",
+     "detail": "Vereist: VOL-VCA, HVK; kandidaat: VCA basis"
+    },
+    "ervaring": {
+     "score": 0.875,
+     "waarschuwing": "⚠ 7 jaar ervaring, min. 8",
+     "detail": "7 jaar relevante ervaring, minimaal 8 vereist"
+    },
+    "afstand": {
+     "score": 0.0,
+     "waarschuwing": "⚠ 207 km, max 60",
+     "detail": "Groningen → Utrecht: ca. 207 km over de weg (max 60)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist B, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 0.646,
+     "waarschuwing": "⚠ Zwakke inhoudelijke aansluiting op de vacaturetekst",
+     "detail": "Inhoudelijke aansluiting zwak (cosine 0.67; relatief binnen de vacatureset 0.69; na correctie 0.65)"
+    }
+   },
+   "afstand_km": 206.6,
+   "salaris_indicatie": "€ 5.000 – € 6.200 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, KAM & omgevingsmanagement.",
+    "niveau": "Kandidaat is medior, vacature vraagt senior.",
+    "certificaten": "Mist belangrijke certificaten zoals VOL-VCA en HVK.",
+    "ervaring": "7 jaar ervaring, 1 jaar onder de vereiste 8 jaar.",
+    "afstand": "Te ver, 207 km terwijl max 60 km is.",
+    "rijbewijs": "Vereist rijbewijs B, kandidaat heeft dit.",
+    "semantisch": "Zwakke inhoudelijke aansluiting op de vacature."
+   },
+   "oordeel": "Niet voorstellen vanwege te grote afstand en ondergekwalificeerd."
+  }
+ ],
+ "alle_scores": {
+  "V09": 88.0,
+  "V08": 68.6,
+  "V20": 59.5,
+  "V15": 34.0,
+  "V04": 30.4,
+  "V07": 24.6,
+  "V01": 24.2,
+  "V13": 24.0,
+  "V19": 24.0,
+  "V16": 23.8,
+  "V06": 22.0,
+  "V11": 21.4,
+  "V18": 21.0,
+  "V05": 20.4,
+  "V03": 19.1,
+  "V10": 18.0,
+  "V12": 18.0,
+  "V14": 18.0,
+  "V17": 12.8,
+  "V02": 12.0
+ },
+ "geen_sterke_match": false,
+ "timings": {
+  "extractie_s": 5.06,
+  "matching_s": 0.05,
+  "uitleg_s": 4.78
+ },
+ "usage": {
+  "extractie": {
+   "latency_s": 0.002,
+   "api_latency_s": 5.059,
+   "input_tokens": 2160,
+   "output_tokens": 367,
+   "cost_usd": 0.0005442,
+   "attempts": 1,
+   "cached": true,
+   "model": "gpt-4o-mini"
+  },
+  "embedding": {
+   "model": "text-embedding-3-small",
+   "latency_s": 0.0,
+   "input_tokens": 0,
+   "cost_usd": 0.0,
+   "cached": true,
+   "n_api": 0
+  },
+  "uitleg": {
+   "model": "gpt-4o-mini",
+   "latency_s": 4.784,
+   "input_tokens": 1912,
+   "output_tokens": 443,
+   "cost_usd": 0.0005526,
+   "cached": true
+  }
+ },
+ "kosten_usd": 0.001097,
+ "uit_cache": true
+}

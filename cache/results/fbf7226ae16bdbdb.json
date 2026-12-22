@@ -1,0 +1,278 @@
+{
+ "bron": "t05_jesse",
+ "transcript_hash": "fbf7226ae16bdbdb",
+ "verwerkt_op": "2026-12-14T00:27:41",
+ "model": "gpt-4o-mini",
+ "embed_model": "text-embedding-3-small",
+ "profiel": {
+  "naam": "Jesse Hoekstra",
+  "woonplaats": "Amersfoort",
+  "max_reisafstand_km": 30,
+  "vakgebied": "werkvoorbereiding",
+  "huidige_functie": "elektromonteur",
+  "huidige_werkgever": null,
+  "ervaring_jaren": 7.0,
+  "opleiding": "MBO 4 Elektrotechniek",
+  "certificaten": [
+   "VCA basis",
+   "NEN 3140"
+  ],
+  "rijbewijs": "B",
+  "eigen_vervoer": null,
+  "machines_tools": [
+   "Stabicad"
+  ],
+  "beschikbaar_per": null,
+  "opzegtermijn": "1 maand",
+  "reden_vertrek": "knieën vinden het niet meer leuk, al dat gekruip",
+  "salariswens_bruto_maand": 3800,
+  "samenvatting": "Jesse Hoekstra is een ervaren elektromonteur met zeven jaar ervaring in de utiliteitsbouw. Hij heeft een MBO 4 in Elektrotechniek en heeft ervaring met werkvoorbereiding, waaronder het maken van materiaalstaten en het aanpassen van tekeningen in Stabicad. Jesse overweegt een overstap naar werkvoorbereiding, maar staat ook open voor een functie dichter bij huis als monteur.",
+  "red_flags": [],
+  "ontbrekende_info": [],
+  "vervolgacties": [
+   {
+    "actie": "Recruiter kijkt naar vacatures in werkvoorbereiding en elektromonteur",
+    "deadline": null
+   }
+  ],
+  "niveau": "medior"
+ },
+ "team": "Team Werkvoorbereiding",
+ "matches": [
+  {
+   "vacature_id": "V12",
+   "titel": "Werkvoorbereider Installatietechniek",
+   "werkgever": "Eemhof Installatiegroep B.V.",
+   "plaats": "Amersfoort",
+   "vakgebied": "werkvoorbereiding",
+   "score": 100.0,
+   "semantisch": 1.0,
+   "filter_fit": 1.0,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Werkvoorbereiding)"
+    },
+    "niveau": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Kandidaat medior (7 jaar ervaring), vacature medior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VCA basis, NEN 3140; kandidaat: VCA basis, NEN 3140"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "7 jaar relevante ervaring, minimaal 3 vereist"
+    },
+    "afstand": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Amersfoort → Amersfoort: ca. 0 km over de weg (max 30)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist B, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Inhoudelijke aansluiting sterk (cosine 0.80; relatief binnen de vacatureset 1.00; na correctie 1.00)"
+    }
+   },
+   "afstand_km": 0.0,
+   "salaris_indicatie": "€ 3.500 – € 4.300 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, werkvoorbereiding.",
+    "niveau": "Kandidaat is medior, vacature ook medior.",
+    "certificaten": "Beide vereisen VCA basis en NEN 3140.",
+    "ervaring": "Kandidaat heeft 7 jaar ervaring, minimaal 3 vereist.",
+    "afstand": "Afstand is 0 km, binnen de max van 30 km.",
+    "rijbewijs": "Kandidaat heeft rijbewijs B, vereist voor de functie.",
+    "semantisch": "Sterke inhoudelijke aansluiting op de vacaturetekst."
+   },
+   "oordeel": "Zeer goede match, zeker voorstellen."
+  },
+  {
+   "vacature_id": "V04",
+   "titel": "Werkvoorbereider Kabels & Leidingen",
+   "werkgever": "Polderlijn Netwerken B.V.",
+   "plaats": "Almere",
+   "vakgebied": "werkvoorbereiding",
+   "score": 70.8,
+   "semantisch": 0.274,
+   "filter_fit": 0.997,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Werkvoorbereiding)"
+    },
+    "niveau": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Kandidaat medior (7 jaar ervaring), vacature medior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VCA basis; kandidaat: VCA basis, NEN 3140"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "7 jaar relevante ervaring, minimaal 3 vereist"
+    },
+    "afstand": {
+     "score": 0.987,
+     "waarschuwing": "⚠ 30 km, max 30",
+     "detail": "Amersfoort → Almere: ca. 30 km over de weg (max 30)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist B, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 0.274,
+     "waarschuwing": "⚠ Zwakke inhoudelijke aansluiting op de vacaturetekst",
+     "detail": "Inhoudelijke aansluiting zwak (cosine 0.65; relatief binnen de vacatureset 0.36; na correctie 0.27)"
+    }
+   },
+   "afstand_km": 30.2,
+   "salaris_indicatie": "€ 3.600 – € 4.400 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, werkvoorbereiding.",
+    "niveau": "Kandidaat is medior, vacature ook medior.",
+    "certificaten": "Beide vereisen VCA basis, kandidaat heeft dit.",
+    "ervaring": "Kandidaat heeft 7 jaar ervaring, minimaal 3 vereist.",
+    "afstand": "Afstand is 30 km, net binnen de max van 30 km.",
+    "rijbewijs": "Kandidaat heeft rijbewijs B, vereist voor de functie.",
+    "semantisch": "Zwakke inhoudelijke aansluiting op de vacaturetekst."
+   },
+   "oordeel": "Voorstellen, maar let op de zwakke aansluiting."
+  },
+  {
+   "vacature_id": "V15",
+   "titel": "Werkvoorbereider GWW",
+   "werkgever": "Maasoever Civiel B.V.",
+   "plaats": "Rotterdam",
+   "vakgebied": "werkvoorbereiding",
+   "score": 54.4,
+   "semantisch": 0.159,
+   "filter_fit": 0.8,
+   "factoren": {
+    "vakgebied": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Zelfde vakgebied (Werkvoorbereiding)"
+    },
+    "niveau": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Kandidaat medior (7 jaar ervaring), vacature medior"
+    },
+    "certificaten": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist: VCA basis; kandidaat: VCA basis, NEN 3140"
+    },
+    "ervaring": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "7 jaar relevante ervaring, minimaal 3 vereist"
+    },
+    "afstand": {
+     "score": 0.0,
+     "waarschuwing": "⚠ 88 km, max 30",
+     "detail": "Amersfoort → Rotterdam: ca. 88 km over de weg (max 30)"
+    },
+    "rijbewijs": {
+     "score": 1.0,
+     "waarschuwing": null,
+     "detail": "Vereist B, kandidaat heeft B"
+    },
+    "semantisch": {
+     "score": 0.159,
+     "waarschuwing": "⚠ Zwakke inhoudelijke aansluiting op de vacaturetekst",
+     "detail": "Inhoudelijke aansluiting zwak (cosine 0.63; relatief binnen de vacatureset 0.27; na correctie 0.16)"
+    }
+   },
+   "afstand_km": 87.6,
+   "salaris_indicatie": "€ 3.500 – € 4.300 bruto per maand",
+   "uitleg": {
+    "vakgebied": "Zelfde vakgebied, werkvoorbereiding.",
+    "niveau": "Kandidaat is medior, vacature ook medior.",
+    "certificaten": "Beide vereisen VCA basis, kandidaat heeft dit.",
+    "ervaring": "Kandidaat heeft 7 jaar ervaring, minimaal 3 vereist.",
+    "afstand": "Afstand is 88 km, veel te ver voor de max van 30 km.",
+    "rijbewijs": "Kandidaat heeft rijbewijs B, vereist voor de functie.",
+    "semantisch": "Zwakke inhoudelijke aansluiting op de vacaturetekst."
+   },
+   "oordeel": "Niet voorstellen vanwege de grote afstand."
+  }
+ ],
+ "alle_scores": {
+  "V12": 100.0,
+  "V04": 70.8,
+  "V15": 54.4,
+  "V14": 48.7,
+  "V13": 44.1,
+  "V19": 43.8,
+  "V18": 43.3,
+  "V10": 41.8,
+  "V01": 41.6,
+  "V03": 37.4,
+  "V07": 36.9,
+  "V05": 33.5,
+  "V06": 30.8,
+  "V11": 30.3,
+  "V17": 29.2,
+  "V02": 28.6,
+  "V09": 24.3,
+  "V16": 22.6,
+  "V20": 22.4,
+  "V08": 16.7
+ },
+ "geen_sterke_match": false,
+ "timings": {
+  "extractie_s": 5.84,
+  "matching_s": 0.04,
+  "uitleg_s": 6.16
+ },
+ "usage": {
+  "extractie": {
+   "latency_s": 0.014,
+   "api_latency_s": 5.844,
+   "input_tokens": 1880,
+   "output_tokens": 363,
+   "cost_usd": 0.0004998,
+   "attempts": 1,
+   "cached": true,
+   "model": "gpt-4o-mini"
+  },
+  "embedding": {
+   "model": "text-embedding-3-small",
+   "latency_s": 0.0,
+   "input_tokens": 0,
+   "cost_usd": 0.0,
+   "cached": true,
+   "n_api": 0
+  },
+  "uitleg": {
+   "model": "gpt-4o-mini",
+   "latency_s": 6.163,
+   "input_tokens": 1865,
+   "output_tokens": 470,
+   "cost_usd": 0.00056175,
+   "cached": true
+  }
+ },
+ "kosten_usd": 0.001062,
+ "uit_cache": true
+}
